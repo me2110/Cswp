@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Free SOLIDWORKS course flowchart</title>
+<meta name="claude:search" content="Clickable draft of a free, self-paced SOLIDWORKS course. A flowchart of tutorials with pictures and arrows. Selecting a box shows what the tutorial covers and the CSWA and CSWP skills it teaches. Learners mark tutorials done, unlock creative builds and add renderings to a gallery. Also called a course map, skill tree or learning path.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,300..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1E2329;--ink2:#545D69;--rule:#D9DDE3;--pur:#54308A;--good:#107C41;--goodf:#E4F4EA;--sun:#FFC93C;--sunf:#FFF3CF}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 "Roboto Flex",system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid #2F6FD6;outline-offset:2px}
+.in{max-width:1280px;margin:0 auto;padding:0 20px}
+header{background:var(--pur);color:#fff;padding:26px 0 24px}
+header .in{display:flex;flex-wrap:wrap;gap:18px 48px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(32px,4.6vw,48px);line-height:1.05;font-weight:760;font-stretch:86%}
+header p{max-width:600px;margin-top:8px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px}
+.stat b{display:block;font-size:26px;line-height:1.1;font-weight:720;font-variant-numeric:tabular-nums}
+.stat span{font-size:14px}
+.meter{height:6px;border-radius:3px;background:#ffffff40;margin-top:6px;width:130px}.meter i{display:block;height:100%;border-radius:3px;background:var(--sun)}
+.bar{border-bottom:1px solid var(--rule)}
+.bar .in{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding-block:10px;font-size:15px}
+.bar label{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}.bar input{width:20px;height:20px;accent-color:var(--pur)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:8px;border:1.5px solid var(--pur);background:#fff;color:var(--pur);font-weight:650;text-decoration:none}
+.btn.main{background:var(--pur);color:#fff}.btn.done{background:var(--goodf);border-color:var(--good);color:var(--good)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:28px;align-items:start;padding-block:24px 48px}
+.stage{padding-bottom:34px}
+.stage h2{font-size:23px;line-height:1.15;font-weight:730;font-stretch:90%}
+.stage>p{color:var(--ink2);font-size:15px;margin:2px 0 14px}
+.map{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 26px}
+.map svg.w{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.w path{fill:none;stroke:#8B94A0;stroke-width:2}.w path.ok{stroke:var(--good)}
+.n{position:relative;display:flex;flex-direction:column;width:100%;height:100%;padding:0;text-align:left;background:#fff;border:1.5px solid #B9C0CA;border-radius:10px;overflow:hidden}
+.n:hover{border-color:var(--pur)}
+.n .p{display:block;width:100%;aspect-ratio:16/10;padding:7px;background:#fff}
+.n .p{position:relative;flex:none}.n .p>*{position:absolute;inset:7px;width:calc(100% - 14px);height:calc(100% - 14px);object-fit:contain}
+.n .t{display:block;padding:6px 9px 9px;flex:1;border-top:1px solid var(--rule)}
+.n b{display:block;font-size:14.5px;line-height:1.2;font-weight:660}
+.n small{display:block;font-size:13px;line-height:1.25;color:var(--ink2);margin-top:3px}
+.n.done{border-color:var(--good)}.n.done .t{background:var(--goodf);border-color:#B5DEC5}
+.n.done small{color:#0B5F31}
+.n.next{border-color:var(--pur);box-shadow:0 0 0 2px var(--pur)}.n.next small{color:var(--pur);font-weight:650}
+.n[aria-pressed=true]{outline:3px solid var(--sun);outline-offset:2px}
+.n.build .p{background:var(--sunf)}.n.build.open .p{background:var(--sun)}.n.build.open{border-color:#B58500}
+.n.build:not(.open) .p>*{opacity:.45}
+.n.soon{border-style:dashed;justify-content:center}.n.soon .t{border:0;flex:none}
+.check{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;background:#EFE9F7;border-radius:10px;padding:14px 18px;margin-bottom:34px}
+.check h2{font-size:18px;font-weight:720}.check p{font-size:15px}.check .meter{background:#fff;width:200px;margin:0}.check .meter i{background:var(--pur)}
+.panel{position:sticky;top:16px;border:1.5px solid var(--rule);border-radius:14px;max-height:calc(100dvh - 32px);overflow-y:auto;background:#fff}
+.panel .hero{background:#fff;padding:14px;height:190px;border-bottom:1px solid var(--rule)}.panel .hero>*{width:100%;height:100%;object-fit:contain;display:block}
+.panel .hero.b{background:var(--sun)}
+.pb{padding:16px 18px 20px}
+.panel h2{font-size:24px;line-height:1.12;font-weight:740;font-stretch:90%}
+.kind{font-size:14px;color:var(--ink2);margin-bottom:3px}
+.panel h3{font-size:15px;font-weight:700;margin:18px 0 6px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.acts>*{flex:1 1 140px}
+.sk li{padding:7px 0;border-top:1px solid var(--rule);font-size:15px;line-height:1.35}.sk span{display:block;color:var(--ink2);font-size:14px}
+.pr{font-size:14px;color:var(--ink2)}
+summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:650;font-size:15px;color:var(--pur)}
+.req li{padding-left:18px;position:relative;margin-top:6px;font-size:15px}.req li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;background:var(--pur);border-radius:2px}
+.x{display:none}
+.gal{background:var(--sunf);padding:34px 0 48px}.gal h2{font-size:30px;line-height:1.1;font-weight:750;font-stretch:88%}.gal .in>p{max-width:680px;margin:6px 0 18px}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.gg figure{margin:0;background:#fff;border-radius:10px;overflow:hidden;border:1px solid #E8D59A}.gg .im{aspect-ratio:16/9;background:#fff;display:block;width:100%;object-fit:contain}
+.gg div.im{background:var(--sun);padding:9% 18%}.gg div.im svg{width:100%;height:100%}
+.gg figcaption{padding:10px 12px 12px;font-size:15px}.gg figcaption b{display:block}.gg figcaption span{color:var(--ink2);font-size:14px}
+.gg .btn{margin-top:8px}
+form label{display:block;font-size:15px;font-weight:650;margin-top:12px}form input{display:block;width:100%;margin-top:4px;min-height:44px;font:inherit;font-size:16px;border:1.5px solid #8B94A0;border-radius:8px;padding:8px 10px;background:#fff;color:inherit}form .btn{width:100%;margin-top:12px}
+.msg{font-size:14px;margin-top:8px}
+@media(max-width:1099px){.cols{grid-template-columns:minmax(0,1fr)}.panel{display:none;position:fixed;z-index:5;inset:auto 0 0;margin:0 auto;max-width:640px;max-height:82dvh;border-radius:16px 16px 0 0;box-shadow:0 0 0 100vmax #0006}.panel.show{display:block}.panel .hero{height:140px}.x{display:flex;position:sticky;top:0;height:0;justify-content:flex-end;z-index:1}.x button{margin:8px;flex:none;width:44px;height:44px;border-radius:22px;border:1px solid var(--rule);background:#fff;font-size:22px;line-height:1}.map{gap:28px 20px}}
+@media(max-width:699px){.in{padding-inline:16px}.map{display:flex;flex-direction:column;gap:20px}.map svg.w{display:none}.n{flex-direction:row;height:auto;min-height:76px}.n .p{width:104px;flex:none;aspect-ratio:auto;height:76px}.n .t{border-top:0;border-left:1px solid var(--rule);align-content:center}.cell+.cell{position:relative}.cell+.cell::before{content:"";position:absolute;left:52px;top:-20px;height:20px;border-left:2px solid #8B94A0}.n.soon .t{border:0;padding-left:14px}}
+@media(prefers-reduced-motion:no-preference){.n,.meter i{transition:border-color .15s,width .3s}}
+</style></head><body>
+<header><div class="in"><div><h1>Learn SOLIDWORKS for free</h1><p>Follow the arrows from your first sketch to the CSWP exam. Select a box to see what you build and the skills you learn.</p></div><div class="stats" id="stats"></div></div></header>
+<div class="bar"><div class="in"><button class="btn main" id="go"></button><label for="soon"><input type="checkbox" id="soon" checked>Show lessons not released yet</label><span>Draft. Progress is saved in this browser only.</span></div></div>
+<main><div class="in cols"><div id="chart"></div><aside class="panel" id="panel" aria-label="Selected lesson" tabindex="-1"></aside></div>
+<section class="gal" id="gallery"><div class="in"><h2>Creative builds</h2><p>Each brief states a function and leaves the form to you. Finish the tutorials that lead to it, design your own version, then add a rendering. In this draft, a picture stays in your browser. On the finished site, everyone sees it after it is approved.</p><div class="gg" id="gg"></div><p style="margin-top:28px;font-size:14px;max-width:none">Independent course by Marty Jacobson. Not affiliated with or endorsed by Dassault Systèmes. SOLIDWORKS, CSWA and CSWP belong to Dassault Systèmes.</p></div></section></main>
+<script>
+{
+/*DATA*/
+const U='https://me1670.martinjacobson.com/',$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const ic=p=>'<svg viewBox="0 0 120 75" aria-hidden="true" fill="none" stroke="#1E2329" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">'+p+'</svg>';
+const ICON={
+coil:ic('<path d="M60 4v10M60 61v10" stroke-width="7"/><path d="M40 14h40M40 61h40" stroke-width="5"/><path d="M42 20l36 7M42 30l36 7M42 40l36 7M42 50l36 7"/>'),
+clamp:ic('<path d="M28 71V52l18 0 14 13 14-13h18v19z" fill="#fff"/><circle cx="60" cy="41" r="16" fill="#fff"/><path d="M34 52V14h52v38M60 6v19M50 6h20"/>'),
+gear:GEARS,
+mold:ic('<path d="M16 42h88v26H16z" fill="#fff"/><path d="M36 42l5 15h38l5-15z"/><path d="M36 28l5-18h38l5 18z" fill="#fff"/><path d="M60 10v18"/>'),
+hand:ic('<path d="M60 14L24 26v28l36 14 36-14V26z" fill="#fff"/><path d="M24 26l36 12 36-12M60 38v30"/><path d="M4 20l20 6M116 20l-20 6" stroke-dasharray="4 5" stroke-width="2"/>'),
+print:ic('<path d="M22 68V8h76v60zM14 68h92"/><path d="M53 8h14v12l-7 8-7-8z" fill="#fff"/><path d="M44 60h32M44 54h32M46 48h28M49 42h22M54 36h12" stroke-width="4"/>')};
+// id, column, row, name, kind, address, picture, skills code or list, text, previous boxes
+const T='Tutorial',X='Explainer',R='Reference',P='Practice tool';
+const STAGES=[
+{h:'Get ready',p:'What parametric CAD does, and how to select and sketch in the SOLIDWORKS window.',n:[
+['why',1,1,'Why Parametric CAD',X,'why-parametric/','why-parametric',['Turn a customer request into an engineering requirement','Compare a traditional and a parametric design change'],'Edit the design parameters of a drone and watch the model, dimensions and bill of materials update.'],
+['flow',2,1,'Parametric CAD Flowchart',X,'flowchart/','flowchart',['Plan a part before you model it','Simplify a complex sketch into several features'],'A decision process that takes you from a drawing to a feature tree.','why'],
+['sel',3,1,'Selecting',X,'selection/','selection',['Hover, click and box selection','Selection filters','See which commands a selection allows'],'Practice selecting faces, edges and sketch entities in a simulated window.','flow'],
+['sk',4,1,'Sketching',X,'sketch/','sketch','SK','Draw a wonky outline, then use relations and dimensions to define it. Tabs cover trim, sketch patterns and splines.','sel'],
+['bf',5,1,'Seven Basic Features',X,'basic-features/','basic-features','BF','See how extrude, revolve, sweep, loft, fillet, chamfer and shell each turn a sketch or an edge into geometry.','sk']]},
+{h:'Build a coilover',p:'Six parts and one assembly. This is where most of the CSWA skills begin.',n:[
+['pr',1,1,'Piston Rod',T,'qs-coilover/piston-rod/','qs-coilover-piston-rod','PR','Your first part: one circle, one extrusion and two chamfers, taken from a drawing.'],
+['pn',2,1,'Preload Nut',T,'qs-coilover/preload-nut/','qs-coilover-preload-nut','PN','Model a slotted, threaded nut. Cut one slot, then pattern it around the axis.','pr'],
+['cy',3,1,'Cylinder',T,'qs-coilover/cylinder/','qs-coilover-cylinder','CY','Model the damper body in 12 features, including a taper, a bore and mirrored flats.','pn'],
+['ss',4,1,'Spring Seat',T,'qs-coilover/spring-seat/','qs-coilover-spring-seat','SS','Model the disk that supports the spring, with a counterbored hole and an insertion notch.','cy'],
+['re',5,1,'Rod End',T,'qs-coilover/rod-end/','qs-coilover-rod-end','RE','Revolve the ball, neck and flange in one feature, then cut the flats and the bore.','ss'],
+['sp',5,2,'Spring',T,'qs-coilover/spring/','qs-coilover-spring','SP','Sweep the coils, form the flat ends and save each spring length as a configuration.','re'],
+['as',4,2,'Assembly',T,'qs-coilover/assembly/','qs-coilover-assembly','AS','Mate all six parts so the coilover moves the way the real one does.','sp'],
+['b-coil',3,2,'Your own coilover','build','','coil',['Swept Boss/Base','Configurations','Standard mates'],'Design the coilover for a vehicle you choose: an RC truck, a mountain bike or a moon rover.','as',['At least 25 mm of travel with no interference','Both ends of the spring are located, so it cannot shift sideways','Two spring configurations, soft and stiff']]]},
+{h:'Build a V-block clamp',p:'A clamp that holds round stock for machining. You read a drawing, fix the design for manufacturing and check the assembly.',n:[
+['vb',1,1,'V-Block',T,'a1/v-block/','a1-v-block','VB','Model a symmetric block with two V-grooves and two side grooves.'],
+['yk',2,1,'Yoke',T,'a1/yoke/','a1-yoke','YK','Model the arch that carries the clamping screw, with a global variable that sets its thickness.','vb'],
+['th',3,1,'Thumbscrew',T,'a1/thumbscrew/','a1-thumbscrew','TH','Model the screw that applies the clamping force, with an elliptical head.','yk'],
+['va',4,1,'V-Block Assembly',T,'a1/vblock-assembly/','a1-vblock-assembly','VA','Center the yoke in its slots with a Width mate, then move the clamp and measure it.','th mt'],
+['b-clamp',5,1,'Hold something odd','build','','clamp',['Extrusions and cuts','Threads','Width mate'],'Design a clamp for one object you own that is hard to hold: an egg, a guitar neck or a skateboard truck.','va',['The clamp locates the object in two directions','One screw applies the clamping force','A person can release the object by hand, with no tools']],
+['pm',1,2,'Part Modeling Dos and Don\'ts',R,'best-practices/part-modeling/','best-practices-part-modeling','PM','Nineteen habits that keep a model from failing when a dimension changes. Keep it open while you model.','vb'],
+['yt',2,2,'Yoke Tolerances',X,'a1/yoke-tolerances/','a1-yoke-tolerances',['Calculate the clearance of a fit','Find the tightest and loosest case'],'See how ±0.1 mm on each dimension changes the five fits between the yoke and the V-block.','yk'],
+['yd',3,2,'Yoke DFM',T,'a1/yoke-dfm/','a1-yoke-dfm','YD','Change a finished part so it can be manufactured: five edits to features already in the tree.','yt'],
+['mt',4,2,'Mates',X,'mates/','mates','MT','See the motion that each mate removes, one mate at a time, in 3D.']],
+check:1},
+{h:'Make it move',p:'Assemblies with motion, and the hardware that holds them together.',n:[
+['ad',1,1,'Assembly Dos and Don\'ts',R,'best-practices/assemblies/','best-practices-assemblies','AD','Nineteen habits for assemblies that stay fully defined except for the motion you want.'],
+['ge',2,1,'Gears',X,'gears/','gears',['Pitch circle and pressure angle','Module and diametral pitch','Choose a gear pair and set its center distance'],'See how two teeth transmit force, then choose a pair of gears from a ratio.','ad'],
+['gt',3,1,'Gear Train',T,'a1/gear-train/','gear-train','GT','Choose catalog gears, insert them and link their rotation with a gear mate.','ge'],
+['b-gear',4,1,'Gear toy','build','','gear',['Gear selection','Gear mate','Drag to test motion'],'Design a desk toy that does something fun when you turn a crank.','gt',['The gear ratio is between 2:1 and 5:1','Meshing gears share one module or diametral pitch','Dragging the crank moves every part that should move']],
+['fa',5,1,'Fasteners','soon',381,'','','Choose screws, nuts and inserts from McMaster-Carr. Built and in review.']]},
+{h:'Work at CSWP level',p:'Parts that change on demand. Most of the lessons this path still needs are here.',n:[
+['wv',1,1,'Working with Variables',X,'variables/','variables','WV','Link the dimensions of a brass valve body, then change one value and read the new mass.'],
+['bo',2,1,'Boolean Operations',X,'booleans/','booleans','BO','Combine solid bodies, then create a two-sided injection mold from a part.','wv'],
+['b-mold',3,1,'Chocolate mold','build','','mold',['Combine: Subtract','Draft','Mass Properties'],'Design a mold for a chocolate in a shape you invent.','bo',['Every wall has draft, so the chocolate releases','The shape has no undercuts','Report the cavity volume and the mass of one chocolate, at about 1.3 g/cm³']],
+['hp',4,1,'Hose Port','soon','','','','Model a hose fitting with Combine. Built and in review.','bo'],
+['br',5,1,'Brake Rotor','soon','','','','Three rotor versions in one file with configurations. Built and in review.','hp'],
+['dm',5,2,'Direct modeling','soon','','','','Move Face, Delete Face and Move/Copy Bodies, the core of CSWP Segment 2. Not started.','br'],
+['lr',4,2,'Linear Rail','soon','','','','Size a rail from a catalog and drive its hole count with an equation. Built and in review.','dm'],
+['ch',3,2,'Chain Assembly','soon','','','','Mate a chain and change its position. Built and in review.','lr'],
+['s3',2,2,'Exam assemblies','soon','','','','Replace a component, detect interference and report a center of mass from a coordinate system. Not started.','ch']],
+check:2},
+{h:'Any time: draw by hand',p:'Sketch an idea in perspective before you model it. You need a pencil and paper.',n:[
+['oi',1,1,'Orthographic and Isometric',X,'hand-drawing/ortho-iso/','hand-drawing-ortho-iso',['Third-angle projection','Convert between isometric and orthographic views'],'Draw a guide block in both directions, from isometric to multiview and back.'],
+['cu',2,1,'Cubes',X,'hand-drawing/cubes/','hand-drawing-cubes',['Two-point perspective','Set vanishing points'],'Construct a cube in two-point perspective, first rigorously and then on a sheet with no room for vanishing points.','oi'],
+['cl',3,1,'Cylinders',X,'hand-drawing/cylinders/','hand-drawing-cylinders',['Set ellipse degree and minor axis','Vertical and horizontal cylinders'],'Construct cylinders inside boxes, with ellipses at the correct angle.','cu'],
+['hb',4,1,'Booleans by hand',X,'hand-drawing/booleans/','hand-drawing-booleans',['Add, subtract and intersect volumes','Three line weights'],'Combine prisms and cylinders on paper, the same way SOLIDWORKS combines bodies.','cl'],
+['cf',5,1,'Complex Forms',X,'hand-drawing/complex-forms/','hand-drawing-complex-forms',['Construct a form from cross-sections'],'Draw a computer mouse from five cross-sections.','hb'],
+['pt',2,2,'Perspective Trainer',P,'perspective-trainer/','perspective-trainer',['Proportion, ellipse and cutting edge drills'],'Draw on screen and have your perspective checked line by line.','cu'],
+['b-hand',5,2,'Draw something you own','build','','hand',['Two-point perspective','Ellipses','Line weights'],'Choose an object on your desk and construct it in perspective, from volumes to final outline.','cf',['Light construction lines stay visible','At least one Boolean operation','Three line weights']]]},
+{h:'Any time: drawings and printing',p:'Communicate the design, then manufacture it.',n:[
+['dr',1,1,'Engineering Drawings',X,'drawings/','drawings',['Choose views and sections','Dimension size and location once','Hole callouts and fits'],'Twenty-three short topics that turn a crowded drawing into a readable one.'],
+['db',2,1,'Drawing Best Practices',R,'best-practices/drawings/','best-practices-drawings',['Show design intent on the sheet','Clean up a SOLIDWORKS drawing before export'],'The five fundamentals of a drawing that a shop can use.','dr'],
+['sl',3,1,'Stack-Up Lab',P,'stackup-lab/','stackup-lab',['Calculate a tolerance stack-up','Size, location, orientation and form'],'Change tolerances and see which assemblies still fit.','db'],
+['p3',4,1,'Design for 3D Printing',X,'3d-printing/','3d-printing',['Define function before form','Design out supports','Set clearance for FDM and SLS'],'Design decisions for FDM and SLS printers, with the reasons behind them.'],
+['b-print',5,1,'Print a repair','build','','print',['Function before form','Ribs and fillets','Printing clearance'],'Repair or replace something broken in your home with a printed part.','p3',['State the function of the part in one sentence','No solid blocks: use ribs or a shell','Post the part in use, beside the original if you still have it']],
+['ft',4,2,'Function Tree Builder',P,'function-tree/','function-tree',['Break a product into sub-functions','Compare concepts for each function'],'List what a product must do before you choose what it looks like.','p3']]}];
+const N={},ORDER=[];
+STAGES.forEach((s,i)=>s.n=s.n.map(a=>{const o={id:a[0],c:a[1],r:a[2],name:a[3],kind:a[4],url:a[5],pic:a[6],sk:a[7],txt:a[8],pre:(a[9]||'').split(' ').filter(Boolean),req:a[10],s:i};N[o.id]=o;ORDER.push(o);return o}));
+const KEY='cswp-draft-1';let S={done:{},art:{},soon:true};try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));return true}catch(e){return false}};
+const real=ORDER.filter(o=>o.kind!=='soon'&&o.kind!=='build'),builds=ORDER.filter(o=>o.kind==='build');
+// a build opens when every released lesson on the path to it is done
+const path=(o,m=new Set())=>{o.pre.forEach(p=>{if(!m.has(p)){m.add(p);path(N[p],m)}});return m};
+builds.forEach(b=>b.need=[...path(b)].map(i=>N[i]).filter(o=>o.kind!=='soon').sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b)));
+const left=b=>b.need.filter(o=>!S.done[o.id]),isOpen=b=>!left(b).length;
+const next=()=>real.find(o=>!S.done[o.id]);
+const cover=()=>{const k=new Set();real.forEach(o=>{if(S.done[o.id]&&typeof o.sk==='string')Object.values(USE[o.sk]||{}).flat().forEach(x=>k.add(x))});return e=>[...k].filter(x=>SK[x][1]&e).length};
+const total=e=>Object.values(SK).filter(s=>s[1]&e).length;
+const pic=o=>o.kind==='build'?ICON[o.pic]:'<img src="'+PIC[o.pic]+'" alt="">';
+let cur=null;
+const label=o=>{if(o.kind==='soon')return /Not started/.test(o.txt)?'Planned':'In review';if(o.kind==='build'){const l=left(o).length;return l?l+(l===1?' lesson':' lessons')+' to unlock':'Unlocked'}return S.done[o.id]?'Done':next()===o?'Start here':o.kind};
+function draw(){
+ const nx=next(),cv=cover();
+ $('stats').innerHTML=[[real.filter(o=>S.done[o.id]).length,real.length,'lessons done'],[builds.filter(isOpen).length,builds.length,'builds unlocked']].map(a=>'<div class="stat"><b>'+a[0]+' of '+a[1]+'</b><span>'+a[2]+'</span><div class="meter"><i style="width:'+100*a[0]/a[1]+'%"></i></div></div>').join('');
+ $('go').textContent=nx?(Object.keys(S.done).length?'Next: ':'Start: ')+nx.name:'Every released lesson is done';$('go').disabled=!nx;
+ $('chart').innerHTML=STAGES.map((s,i)=>{const list=s.n.filter(o=>S.soon||o.kind!=='soon');
+  let h='<section class="stage"><h2>'+s.h+'</h2><p>'+s.p+'</p><div class="map" data-s="'+i+'"><svg class="w" aria-hidden="true"></svg>'+list.map(o=>'<div class="cell" style="grid-column:'+o.c+';grid-row:'+o.r+'"><button class="n '+(o.kind==='build'?'build '+(isOpen(o)?'open':''):o.kind==='soon'?'soon':S.done[o.id]?'done':o===nx?'next':'')+'" data-id="'+o.id+'" aria-pressed="'+(cur===o.id)+'">'+(o.kind==='soon'?'':'<span class="p">'+pic(o)+'</span>')+'<span class="t"><b>'+o.name+'</b><small>'+label(o)+'</small></span></button></div>').join('')+'</div></section>';
+  if(s.check){const e=s.check,n=e===1?'CSWA':'CSWP',a=cv(e),t=total(e);h+='<div class="check"><div><h2>'+n+' checkpoint</h2><p>Your finished lessons cover '+a+' of '+t+' '+n+' skills.'+(e===2?' The released lessons cover 50 in total.':' The released lessons cover 59 in total.')+'</p></div><div class="meter"><i style="width:'+100*a/t+'%"></i></div></div>'}
+  return h}).join('');
+ wires();gallery()}
+function wires(){document.querySelectorAll('.map').forEach(m=>{const b=m.getBoundingClientRect(),sv=m.querySelector('svg'),at=id=>{const e=m.querySelector('[data-id="'+id+'"]');if(!e)return;const r=e.getBoundingClientRect();return{l:r.left-b.left,r:r.right-b.left,t:r.top-b.top,b:r.bottom-b.top,x:(r.left+r.right)/2-b.left,y:(r.top+r.bottom)/2-b.top}};
+ let h='<defs><marker id="a'+m.dataset.s+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:#5E6773;stroke:none"/></marker></defs>';
+ STAGES[m.dataset.s].n.forEach(o=>o.pre.forEach(p=>{const f=at(p),t=at(o.id);if(!f||!t)return;const q=N[p];let d;if(q.r===o.r)d=q.c<o.c?'M'+f.r+' '+f.y+'H'+(t.l-2):'M'+f.l+' '+f.y+'H'+(t.r+2);else if(q.r<o.r)d='M'+f.x+' '+f.b+'V'+(t.t-2);else d='M'+f.x+' '+f.t+'V'+(t.b+2);h+='<path d="'+d+'" class="'+(S.done[p]?'ok':'')+'" marker-end="url(#a'+m.dataset.s+')"/>'}));sv.innerHTML=h})}
+const li=k=>'<li>'+esc(SK[k][0])+'<span>'+esc(SK[k][2])+'</span></li>';
+function show(id,open){cur=id;const o=N[id],p=$('panel');document.querySelectorAll('.n').forEach(e=>e.setAttribute('aria-pressed',e.dataset.id===id));
+ let h='<div class="x"><button data-x aria-label="Close">×</button></div>';
+ if(o.kind!=='soon')h+='<div class="hero'+(o.kind==='build'?' b':'')+'">'+pic(o)+'</div>';
+ h+='<div class="pb"><p class="kind">'+(o.kind==='build'?'Creative build':o.kind==='soon'?label(o):o.kind)+'</p><h2>'+o.name+'</h2><p style="margin-top:6px">'+o.txt+'</p>';
+ if(o.kind==='build'){const l=left(o);h+='<h3>Requirements</h3><ul class="req">'+o.req.map(r=>'<li>'+r+'</li>').join('')+'</ul><h3>Skills you use</h3><p class="pr">'+o.sk.join(', ')+'</p>';
+  if(l.length)h+='<h3>To unlock, finish</h3><p class="pr">'+l.map(x=>x.name).join(', ')+'</p>';
+  else h+='<h3>'+(S.art[id]?'Replace your rendering':'Add your rendering')+'</h3><form id="f"><label for="ti">Title<input id="ti" maxlength="60" required value="'+esc(S.art[id]?S.art[id].t:'')+'"></label><label for="im">Picture<input id="im" type="file" accept="image/png,image/jpeg,image/webp" required></label><button class="btn main">Add to my gallery</button><p class="msg" id="msg" role="status"></p></form>'}
+ else if(o.kind!=='soon'){const u=USE[o.sk]||{};
+  h+='<div class="acts"><a class="btn main" href="'+U+o.url+'" target="_blank" rel="noopener">Open '+o.kind.toLowerCase().replace('practice ','')+'</a><button class="btn'+(S.done[id]?' done':'')+'" data-done="'+id+'" aria-pressed="'+!!S.done[id]+'">'+(S.done[id]?'Done':'Mark as done')+'</button></div>';
+  const nw=[...(u.F||[]),...(u.V||[])];
+  h+='<h3>Skills you learn</h3><ul class="sk">'+(Array.isArray(o.sk)?o.sk.map(x=>'<li>'+x+'</li>').join(''):nw.map(li).join(''))+'</ul>';
+  if(u.R)h+='<details><summary>Practice '+u.R.length+' skills you have used before</summary><p class="pr">'+u.R.map(k=>esc(SK[k][0])).join(', ')+'</p></details>'}
+ p.innerHTML=h+'</div>';p.scrollTop=0;if(open){p.classList.add('show');if(innerWidth<1100)p.focus()}}
+function gallery(){$('gg').innerHTML=builds.map(b=>{const a=S.art[b.id];return '<figure>'+(a?'<img class="im" src="'+esc(a.d)+'" alt="'+esc(a.t)+'">':'<div class="im">'+ICON[b.pic]+'</div>')+'<figcaption><b>'+(a?esc(a.t):b.name)+'</b><span>'+(a?b.name:label(b))+'</span><br><button class="btn" data-open="'+b.id+'">'+(a?'Replace picture':isOpen(b)?'Add a rendering':'Read the brief')+'</button></figcaption></figure>'}).join('')}
+const close=()=>{const p=$('panel');if(!p.classList.contains('show'))return;p.classList.remove('show');const e=document.querySelector('[data-id="'+cur+'"]');e&&e.focus({preventScroll:true})};
+document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let t;
+ if(t=q('[data-id]'))show(t.dataset.id,1);else if(t=q('[data-open]'))show(t.dataset.open,1),innerWidth>=1100&&document.querySelector('[data-id="'+t.dataset.open+'"]').scrollIntoView({block:'center'});
+ else if(q('[data-x]'))close();else if(t=q('[data-done]')){const i=t.dataset.done;S.done[i]?delete S.done[i]:S.done[i]=1;save();draw();show(i);document.querySelector('[data-done]').focus({preventScroll:true})}
+ else if(q('#go')){const n=next();if(n){show(n.id,1);document.querySelector('[data-id="'+n.id+'"]').scrollIntoView({block:'center'})}}
+ else if(!q('.panel'))close()});
+document.addEventListener('keydown',e=>e.key==='Escape'&&close());
+$('soon').checked=S.soon;$('soon').addEventListener('change',e=>{S.soon=e.target.checked;save();draw()});
+document.addEventListener('submit',async e=>{e.preventDefault();const id=cur,f=$('im').files[0],ti=$('ti').value.trim();if(!f||!ti)return;
+ try{const b=await createImageBitmap(f),k=Math.min(1,900/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(b,0,0,c.width,c.height);const old=S.art[id];S.art[id]={t:ti,d:c.toDataURL('image/jpeg',.82)};if(!save()){if(old)S.art[id]=old;else delete S.art[id];$('msg').textContent='This browser has no room to save the picture. Try a smaller one.';return}
+ gallery();show(id);$('msg').textContent='Added. Scroll to Creative builds to see it.'}catch(x){$('msg').textContent='That file did not open as a picture. Use a PNG, JPEG or WebP file.'}});
+const ro=new ResizeObserver(wires);ro.observe($('chart'));
+draw();show((next()||real[0]).id);
+}
+</script></body></html>

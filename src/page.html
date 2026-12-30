@@ -79,7 +79,7 @@ form label{display:block;font-size:15px;font-weight:650;margin-top:12px}form inp
 @media(prefers-reduced-motion:no-preference){.n,.meter i{transition:border-color .15s,width .3s}}
 </style></head><body>
 <header><div class="in"><div><h1>SolidWorks for Everybody</h1><p>A free course from your first sketch to the CSWP exam. Follow the numbers. Select a box to see what you build and the skills you learn.</p></div><div class="stats" id="stats"></div></div></header>
-<div class="bar"><div class="in"><button class="btn main" id="go"></button><label for="soon"><input type="checkbox" id="soon" checked>Show what is coming</label><label for="quest"><input type="checkbox" id="quest" checked>Show side quests</label><a class="btn" href="exam/index.html">Timed exams</a><span>Draft. Progress is saved in this browser only.</span></div></div>
+<div class="bar"><div class="in"><button class="btn main" id="go"></button><label for="soon"><input type="checkbox" id="soon" checked>Show what is coming</label><label for="quest"><input type="checkbox" id="quest" checked>Show side quests</label><a class="btn" href="exam/index.html">Timed exams</a><a class="btn" href="quest/index.html">Side quests</a><span>Draft. Progress is saved in this browser only.</span></div></div>
 <main><div class="in key"><p><i class="num">1</i><span><b>Core lesson.</b> Teaches new skills. Follow the numbers.</span></p><p><i class="kq"></i><span><b>Side quest.</b> Optional practice with skills you already have.</span></p><p><i class="kb"></i><span><b>Creative build.</b> Your own design, unlocked by the lessons.</span></p></div><div class="in cols"><div id="chart"></div><aside class="panel" id="panel" aria-label="Selected lesson" tabindex="-1"></aside></div>
 <section class="gal" id="gallery"><div class="in"><h2>Creative builds</h2><p>Each brief states a function and leaves the form to you. Finish the tutorials that lead to it, design your own version, then add a rendering. In this draft, a picture stays in your browser. On the finished site, everyone sees it after it is approved.</p><div class="gg" id="gg"></div><p style="margin-top:28px;font-size:14px;max-width:none">Independent course by Marty Jacobson. Not affiliated with or endorsed by Dassault Systèmes. SOLIDWORKS, CSWA and CSWP belong to Dassault Systèmes.</p></div></section></main>
 <script>
@@ -104,7 +104,7 @@ const STAGES=[
 ['cs',4,2,'Customization and Shortcuts','soon','','',['Set up the CommandManager, mouse gestures and the S key'],'Set up SOLIDWORKS so the commands you use most are one keystroke away.','sk'],
 ['sk',4,1,'Sketching',X,'sketch/','sketch','SK','Draw a wonky outline, then use relations and dimensions to define it. Tabs cover trim, sketch patterns and splines.','sel'],
 ['bf',5,1,'Seven Basic Features',X,'basic-features/','basic-features','BF','See how extrude, revolve, sweep, loft, fillet, chamfer and shell each turn a sketch or an edge into geometry.','sk']],
-q:[['ts','Troubleshooting Sketches','q-troubleshooting','TS','Find and repair what is wrong in four sketches someone else drew, until each one is fully defined.','sk','d']]},
+q:[['ts','Troubleshooting Sketches','q-troubleshooting','TS','Find and repair what is wrong in three sketches someone else drew.','sk','',[['Start the quest','quest/index.html#ts']]]]},
 {h:'Build a coilover',p:'Six parts and one assembly. This is where most of the CSWA skills begin.',n:[
 ['pr',1,1,'Piston Rod',T,'qs-coilover/piston-rod/','qs-coilover-piston-rod','PR','Your first part: one circle, one extrusion and two chamfers, taken from a drawing.'],
 ['pn',2,1,'Preload Nut',T,'qs-coilover/preload-nut/','qs-coilover-preload-nut','PN','Model a slotted, threaded nut. Cut one slot, then pattern it around the axis.','pr'],
@@ -129,20 +129,20 @@ q:[
 ['b-clamp',5,1,'Hold something odd','build','','clamp',['Extrusions and cuts','Threads','Width mate'],'Design a clamp for one object you own that is hard to hold: an egg, a guitar neck or a skateboard truck.','va',['The clamp locates the object in two directions','One screw applies the clamping force','A person can release the object by hand, with no tools']],
 ['hw',5,2,'Hole Wizard Basics','soon','','',['Hole Wizard: type first, then positions','Clearance, counterbored and tapped holes'],'Create holes to a standard, so the callout on the drawing comes from the feature.']],
 q:[
-['vq','V-Block Challenge','q-v-block',['Change a value and rebuild without errors','Mass Properties','Width mate','Change a mate to move the assembly'],'Change your V-block and yoke, rework the yoke to its Rev A drawing, then assemble the clamp and measure three cases.','yd va','d',[['V-block STEP Check','step-check/a1-vblock/'],['Yoke STEP Check','step-check/a1-yoke/'],['Rev A yoke STEP Check','step-check/a1-yoke-arch/'],['Thumbscrew STEP Check','step-check/a1-thumbscrew/']]],
+['vq','V-Block Challenge','q-v-block',['Change a value and rebuild without errors','Mass Properties','Width mate','Change a mate to move the assembly'],'Change your V-block and yoke, rework the yoke to its Rev A drawing, then assemble the clamp and measure three cases.','yd va','',[['Start the quest','quest/index.html#vq']]],
 ['sl','Stack-Up Lab','stackup-lab',['Calculate a tolerance stack-up','Size, location, orientation and form'],'Change tolerances and see which assemblies still fit.','yt','',[['Open the lab','stackup-lab/']]],
-['s1','Speed Challenges 1 to 3','',['Read a drawing without step-by-step help','Extrude, revolve, sweep and shell'],'Model small parts against the clock, including an egg separator, a snorkel, an otoscope and scissors.','th sp','d']],
+['s1','Speed Challenges 1 to 3','',['Read a drawing without step-by-step help','Extrude, revolve, sweep and shell'],'Model six small parts against the clock, including an egg separator, a snorkel and scissors.','th sp','',[['Start the quest','quest/index.html#s1']]]],
 check:1},
 {h:'Make it move',p:'Assemblies with motion, and the hardware that holds them together.',n:[
 ['ad',1,1,'Assembly Dos and Don\'ts',R,'best-practices/assemblies/','best-practices-assemblies','AD','Nineteen habits for assemblies that stay fully defined except for the motion you want.'],
 ['ge',2,1,'Gears',X,'gears/','gears',['Pitch circle and pressure angle','Module and diametral pitch','Choose a gear pair and set its center distance'],'See how two teeth transmit force, then choose a pair of gears from a ratio.','ad'],
 ['gt',3,1,'Gear Train',T,'a1/gear-train/','gear-train','GT','Choose catalog gears, insert them and link their rotation with a gear mate.','ge'],
 ['b-gear',4,1,'Gear toy','build','','gear',['Gear selection','Gear mate','Drag to test motion'],'Design a desk toy that does something fun when you turn a crank.','gt',['The gear ratio is between 2:1 and 5:1','Meshing gears share one module or diametral pitch','Dragging the crank moves every part that should move']],
-['fa',5,1,'Fasteners','soon','','',['Choose a screw, nut or threaded insert','Use supplier CAD models'],'Choose screws, nuts and inserts from McMaster-Carr.','','In review'],
+['fa',5,1,'Fasteners',X,'fasteners/','fasteners',['Choose a screw, nut or threaded insert by its function','See the motion each fastener removes','Find supplier CAD models'],'Choose screws, nuts and inserts by function, with real McMaster-Carr parts shown in 3D sections.'],
 ['ex',1,2,'Exploded Views','soon','','',['Explode steps and explode lines'],'Separate an assembly along its mating axes, so a reader can see the order of the parts.','ad']],
 q:[
-['cd','Crankadillio','q-crankadillio','CD','Model a slider-crank from five drawings and define its motion with mates. You choose the mates. Then evaluate it at set positions and at worst-case clearance.','va mt','d',[['See it move','a1/crankadillio/'],['Base STEP Check','step-check/a1-crankadillio-base/'],['Crank STEP Check','step-check/a1-crankadillio-crank/'],['Disk STEP Check','step-check/a1-crankadillio-disk/'],['Link STEP Check','step-check/a1-crankadillio-link/'],['Pin STEP Check','step-check/a1-crankadillio-pin/']]],
-['gq','Gear Train Build','q-gear-train-build','GQ','Source three gears that mesh, modify them to rotate on M3 screws, and design a base that sets the center distances. Then verify the output speed.','gt','d'],
+['cd','Crankadillio','q-crankadillio','CD','Model a slider-crank from five drawings and define its motion with mates. You choose the mates. Then evaluate it at set positions and at worst-case clearance.','va mt','',[['Start the quest','quest/index.html#cd'],['See it move','a1/crankadillio/']]],
+['gq','Gear Train Build','q-gear-train-build','GQ','Source three gears that mesh, modify them to rotate on M3 screws, and design a base that sets the center distances. Then verify the output speed.','gt','',[['Start the quest','quest/index.html#gq']]],
 ['ch','Chain Assembly','','CH','Assemble a chain from supplied links and pins, set its angles, then change them and report the center of mass.','va mt','d'],
 ['s4','Speed Challenges 4 and 5','',['Read a drawing without step-by-step help','Standard mates'],'Model the parts of a small mechanism and assemble it in 60 minutes: a slider-crank, then the Quadralink.','va s1','d'],
 ['fb','Marble Machine and Cannon','',['Assemblies with motion'],'Two builds with no exam attached: a marble machine and a cannon you aim.','gt','p']]},
@@ -155,9 +155,9 @@ q:[
 ['hp',2,2,'Hose Port','soon','','',['Combine: Add, Subtract and Common'],'Model a hose fitting click by click with all three Combine operations.','bo','In review']],
 q:[
 ['tk','Tank','q-tank','TK','Model a molded tank from its drawing, then change its values and cut threads into its ports. Three questions in 45 minutes.','bf bo','',[['Start the timed exam','exam/index.html#tank'],['STEP Check','step-check/a1-tank/']]],
-['eq','Equations','q-equations','EQ','Build one part with two configurations, driven by global variables and equations.','wv sp','d',[['Configuration 1 STEP Check','step-check/a1-equations-config-1/'],['Configuration 2 STEP Check','step-check/a1-equations-config-2/']]],
-['lq','Lid and Cap','','LC','Model a bottle cap and its lid in three stages, with shared variables so the two always fit.','wv','d'],
-['ph','Phone','','PH','Model a desk telephone with lofts and sweeps, including a cord that follows a 3D sketch.','ls s3d','d'],
+['eq','Equations','q-equations','EQ','Build one part with two configurations, driven by global variables and equations.','wv sp','',[['Start the quest','quest/index.html#eq']]],
+['lq','Lid and Cap','','LC','Model a bottle cap and its lid in three stages, with shared variables so the two always fit.','wv','',[['Start the quest','quest/index.html#lq']]],
+['ph','Phone','','PH','Model a desk telephone with lofts and sweeps, including a cord that follows a 3D sketch.','ls s3d','',[['Start the quest','quest/index.html#ph']]],
 ['br','Brake Rotor','q-brake-rotor','BR','Model a vented brake rotor from its drawing, then create two more versions as configurations. Four questions in 75 minutes.','wv sp','',[['Start the timed exam','exam/index.html#brake-rotor'],['Configuration A STEP Check','step-check/a2-brake-rotor-a/'],['Configuration B STEP Check','step-check/a2-brake-rotor-b/'],['Configuration C STEP Check','step-check/a2-brake-rotor-c/']]],
 ['bc','Bearing Cage','q-bearing-cage',['Global variables','Circular Pattern','Edit Material','Mass Properties'],'Build a ball bearing cage with variables A, B and C, then change the variables and the material and report the mass. Three questions in 30 minutes.','wv pn','',[['Start the timed exam','exam/index.html#bearing-cage']]]]},
 {h:'Prepare for the CSWP',p:'Advanced patterns, direct modeling and assembly tools. Most of these lessons still need a page on the site.',n:[
@@ -172,15 +172,15 @@ q:[
 ['s3',2,2,'Exam Assemblies','soon','','',['Interference Detection','Coordinate systems and center of mass','Path mate'],'The Segment 3 skills with no lesson anywhere in the course yet.','bt','Planned'],
 ['lg',1,2,'Reading a Linear Guide Catalog',X,'a2/linear-rail/','q-linear-rail',['Find the dimensions that matter in a supplier catalog','Read a part number'],'Find the rail, block and hole dimensions in a manufacturer catalog.']],
 q:[
-['dc','Daisy Cylinders','q-daisy-cylinders','DC','Model a five-cylinder radial mechanism from drawings and mate it so one crank drives all five pistons.','re va mt','d',[['See it move','pro/daisy-cylinders/'],['Capsule STEP Check','step-check/pro-daisy-capsule/'],['Court piston STEP Check','step-check/pro-daisy-court/'],['Queen piston STEP Check','step-check/pro-daisy-queen/'],['Crank STEP Check','step-check/pro-daisy-crank/'],['Pin STEP Check','step-check/pro-daisy-pin/']]],
-['op','That One Part','','OP','Model a molded part with ribs and draft, then change it twice. The target is 20 minutes for the first version.','wv hw','d'],
-['wf','Weird Flex, But OK','','WF','Model an end mill: sweep one flute, then pattern it four times around the axis.','sp pn','d'],
+['dc','Daisy Cylinders','q-daisy-cylinders','DC','Model a five-cylinder radial mechanism from drawings and mate it so one crank drives all five pistons.','re va mt','',[['Start the quest','quest/index.html#dc'],['See it move','pro/daisy-cylinders/']]],
+['op','That One Part','','OP','Model a molded part with ribs and draft, then change it twice. The target is 20 minutes for the first version.','wv hw','',[['Start the quest','quest/index.html#op']]],
+['wf','Weird Flex, But OK','','WF','Model an end mill: sweep one flute, then pattern it four times around the axis.','sp pn','',[['Start the quest','quest/index.html#wf']]],
 ['d3','3D Sketching Practice','',['3D sketches','Fully define a sketch in space'],'Create a wire figure in space from several small 3D sketches.','s3d','d'],
-['dp','Direct Modeling','','DP','Change a supplied part to match its new drawing with only Move Face and Delete Face.','dm','d'],
-['gp','That Green Part','','GP','Analyze a part someone else modeled, then change it. This is the hardest type of question on the CSWP.','dm yd','d'],
-['rm','Refining a Mechanical Design','','RM','Assemble a mechanism, find the error that prevents physical assembly, and correct it.','va mt','d'],
-['lr','Linear Rail','q-linear-rail','LR','Model a purchased linear guide from its catalog and drive the hole count with an equation.','lg wv','d'],
-['cq','Chains in Assembly','','CP','Create a moving chain and sprocket drive with a component pattern.','ge mt','d']],
+['dp','Direct Modeling','','DP','Change a supplied part to match its new drawing with only Move Face and Delete Face.','dm','',[['Start the quest','quest/index.html#dp']]],
+['gp','That Green Part','','GP','Analyze a part someone else modeled, then change it. This is the hardest type of question on the CSWP.','dm yd','',[['Start the quest','quest/index.html#gp']]],
+['rm','Refining a Mechanical Design','','RM','Assemble a mechanism, find the error that prevents physical assembly, and correct it.','va mt','',[['Start the quest','quest/index.html#rm']]],
+['lr','Linear Rail','q-linear-rail','LR','Model a purchased linear guide from its catalog and drive the hole count with an equation.','lg wv','',[['Start the quest','quest/index.html#lr']]],
+['cq','Chains in Assembly','','CP','Create a moving chain and sprocket drive with a component pattern.','ge mt','',[['Start the quest','quest/index.html#cq']]]],
 check:2},
 {h:'Go further: CSWP Advanced',p:'Specialized tools, each with its own exam.',n:[
 ['sm',1,1,'Sheet Metal','soon','','',['Flanges, bends and flat patterns'],'Design a part that is cut flat and then bent.'],
@@ -188,7 +188,7 @@ check:2},
 ['su',3,1,'Surfacing','soon','','',['Surface features and knit'],'Model smooth forms that solid features cannot create.'],
 ['dt',4,1,'Drawing Tools','soon','','',['Drawing views and annotations'],'Create the drawing in SOLIDWORKS: views, sections and hole callouts.'],
 ['mo',5,1,'Mold Tools and CSWE','soon','','',['Parting lines, cores and cavities'],'Design a mold from a part, and see what the expert exam covers.']],
-q:[['ax','Advanced sample exams','','DT','One sample exam each for drawing tools, sheet metal, weldments and surfacing.','sm wm su dt','d']]},
+q:[['ax','Advanced sample exams','','DT','Take the official prep courses and sample exams for sheet metal, weldments and surfacing. They need a MySolidWorks account.','sm wm su dt','',[['Sheet metal course and sample exams','https://my.solidworks.com/training/path/20'],['Weldments course and sample exams','https://my.solidworks.com/training/path/22'],['Surfacing course and sample exam','https://my.solidworks.com/training/path/21']]]]},
 {h:'Any time: draw by hand',p:'Sketch an idea in perspective before you model it. You need a pencil and paper.',n:[
 ['oi',1,1,'Orthographic and Isometric',X,'hand-drawing/ortho-iso/','hand-drawing-ortho-iso',['Third-angle projection','Convert between isometric and orthographic views'],'Draw a guide block in both directions, from isometric to multiview and back.'],
 ['cu',2,1,'Cubes',X,'hand-drawing/cubes/','hand-drawing-cubes',['Two-point perspective','Set vanishing points'],'Construct a cube in two-point perspective, first rigorously and then on a sheet with no room for vanishing points.','oi'],
@@ -207,6 +207,8 @@ q:[
 ['p3',4,1,'Design for 3D Printing',X,'3d-printing/','3d-printing',['Define function before form','Design out supports','Set clearance for FDM and SLS'],'Design decisions for FDM and SLS printers, with the reasons behind them.'],
 ['b-print',5,1,'Print a repair','build','','print',['Function before form','Ribs and fillets','Printing clearance'],'Repair or replace something broken in your home with a printed part.','p3',['State the function of the part in one sentence','No solid blocks: use ribs or a shell','Post the part in use, beside the original if you still have it']]],
 q:[['ft','Function Tree Builder','function-tree',['Break a product into sub-functions','Compare concepts for each function'],'List what a product must do before you choose what it looks like.','p3','',[['Open the builder','function-tree/']]]]}];
+// STEP Checks for parts the core lessons build
+const CK={pr:'step-check/qs-coilover-piston-rod/',pn:'step-check/qs-coilover-preload-nut/',cy:'step-check/qs-coilover-cylinder/',ss:'step-check/qs-coilover-spring-seat/',re:'step-check/qs-coilover-rod-end/',sp:'step-check/qs-coilover-spring/',vb:'step-check/a1-vblock/',yk:'step-check/a1-yoke/',yd:'step-check/a1-yoke-dfm/',th:'step-check/a1-thumbscrew/'};
 const N={},ORDER=[];
 STAGES.forEach((s,i)=>s.n=s.n.map(a=>{const o={id:a[0],c:a[1],r:a[2],name:a[3],kind:a[4],url:a[5],pic:a[6],sk:a[7],txt:a[8],pre:(a[9]||'').split(' ').filter(Boolean),req:a[4]==='build'?a[10]:null,st:a[10]||'Not on the site yet',s:i};N[o.id]=o;ORDER.push(o);return o}));
 const QS=[];STAGES.forEach((s,i)=>s.q=(s.q||[]).map(a=>{const o={id:a[0],name:a[1],pic:a[2],sk:a[3],txt:a[4],after:a[5].split(' '),wait:a[6],links:a[7]||[],kind:'quest',s:i};N[o.id]=o;QS.push(o);return o}));
@@ -251,14 +253,15 @@ function show(id,open){cur=id;const o=N[id],p=$('panel');document.querySelectorA
   else h+='<h3>'+(S.art[id]?'Replace your rendering':'Add your rendering')+'</h3><form id="f"><label for="ti">Title<input id="ti" maxlength="60" required value="'+esc(S.art[id]?S.art[id].t:'')+'"></label><label for="im">Picture<input id="im" type="file" accept="image/png,image/jpeg,image/webp" required></label><button class="btn main">Add to my gallery</button><p class="msg" id="msg" role="status"></p></form>'}
  else if(o.kind==='quest'){const ks=Array.isArray(o.sk)?null:(USE[o.sk]||{}).T||[],nw=ks?ks.filter(k=>!TAUGHT.has(k)):[],old=ks?ks.filter(k=>TAUGHT.has(k)):[];
   if(o.wait)h+='<p class="note">'+(o.wait==='p'?'This quest is planned.':'The '+(o.links.length?'drawing is':'files are')+' not on this site yet, so you cannot finish this quest.')+'</p>';
-  if(o.links.length)h+='<div class="acts">'+o.links.map((l,i)=>'<a class="btn'+(i||o.wait?'':' main')+'" href="'+(/^exam/.test(l[1])?l[1]+'"':U+l[1]+'" target="_blank" rel="noopener"')+'>'+l[0]+'</a>').join('')+'</div>';
+  if(o.links.length)h+='<div class="acts">'+o.links.map((l,i)=>'<a class="btn'+(i||o.wait?'':' main')+'" href="'+(/^(exam|quest)\//.test(l[1])?l[1]+'"':(/^http/.test(l[1])?'':U)+l[1]+'" target="_blank" rel="noopener"')+'>'+l[0]+'</a>').join('')+'</div>';
   if(!o.wait)h+='<div class="acts"><button class="btn'+(S.done[id]?' done':'')+'" data-done="'+id+'" aria-pressed="'+!!S.done[id]+'">'+(S.done[id]?'Done':'Mark as done')+'</button></div>';
-  h+='<h3>Finish these first</h3><p class="pr">'+o.after.map(i=>(S.done[i]?'✓ ':'')+N[i].name).join(', ')+'</p>';
+  h+='<h3>Finish these first</h3><p class="pr">'+o.after.map(i=>(S.done[i]?'✓ ':'')+N[i].name+(N[i].kind==='soon'?' (coming)':'')).join(', ')+'</p>';
   h+='<h3>Skills you practice</h3><p class="pr">'+(ks?old.map(k=>esc(SK[k][0])):o.sk).join(', ')+'</p>';
   if(nw.length)h+='<h3>Not taught in a lesson yet</h3><ul class="sk">'+nw.map(li).join('')+'</ul>'}
  else if(o.kind==='soon'){const u=USE[o.sk]||{};h+='<h3>Skills you learn</h3><ul class="sk">'+(Array.isArray(o.sk)?o.sk.map(x=>'<li>'+x+'</li>').join(''):[...(u.F||[]),...(u.V||[])].map(li).join(''))+'</ul>'}
  else{const u=USE[o.sk]||{};
   h+='<div class="acts"><a class="btn main" href="'+U+o.url+'" target="_blank" rel="noopener">Open '+o.kind.toLowerCase().replace('practice ','')+'</a><button class="btn'+(S.done[id]?' done':'')+'" data-done="'+id+'" aria-pressed="'+!!S.done[id]+'">'+(S.done[id]?'Done':'Mark as done')+'</button></div>';
+  if(CK[id])h+='<p class="pr" style="margin-top:10px"><a href="'+U+CK[id]+'" target="_blank" rel="noopener">STEP Check</a> compares your exported part with the reference part.</p>';
   const nw=[...(u.F||[]),...(u.V||[])];
   h+='<h3>Skills you learn</h3><ul class="sk">'+(Array.isArray(o.sk)?o.sk.map(x=>'<li>'+x+'</li>').join(''):nw.map(li).join(''))+'</ul>';
   if(u.R)h+='<details><summary>Practice '+u.R.length+' skills you have used before</summary><p class="pr">'+u.R.map(k=>esc(SK[k][0])).join(', ')+'</p></details>'}

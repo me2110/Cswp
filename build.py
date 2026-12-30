@@ -1,4 +1,4 @@
-"""Build index.html and exam/index.html from src/. Run: python3 build.py"""
+"""Build index.html, exam/index.html and quest/index.html from src/. Run: python3 build.py"""
 import base64, json, pathlib, re
 SRC = pathlib.Path(__file__).parent / 'src'
 MATE = ('Width', 'Gear', 'Screw')
@@ -41,3 +41,14 @@ page = (SRC / 'exam.html').read_text(encoding='utf8')
 assert page.count('/*DATA*/') == 1
 (out.parent / 'exam/index.html').write_text(page.replace('/*DATA*/', js), encoding='utf8')
 print(f"exam/index.html, {len(ex['exams'])} exams, {sum(len(q['bank']) for e in ex['exams'] for q in e['q'])} question versions")
+
+# side quests: one page, drawings and files stay beside it in quest/files/
+qs = json.loads((SRC / 'quests.json').read_text(encoding='utf8'))
+used = {f"quest/{p}" for o in qs for s in o['s'] for p in [m[0] for m in s.get('img', [])] + [f[1] for f in s.get('files', [])]
+        + [d[k] for d in s.get('dw', []) for k in ('img', 'pdf') if k in d]}
+have = {str(p.relative_to(out.parent)) for p in (out.parent / 'quest/files').rglob('*') if p.is_file()}
+assert used == have, (sorted(used - have), sorted(have - used))
+page = (SRC / 'quest.html').read_text(encoding='utf8')
+assert page.count('/*DATA*/') == 1
+(out.parent / 'quest/index.html').write_text(page.replace('/*DATA*/', f"const QUESTS={json.dumps(qs)};"), encoding='utf8')
+print(f"quest/index.html, {len(qs)} quests, {sum(len(s.get('q', [])) for o in qs for s in o['s'])} questions, {len(have)} files")

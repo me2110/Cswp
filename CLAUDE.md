@@ -1,14 +1,26 @@
 # Working in this repo
 
 - Public repository. No student work, names, feedback or graded material, and no Georgia Tech branding.
-- `index.html` and `exam/index.html` are built. Edit `src/page.html` (page, lessons, order, creative builds), `src/skills.json` or `src/pictures/`, then run `python3 build.py` and `node check.cjs`.
+- `index.html`, `exam/index.html` and `quest/index.html` are built. Edit `src/page.html` (page, lessons, order, creative builds), `src/skills.json` or `src/pictures/`, then run `python3 build.py` and `node check.cjs`.
 - Each box in the flowchart is a lesson. Its skills come from `src/skills.json` by lesson code, such as `PR`. That file is a copy of `src/modeling_buddy/skills/skills.json` in `me2110/me1670`. Change it there first, then copy it here.
 - Tutorials and explainers stay hosted at `https://me1670.martinjacobson.com/`. Link to them, never copy them here. A lesson that is not live is marked `soon`.
 - Lesson ids, build ids and the storage key `cswp-draft-1` hold learners' saved progress. Do not rename them after launch.
 - Answers and solution pages can be linked openly (Marty, Dec 29, 2026).
 - Core lessons teach new skills and carry a number. Side quests (`q` in each stage) are optional practice with skills already taught, never the only place a skill is needed. Keep the two apart.
-- Timed exams: `src/exam.html` (page), `src/exams.json` (questions, answers, tolerances) and `exam/drawings/`. `build.py` writes `exam/index.html`. Run `node check-exam.cjs` after a change. Answers and drawings come from `src/itembank/families/` and `src/steps/s67_a2_brake_rotor.py` in `me2110/me1670`. The Screw Bit question 1 mass is the course answer (3.33 g), and the longer versions add 0.2432 g for each mm of the 6 mm hexagon.
-- The Hex Key and Screw Bit are here with Marty's OK (Dec 29, 2026). Governor is a proctored course quiz and stays out until he asks for it. Other course drawings go here only with his OK.
+- Timed exams: `src/exam.html` (page), `src/exams.json` (questions, answers, tolerances) and `exam/drawings/`. `build.py` writes `exam/index.html`. Run `node check-exam.cjs` after a change. Their values and drawings come from `src/itembank/families/` and `src/steps/s67_a2_brake_rotor.py` in `me2110/me1670`. The Screw Bit question 1 mass is the course answer (3.33 g), and the longer versions add 0.2432 g for each mm of the 6 mm hexagon.
+- The Hex Key and Screw Bit are here with Marty's OK (Dec 29, 2026). Governor is a proctored course quiz and stays out until he asks for it.
 - Leaderboard: posting is optional, only attempts with every answer correct are ranked. The storage key `cswp-exams-1` holds each learner's times. Do not rename it after launch.
+- Side quest pages: `src/quest.html` (page), `src/quests.json` (steps, drawings, answers as accepted ranges) and `quest/files/`. Marty said yes to publishing his side quest drawings (Dec 29, 2026). Run `node check-quest.cjs` after a change.
+- Never publish files that belong to someone else. Chain Assembly and Equations use Dassault sample exam questions, so link to the official exam. The 3D Sketching figure is by CADNurd_ on Reddit. McMaster-Carr models are linked, never copied. The drawings of the otoscope head, Speed Challenge 4 and Speed Challenge 5 were saved under another person's account, so they wait for Marty's word.
+
+## Keeping in sync with ME1670
+
+- `me2110/me1670` is the master for skills, item banks, drawings and quiz answers. Never fix a number or a drawing only here.
+- Clone `me1670`, `me1670-assets` and `me1670-tutorials` beside this folder and run `python3 sync.py` at the start of a session here, and after any ME1670 merge that touches a lesson, quiz, drawing or item bank.
+- `sync.py --apply` copies skills, item bank values, drawings and pictures. A changed quiz script or a new tutorial page needs a decision: read the change, update `src/quests.json`, `src/exams.json` or `src/page.html`, then run `sync.py --reviewed`.
+- When a `soon` lesson goes live, `sync.py` reports its page. Give the lesson its address and picture, and keep its id.
+- After a sync, run `build.py`, `check.cjs`, `check-exam.cjs`, `check-quest.cjs` and `check-links.py`. The skill totals in the checkpoint text are typed in `src/page.html`, so compare them with what `check.cjs` prints.
+
+## Text and names
 - Text for learners: no en or em dashes, proper engineering terms, short sentences.
 - The site is called SolidWorks for Everybody (Marty, Dec 29, 2026).

@@ -7,4 +7,4 @@ A free, self-paced SOLIDWORKS course: a flowchart of tutorials, the skills each 
 
 ## Build
 
-`python3 build.py` writes `index.html` and `exam/index.html` from `src/`. `node check.cjs` opens every lesson and tests saved progress. `node check-exam.cjs` takes all five timed exams.
+`python3 build.py` writes `index.html`, `exam/index.html` and `quest/index.html` from `src/`. `check.cjs`, `check-exam.cjs` and `check-quest.cjs` (run with node) test the map, the timed exams and the side quests. `check-links.py` tests every link. `sync.py` lists what changed in ME1670 since the last update.

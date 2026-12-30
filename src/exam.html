@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Timed exams, SolidWorks for Everybody</title>
+<meta name="claude:search" content="Timed practice exams for SOLIDWORKS learners. Pick a part, read its drawing, model it against a countdown clock and enter the mass. The page grades the answers, logs the time and keeps a leaderboard. Also called an exam simulator or CSWA mock test.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,300..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1E2329;--ink2:#545D69;--rule:#D9DDE3;--pur:#54308A;--good:#107C41;--goodf:#E4F4EA;--bad:#B3261E;--badf:#FBE9E7;--sun:#FFC93C;--sunf:#FFF3CF}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 "Roboto Flex",system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,table{margin:0}ul,ol{padding:0;list-style:none}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid #2F6FD6;outline-offset:2px}h1:focus,h2:focus{outline:0}
+.in{max-width:1280px;margin:0 auto;padding:0 20px}
+.top{background:var(--pur);color:#fff;padding:22px 0 24px}.top a{display:inline-flex;align-items:center;min-height:44px}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;font-weight:760;font-stretch:86%}
+h2{font-size:23px;line-height:1.15;font-weight:730;font-stretch:90%}h3{font-size:16px;font-weight:700}
+.top p{max-width:640px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:8px;border:1.5px solid var(--pur);background:#fff;color:var(--pur);font-weight:650;text-decoration:none}
+.btn.main{background:var(--pur);color:#fff}.btn.on{background:var(--sunf);border-color:#B58500;color:#6B4E00}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+section,section.in{padding-block:28px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}
+.card{display:block;width:100%;padding:0;text-align:left;background:#fff;border:1.5px solid #B9C0CA;border-radius:10px;overflow:hidden}.card:hover{border-color:var(--pur)}
+.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--rule)}
+.card span{display:block;padding:10px 13px 13px}.card b{display:block;font-size:18px;font-weight:700}.card small{display:block;font-size:14.5px;color:var(--ink2)}.card .best{color:var(--good);font-weight:650}
+.lead{background:var(--sunf)}.lead p{max-width:680px;margin:4px 0 16px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;max-width:680px;background:#fff;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 12px;border-top:1px solid #E8D59A;font-size:15px}th{font-weight:650;color:var(--ink2)}
+.brief{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:36px;align-items:start}.brief img{width:100%;border-radius:12px;border:1px solid var(--rule)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 36px;margin:18px 0}.facts b{display:block;font-size:28px;line-height:1.1;font-weight:730;font-variant-numeric:tabular-nums}.facts span{font-size:14.5px;color:var(--ink2)}
+.rules li{padding-left:18px;position:relative;margin-top:7px;max-width:640px}.rules li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;background:var(--pur);border-radius:2px}
+.note{background:var(--sunf);border-radius:8px;padding:10px 13px;margin-top:16px;font-size:15px}
+.run{display:flex;flex-direction:column;height:100dvh}
+.clock{background:var(--pur);color:#fff;flex:none}.clock .in{max-width:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding-block:8px}
+.clock b{font-size:17px;font-weight:700}.time{font-size:28px;line-height:1.2;font-weight:740;font-variant-numeric:tabular-nums;margin-left:auto}.clock.low{background:var(--bad)}
+.qs{display:flex;gap:6px}.qs button{position:relative;width:44px;height:44px;border-radius:8px;border:1.5px solid #ffffff80;background:none;color:#fff;font-weight:700}.qs button[aria-current=true]{background:#fff;color:var(--pur)}.qs .ans::after{content:"";position:absolute;left:9px;right:9px;bottom:5px;height:3px;border-radius:2px;background:var(--sun)}.qs .flag::before{content:"";position:absolute;right:-5px;top:-5px;width:15px;height:15px;border-radius:8px;background:var(--sun);border:2px solid var(--pur)}
+.clock .btn{border-color:#fff}
+.work{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 350px}
+.draw{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--rule)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;padding:7px 12px;border-bottom:1px solid var(--rule);align-items:center}.tools .btn{min-width:44px;padding:6px 12px}
+.view{flex:1;min-height:0;overflow:auto;background:#fff;cursor:grab;touch-action:pan-x pan-y}.view.drag{cursor:grabbing}.view img{display:block;user-select:none;max-width:none;margin:auto}
+.ask{overflow-y:auto;padding:18px 20px 24px}.ask h2{margin-bottom:8px}
+.vals{width:100%;margin-top:14px}.vals td{border-color:var(--rule);padding:8px 4px}.vals td:last-child{text-align:right;font-weight:700;font-size:17px;white-space:nowrap}.vals .mat td{font-size:15px}.vals .mat td:last-child{white-space:normal;font-size:15px}
+label.a{display:block;font-weight:650;margin-top:18px}.ans-row{display:flex;gap:8px;align-items:center;margin-top:5px}
+input{width:100%;min-height:48px;font:inherit;font-size:20px;font-variant-numeric:tabular-nums;border:1.5px solid #8B94A0;border-radius:8px;padding:8px 11px;background:#fff;color:inherit}
+.warn{color:var(--bad);font-size:14.5px;min-height:22px;margin-top:4px}
+.res{border:1.5px solid var(--rule);border-radius:10px;padding:16px 18px;margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px}.res.y{background:var(--goodf);border-color:#9CCFB2}.res.n{background:var(--badf);border-color:#E5B5B0}.res p{grid-column:1/-1}.res .tm{color:var(--ink2);font-size:15px}
+dialog{border:0;border-radius:14px;padding:24px;max-width:430px;width:calc(100% - 32px);color:inherit}dialog::backdrop{background:#0008}dialog p{margin-top:8px}
+form.post{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin-top:10px}form.post label{flex:1 1 220px;font-weight:650;font-size:15px;max-width:320px}form.post input{font-size:16px;min-height:44px;margin-top:4px}
+footer{font-size:14px;color:var(--ink2);padding:0 0 36px}
+@media(max-width:899px){.run{height:auto}.clock{position:sticky;top:0;z-index:2}.work{display:flex;flex-direction:column}.ask{order:-1;padding-bottom:12px}.view{height:68dvh;flex:none}.draw{border:0;border-top:1px solid var(--rule)}.brief{grid-template-columns:minmax(0,1fr)}.brief .im{order:-1;max-width:420px}}
+@media(max-width:560px){.w{display:none}.clock .btn{padding-inline:12px}.in{padding-inline:16px}.clock b{width:100%;font-size:15px}.time{font-size:24px}th,td{padding:8px 6px;font-size:14px}.res{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<div id="app"></div>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt"></h2><p id="dp"></p><div class="acts"><button class="btn main" id="dy"></button><button class="btn" id="dn">Keep working</button></div></dialog>
+<script>
+{
+/*DATA*/
+const $=i=>document.getElementById(i),app=$('app'),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const KEY='cswp-exams-1',SITE='cswp-draft-1';
+// run: {id,s:start,p:variant per question,a:answers,f:flags,q:current question,t:ms per question,l:last tick}. log: finished attempts. board: posted times.
+let D={run:null,log:[],board:[],nick:''};try{D=Object.assign(D,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+const by=id=>EXAMS.find(e=>e.id===id),limit=e=>e.minutes*6e4;
+const hms=(ms,up)=>{let s=Math.max(0,up?Math.ceil(ms/1e3):Math.floor(ms/1e3));const h=Math.floor(s/3600),m=Math.floor(s%3600/60);s%=60;return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s).padStart(2,'0')};
+const points=e=>e.q.reduce((a,q)=>a+q.pts,0);
+// "3,505" can mean 3.505 or 3505, so read both ways
+const read=t=>{t=t.trim().replace(/\s*(g|mm|grams?)$/i,'').replace(/\s/g,'');const o=[];if(/^\d*\.?\d+$|^\d+\.$/.test(t))o.push(+t);if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(t))o.push(+t.replace(/,/g,''));if(/^\d*,\d+$/.test(t))o.push(+t.replace(',','.'));return o};
+const good=(q,v,t)=>read(t||'').some(x=>Math.abs(x-v.a)<=Math.max((q.abs||q.tol*v.a),.005)+1e-9);
+const best=id=>D.log.filter(r=>r.id===id&&r.full).sort((a,b)=>a.ms-b.ms)[0];
+const show=(h,f)=>{app.innerHTML=h;scrollTo(0,0);f&&f()};
+let boardId=EXAMS[0].id,timer=0,zoom=1,result=null;
+const boardHTML=()=>{const rows=D.board.filter(r=>r.id===boardId).sort((a,b)=>a.ms-b.ms).slice(0,20);
+ return '<div class="tabs" role="group" aria-label="Exam">'+EXAMS.map(e=>'<button class="btn'+(e.id===boardId?' main':'')+'" data-board="'+e.id+'" aria-pressed="'+(e.id===boardId)+'">'+e.name+'</button>').join('')+'</div>'+(rows.length?'<table><thead><tr><th>Place</th><th>Name</th><th>Time</th><th>Attempt</th></tr></thead><tbody>'+rows.map((r,i)=>'<tr><td>'+(i+1)+'</td><td>'+esc(r.n)+'</td><td>'+hms(r.ms)+'</td><td>'+esc(r.k)+'</td></tr>').join('')+'</tbody></table>':'<p><b>No posted times yet.</b> Answer every question correctly to post the first one.</p>')};
+const lead=()=>'<section class="lead"><div class="in"><h2>Leaderboard</h2><p>Only attempts with every answer correct are ranked. Posting is your choice. In this draft, the board shows only times posted in this browser.</p><div id="board">'+boardHTML()+'</div></div></section>';
+function home(){clearInterval(timer);result=null;document.title='Timed exams, SolidWorks for Everybody';
+ show('<div class="top"><div class="in"><a href="../index.html">Back to the course map</a><h1>Timed exams</h1><p>Read a drawing, model the part in SOLIDWORKS and report its mass before the clock runs out. Then change the values and report the new mass, as on the CSWA.</p></div></div><main><section><div class="in">'+(D.run?'<p class="note" style="margin:0 0 18px">Your '+by(D.run.id).name+' exam is still running. <button class="btn main" data-resume style="margin-left:8px">Return to the exam</button></p>':'')+'<div class="list">'+EXAMS.map(e=>{const b=best(e.id),n=D.log.filter(r=>r.id===e.id).length;return '<button class="card" data-exam="'+e.id+'"><img src="'+PIC[e.pic]+'" alt=""><span><b>'+e.name+'</b><small>'+e.minutes+' minutes, '+e.q.length+' questions</small><small class="'+(b?'best':'')+'">'+(b?'Best time '+hms(b.ms):n?n+(n===1?' attempt':' attempts')+', not complete yet':'Not tried yet')+'</small></span></button>'}).join('')+'</div></div></section>'+lead()+'</main><div class="in"><footer style="padding-top:24px">Independent course by Marty Jacobson. These are practice exams, not questions from a certification exam. Not affiliated with or endorsed by Dassault Systèmes. SOLIDWORKS, CSWA and CSWP belong to Dassault Systèmes.</footer></div>')}
+function brief(id){clearInterval(timer);result=null;const e=by(id);document.title=e.name+' timed exam';
+ show('<div class="top"><div class="in"><a href="#" data-home>All timed exams</a><h1 tabindex="-1">'+e.name+'</h1><p>'+e.intro+'</p></div></div><main class="in"><section class="brief"><div><div class="facts" style="margin-top:0"><p><b>'+e.minutes+' min</b><span>time limit</span></p><p><b>'+e.q.length+'</b><span>questions</span></p><p><b>'+points(e)+'</b><span>points</span></p></div><h2>Before you start</h2><ul class="rules"><li>Open SOLIDWORKS with a new part. Units: '+e.units+'.</li><li>The drawing appears when the clock starts. The clock keeps running if you close or reload this page.</li><li>Report each answer to at least two decimal places.</li><li>You can move between questions and change an answer until you submit. When the time ends, the exam is submitted for you.</li></ul>'+(e.need?'<p class="note">'+e.need+' <a href="'+e.needUrl+'" target="_blank" rel="noopener">Open the McMaster-Carr page</a></p>':'')+'<div class="acts">'+(D.run?'<p class="note" style="margin:0">Your '+by(D.run.id).name+' exam is still running. Finish it before you start another.</p><button class="btn main" data-resume>Return to the exam</button>':'<button class="btn main" data-start="'+id+'">Start the clock</button>')+'</div></div><div class="im"><img src="'+PIC[e.pic]+'" alt=""></div></section></main>')}
+function start(id){const e=by(id),n=Date.now(),old=D.log.filter(r=>r.id===id).slice(-1)[0];
+ // a new attempt draws new values
+ const p=e.q.map((q,i)=>{const k=q.bank.length;let v=Math.floor(Math.random()*k);if(k>1&&old&&old.p[i]===v)v=(v+1)%k;return v});
+ D.run={id,s:n,p,a:e.q.map(()=>''),f:e.q.map(()=>0),q:0,t:e.q.map(()=>0),l:n};save();run()}
+function tick(){const r=D.run;if(!r)return;const e=by(r.id),end=r.s+limit(e),n=Math.min(Date.now(),end);if(n>r.l){r.t[r.q]+=n-r.l;r.l=n;save()}
+ if(Date.now()>=end)return finish(true);const c=$('time');if(c){c.textContent=hms(end-Date.now(),1);$('clock').classList.toggle('low',end-Date.now()<3e5)}}
+let sheet=0;
+function run(){const r=D.run,e=by(r.id);document.title=e.name+' exam';sheet=0;zoom=1;
+ show('<main class="run"><div class="clock" id="clock"><div class="in"><b>'+e.name+'</b><div class="qs" id="qs"></div><span class="time" id="time" role="timer" aria-label="Time left"></span><button class="btn" data-submit>Submit<span class="w">&nbsp;exam</span></button></div></div><div class="work"><div class="draw"><div class="tools" id="tools"></div><div class="view" id="view" tabindex="0" aria-label="Drawing. Scroll or drag to pan."><img id="img" draggable="false"></div></div><div class="ask" id="ask"></div></div></main>');
+ pan();ask();clearInterval(timer);timer=setInterval(tick,500);tick()}
+function nav(){const r=D.run,e=by(r.id);$('qs').innerHTML=e.q.map((q,i)=>'<button data-q="'+i+'" class="'+(r.a[i].trim()?'ans ':'')+(r.f[i]?'flag':'')+'" aria-current="'+(i===r.q)+'" aria-label="Question '+(i+1)+(r.a[i].trim()?', answered':'')+(r.f[i]?', flagged':'')+'">'+(i+1)+'</button>').join('')}
+function tools(){const q=by(D.run.id).q[D.run.q];$('tools').innerHTML=(q.d.length>1?q.d.map((d,i)=>'<button class="btn'+(i===sheet?' main':'')+'" data-sheet="'+i+'" aria-pressed="'+(i===sheet)+'">Sheet '+(i+1)+'</button>').join(''):'')+'<button class="btn" data-zoom="-1" aria-label="Zoom out">−</button><button class="btn" data-zoom="0">Fit</button><button class="btn" data-zoom="1" aria-label="Zoom in">+</button><a class="btn" href="drawings/'+q.d[sheet]+'.png" target="_blank" rel="noopener">Open full size</a>'}
+function pict(){const q=by(D.run.id).q[D.run.q],d=q.d[sheet],m=$('img');if(!m.src.endsWith('/'+d+'.png')){m.onload=fit;m.onerror=()=>{m.alt='The drawing did not load. Check your connection, then reload the page. '+ALT[d]};m.src='drawings/'+d+'.png';m.alt=ALT[d]}fit()}
+function fit(){const v=$('view'),m=$('img');if(!v||!m.naturalWidth)return;const cx=(v.scrollLeft+v.clientWidth/2)/Math.max(v.scrollWidth,1),cy=(v.scrollTop+v.clientHeight/2)/Math.max(v.scrollHeight,1),k=Math.min(v.offsetWidth/m.naturalWidth,v.offsetHeight/m.naturalHeight)*zoom;m.style.width=Math.floor(m.naturalWidth*k)-(zoom===1?1:0)+'px';v.scrollLeft=cx*v.scrollWidth-v.clientWidth/2;v.scrollTop=cy*v.scrollHeight-v.clientHeight/2}
+function pan(){const v=$('view');let g=null;v.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;g=[e.clientX,e.clientY,v.scrollLeft,v.scrollTop];v.setPointerCapture(e.pointerId);v.classList.add('drag')});v.addEventListener('pointermove',e=>{if(g){v.scrollLeft=g[2]-e.clientX+g[0];v.scrollTop=g[3]-e.clientY+g[1]}});const up=()=>{g=null;v.classList.remove('drag')};v.addEventListener('pointerup',up);v.addEventListener('pointercancel',up)}
+function ask(){const r=D.run,e=by(r.id),i=r.q,q=e.q[i],v=q.bank[r.p[i]],pr=i&&e.q[i-1].bank[r.p[i-1]],last=i===e.q.length-1;
+ if(sheet>=q.d.length)sheet=0;nav();tools();pict();
+ $('ask').innerHTML='<h2 tabindex="-1" id="qh">Question '+(i+1)+' of '+e.q.length+'</h2><p>'+q.t+'</p><table class="vals"><tbody>'+v.v.map((x,j)=>'<tr><td>'+e.letters[j]+'</td><td>'+x+'</td></tr>').join('')+'<tr class="mat"><td>Material</td><td>'+v.m+'</td></tr></tbody></table><label class="a" for="ans">Answer ('+q.unit+')<span class="ans-row"><input id="ans" inputmode="decimal" autocomplete="off" value="'+esc(r.a[i])+'" aria-describedby="w"></span></label><p class="warn" id="w" role="status"></p><p style="font-size:14.5px;color:var(--ink2)">'+q.pts+' points. Accepted within '+(q.abs?q.abs+' '+q.unit:+(q.tol*100).toFixed(3)+' percent')+'.</p><div class="acts"><button class="btn'+(r.f[i]?' on':'')+'" data-flag aria-pressed="'+!!r.f[i]+'">'+(r.f[i]?'Flagged':'Flag for review')+'</button>'+(last?'<button class="btn main" data-submit>Submit exam</button>':'<button class="btn main" data-q="'+(i+1)+'">Next question</button>')+'</div>'}
+function finish(late){clearInterval(timer);const r=D.run;if(!r)return;const e=by(r.id),n=Math.min(Date.now(),r.s+limit(e));if(n>r.l)r.t[r.q]+=n-r.l;
+ const ok=e.q.map((q,i)=>good(q,q.bank[r.p[i]],r.a[i])),pts=e.q.reduce((a,q,i)=>a+(ok[i]?q.pts:0),0),full=ok.every(Boolean);
+ const rec={id:r.id,s:r.s,ms:n-r.s,p:r.p,a:r.a,t:r.t,ok,pts,full,late:!!late,k:D.log.filter(x=>x.id===r.id).length+1};D.log.push(rec);D.run=null;save();
+ if(full)try{const s=JSON.parse(localStorage.getItem(SITE)||'{}');(s.done=s.done||{})[e.quest]=1;localStorage.setItem(SITE,JSON.stringify(s))}catch(x){}
+ if($('dlg').open)$('dlg').close();done(rec)}
+function done(r){result=r;const e=by(r.id),w=r.ok.filter(Boolean).length;boardId=r.id;document.title=e.name+' result';
+ show('<div class="top"><div class="in"><a href="#" data-home>All timed exams</a><h1 tabindex="-1" id="rh">'+(r.full?'Every answer is correct':w?w+' of '+e.q.length+' correct':'No correct answers yet')+'</h1><p>'+e.name+', attempt '+r.k+'.'+(r.late?' The time ran out, so the exam was submitted with the answers you had.':'')+'</p></div></div><main><section class="in"><div class="facts" style="margin-top:0"><p><b>'+hms(r.ms)+'</b><span>of '+e.minutes+':00</span></p><p><b>'+r.pts+' of '+points(e)+'</b><span>points</span></p></div>'
+ +(r.full?'<div class="note" style="margin:0 0 8px"><h3>'+(r.posted?'Your time is on the leaderboard':'Post your time to the leaderboard?')+'</h3>'+(r.posted?'':'<form class="post" id="post"><label for="nick">Display name<input id="nick" maxlength="20" required autocomplete="off" value="'+esc(D.nick)+'"></label><button class="btn main">Post '+hms(r.ms)+'</button></form><p style="margin-top:6px">Use a nickname. If you skip this, the time stays in your own history.</p>')+'</div>':'')
+ +e.q.map((q,i)=>{const v=q.bank[r.p[i]];return '<div class="res '+(r.ok[i]?'y':'n')+'"><h3>Question '+(i+1)+': '+(r.ok[i]?'correct':r.a[i].trim()?'not correct':'no answer')+'</h3><span class="tm">'+hms(r.t[i])+'</span><p>'+(r.a[i].trim()?'Your answer: '+esc(r.a[i])+' '+q.unit+'. ':'')+'Correct answer: '+v.a.toFixed(2)+' '+q.unit+' for '+(v.v.length>1?v.v.map((x,j)=>e.letters[j].split(',')[0].replace(' and short vanes','')+' '+x).join(', '):e.letters[0].toLowerCase().replace(' (mm)','')+' '+v.v[0]+' mm')+', '+v.m+'.</p>'+(r.ok[i]?'':'<p>'+q.fb+'</p>')+'</div>'}).join('')
+ +'<div class="acts"><button class="btn main" data-exam="'+r.id+'">Try again</button>'+e.check.map(c=>'<a class="btn" href="https://me1670.martinjacobson.com/'+c[1]+'" target="_blank" rel="noopener">'+c[0]+'</a>').join('')+'</div>'+(e.check.length?'<p style="margin-top:8px;font-size:15px;color:var(--ink2)">A STEP Check compares your exported model with the reference part and shows where they differ.</p>':'')+'</section>'+lead()+'</main>',()=>$('rh').focus({preventScroll:true}))}
+const dlg=(t,p,y,f)=>{$('dt').textContent=t;$('dp').textContent=p;$('dy').textContent=y;$('dy').onclick=()=>{$('dlg').close();f()};$('dlg').showModal()};
+$('dn').onclick=()=>$('dlg').close();
+document.addEventListener('click',ev=>{const q=s=>ev.target.closest(s);let t;
+ if(t=q('[data-home]')){ev.preventDefault();home();history.replaceState(null,'','#all')}
+ else if(t=q('[data-exam]')){brief(t.dataset.exam);history.replaceState(null,'','#'+t.dataset.exam)}
+ else if(t=q('[data-start]'))start(t.dataset.start);else if(q('[data-resume]'))run();
+ else if(t=q('[data-board]')){boardId=t.dataset.board;$('board').innerHTML=boardHTML();document.querySelector('[data-board="'+boardId+'"]').focus()}
+ else if(!D.run)return;
+ else if(t=q('[data-q]')){tick();if(!D.run)return;D.run.q=+t.dataset.q;save();ask();$('qh').focus({preventScroll:true})}
+ else if(t=q('[data-sheet]')){sheet=+t.dataset.sheet;zoom=1;tools();pict()}
+ else if(t=q('[data-zoom]')){const z=+t.dataset.zoom;zoom=z?Math.min(6,Math.max(1,zoom*(z>0?1.5:1/1.5))):1;fit()}
+ else if(q('[data-flag]')){const r=D.run;r.f[r.q]=r.f[r.q]?0:1;save();ask();document.querySelector('[data-flag]').focus()}
+ else if(q('[data-submit]')){const m=D.run.a.filter(a=>!a.trim()).length,f=D.run.f.filter(Boolean).length;dlg('Submit the exam?',(m?m+(m===1?' question has':' questions have')+' no answer. ':'Every question has an answer. ')+(f?f+(f===1?' is':' are')+' flagged for review. ':'')+'You cannot change answers after you submit.','Submit exam',()=>finish(false))}});
+document.addEventListener('input',e=>{if(e.target.id==='ans'&&D.run){D.run.a[D.run.q]=e.target.value;save();nav();$('w').textContent=e.target.value.trim()&&!read(e.target.value).length?'Enter a number, such as 12.34.':''}});
+document.addEventListener('submit',e=>{e.preventDefault();const n=$('nick').value.trim(),r=result;if(!n||!r||r.posted)return;D.nick=n;r.posted=1;D.board.push({id:r.id,n,ms:r.ms,k:r.k});save();done(r)});
+const ro=new ResizeObserver(()=>{if($('view'))fit()});ro.observe(document.body);
+const go=()=>{const id=location.hash.slice(1);if(D.run&&(Date.now()>=D.run.s+limit(by(D.run.id))))finish(true);else if(D.run)run();else if(by(id))brief(id);else home()};
+addEventListener('hashchange',()=>{if(!D.run)go()});go();
+}
+</script></body></html>

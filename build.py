@@ -1,4 +1,4 @@
-"""Build index.html from src/. Run: python3 build.py"""
+"""Build index.html and exam/index.html from src/. Run: python3 build.py"""
 import base64, json, pathlib, re
 SRC = pathlib.Path(__file__).parent / 'src'
 MATE = ('Width', 'Gear', 'Screw')
@@ -11,10 +11,10 @@ for t in data['topics']:
         if t['id'] == 'mates' or (t['id'] == 'advmates' and name in MATE): name += ' mate'
         if t['id'] == 'relations' and name in RELATION: name += ' relation'
         skills[key] = [name, {'CSWA': 1, 'CSWP': 2, 'both': 3}[s['exam']], s['what']]
-        # CODE:level. F teaches it, V shows it, R practices it. T (an assignment) is not used here.
+        # CODE:level. F teaches it, V shows it, R practices it, T uses it in an assignment (a side quest).
         for c in s['lessons'].split():
             code, level = c.split(':'); code = code.split('#')[0]
-            if level in 'FVR':
+            if level in 'FVRT':
                 keys = use.setdefault(code, {}).setdefault(level, [])
                 if key not in keys: keys.append(key)
 MIME = {'.webp': 'image/webp', '.svg': 'image/svg+xml'}
@@ -27,3 +27,17 @@ assert page.count('/*DATA*/') == 1
 out = pathlib.Path(__file__).parent / 'index.html'
 out.write_text(page.replace('/*DATA*/', js), encoding='utf8')
 print(f'index.html {out.stat().st_size // 1024} KB, {len(skills)} skills, {len(pics)} pictures')
+
+# timed exams: one page, drawings stay beside it in exam/drawings/
+QUEST = {'screw-bit': 'sb', 'hex-key': 'hk', 'tank': 'tk', 'bearing-cage': 'bc', 'brake-rotor': 'br'}
+ex = json.loads((SRC / 'exams.json').read_text(encoding='utf8'))
+for e in ex['exams']:
+    e['quest'] = QUEST[e['id']]
+    for q in e['q']:
+        assert all(len(v['v']) == len(e['letters']) and v['a'] > 0 for v in q['bank']), e['id']
+        for d in q['d']: assert (out.parent / f'exam/drawings/{d}.png').exists() and ex['alt'][d], d
+js = f"const EXAMS={json.dumps(ex['exams'])},ALT={json.dumps(ex['alt'])},PIC={json.dumps({e['pic']: pics[e['pic']] for e in ex['exams']})};"
+page = (SRC / 'exam.html').read_text(encoding='utf8')
+assert page.count('/*DATA*/') == 1
+(out.parent / 'exam/index.html').write_text(page.replace('/*DATA*/', js), encoding='utf8')
+print(f"exam/index.html, {len(ex['exams'])} exams, {sum(len(q['bank']) for e in ex['exams'] for q in e['q'])} question versions")

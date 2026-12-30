@@ -7,6 +7,7 @@
 - Lesson ids, build ids and the storage key `cswp-draft-1` hold learners' saved progress. Do not rename them after launch.
 - Answers and solution pages can be linked openly (Marty, Dec 29, 2026).
 - Core lessons teach new skills and carry a number. Side quests (`q` in each stage) are optional practice with skills already taught, never the only place a skill is needed. Keep the two apart.
+- Modeling Buddy commands are a third kind of box, between core lessons and side quests (Marty, Dec 30, 2026). They count toward the skill totals but carry no number. `src/buddy.json` and `src/pictures/buddy-*` are read from the hosted page by `buddy.cjs`, never edited by hand. `MBS` in `src/page.html` sets the stage of each command.
 - Timed exams: `src/exam.html` (page), `src/exams.json` (questions, answers, tolerances) and `exam/drawings/`. `build.py` writes `exam/index.html`. Run `node check-exam.cjs` after a change. Their values and drawings come from `src/itembank/families/` and `src/steps/s67_a2_brake_rotor.py` in `me2110/me1670`. The Screw Bit question 1 mass is the course answer (3.33 g), and the longer versions add 0.2432 g for each mm of the 6 mm hexagon.
 - The Hex Key and Screw Bit are here with Marty's OK (Dec 29, 2026). Governor is a proctored course quiz and stays out until he asks for it.
 - Leaderboard: posting is optional, only attempts with every answer correct are ranked. The storage key `cswp-exams-1` holds each learner's times. Do not rename it after launch.
@@ -19,7 +20,7 @@
 - Clone `me1670`, `me1670-assets` and `me1670-tutorials` beside this folder and run `python3 sync.py` at the start of a session here, and after any ME1670 merge that touches a lesson, quiz, drawing or item bank.
 - `sync.py --apply` copies skills, item bank values, drawings and pictures. A changed quiz script or a new tutorial page needs a decision: read the change, update `src/quests.json`, `src/exams.json` or `src/page.html`, then run `sync.py --reviewed`.
 - When a `soon` lesson goes live, `sync.py` reports its page. Give the lesson its address and picture, and keep its id.
-- After a sync, run `build.py`, `check.cjs`, `check-exam.cjs`, `check-quest.cjs` and `check-links.py`. The skill totals in the checkpoint text are typed in `src/page.html`, so compare them with what `check.cjs` prints.
+- After a sync, run `build.py`, `check.cjs`, `check-exam.cjs`, `check-quest.cjs` and `check-links.py`.
 
 ## Text and names
 - Text for learners: no en or em dashes, proper engineering terms, short sentences.

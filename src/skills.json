@@ -186,7 +186,7 @@
     { "name": "Through All and Through All - Both", "what": "Cuts through the whole part, so the cut stays complete when the thickness changes.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R VB:R YK:R TH:R", "clicks": "cut-through-all cut-through-both", "icon": "features__extruded_cut" },
     { "name": "Mid Plane", "what": "Extrudes equally to both sides. The depth is the total.", "exam": "both", "lessons": "VB:F YK:R TH:R", "clicks": "extrude-mid-plane", "icon": "features__extruded_boss_base" },
     { "name": "Start from an offset", "what": "Starts the feature at a distance from the sketch plane, with no extra plane.", "exam": "both", "lessons": "CY:F RE:R", "clicks": "extrude-offset", "icon": "features__extruded_boss_base" },
-    { "name": "Flip side to cut", "what": "Keeps the material inside the profile and removes the material outside it.", "exam": "CSWA", "lessons": "SS:F", "icon": "features__extruded_cut" },
+    { "name": "Flip side to cut", "what": "Keeps the material inside the profile and removes the material outside it.", "exam": "CSWA", "lessons": "SS:F", "clicks": "cut-flip-side", "icon": "features__extruded_cut" },
     { "name": "Extrude with draft", "what": "Tapers the walls by an angle as the feature extrudes.", "exam": "both", "lessons": "CY:F TK:T BR:T PH:T OP:T", "clicks": "extrude-draft", "icon": "features__draft" }
    ]
   },
@@ -204,8 +204,8 @@
    "skills": [
     { "name": "Default planes (sketch, mirror, mate)", "what": "Front, Top and Right. Center the part on them and later features have a stable reference.", "exam": "CSWA", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R AS:R VB:R YK:R TH:R VA:R CD:T DC:T", "icon": "reference_geometry__plane" },
     { "name": "Temporary axes", "what": "Shows the axis that every cylinder and cone already has.", "exam": "CSWA", "lessons": "AS:F PH:T", "icon": "view__view_temporary_axes" },
-    { "name": "New reference plane", "what": "Offset from a face, at an angle through an edge, or midway between two faces.", "exam": "CSWA", "lessons": "", "clicks": "loft-two-profiles", "icon": "reference_geometry__plane" },
-    { "name": "New reference axis", "what": "From two planes, two points, an edge or a cylindrical face.", "exam": "CSWA", "lessons": "", "icon": "reference_geometry__axis" },
+    { "name": "New reference plane", "what": "Offset from a face, at an angle through an edge, or midway between two faces.", "exam": "CSWA", "lessons": "", "clicks": "plane-offset plane-angle plane-midway", "icon": "reference_geometry__plane" },
+    { "name": "New reference axis", "what": "From two planes, two points, an edge or a cylindrical face.", "exam": "CSWA", "lessons": "", "clicks": "axis", "icon": "reference_geometry__axis" },
     { "name": "Mate references", "what": "Stores the faces a part mates with, so it snaps into place in an assembly.", "exam": "CSWA", "lessons": "", "icon": "reference_geometry__mate_reference" }
    ]
   },
@@ -239,8 +239,8 @@
    "summary": "Most exam answers are a mass or a measured value.",
    "check": "Set the material and units from a drawing, then report the mass in grams to two decimal places and the center of mass in millimeters.",
    "skills": [
-    { "name": "Edit Material", "what": "Sets the density. A wrong material gives a wrong mass, even when the geometry is right.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R EQ:T TK:T CD:T DC:T LC:T BR:T PH:T OP:T GP:T LR:T", "icon": "standard__edit_material" },
-    { "name": "Mass Properties", "what": "Reports mass, volume, surface area and center of mass. Check the units first.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R YD:R VA:R EQ:T TK:T CD:T CH:T DC:T LC:T BR:T PH:T OP:T DP:T GP:T LR:T", "icon": "tools__mass_properties" },
+    { "name": "Edit Material", "what": "Sets the density. A wrong material gives a wrong mass, even when the geometry is right.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R EQ:T TK:T CD:T DC:T LC:T BR:T PH:T OP:T GP:T LR:T", "clicks": "mass-material", "icon": "standard__edit_material" },
+    { "name": "Mass Properties", "what": "Reports mass, volume, surface area and center of mass. Check the units first.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R YD:R VA:R EQ:T TK:T CD:T CH:T DC:T LC:T BR:T PH:T OP:T DP:T GP:T LR:T", "clicks": "mass-properties", "icon": "tools__mass_properties" },
     { "name": "Measure", "what": "Reads the distance, angle or size of the faces, edges and points you select.", "exam": "both", "lessons": "PN:R SS:F RE:R SP:R TH:R YD:R VA:R TS:T CD:T DC:T RM:T", "icon": "tools__measure" }
    ]
   },
@@ -257,10 +257,10 @@
    "summary": "Model one feature, then repeat it.",
    "check": "Cut one slot in a disk and pattern it six times. Change the count to eight. The spacing updates.",
    "skills": [
-    { "name": "Circular Pattern", "what": "Repeats a feature about an axis, with an instance count and spacing.", "exam": "both", "lessons": "PN:F BR:T PF:V WF:T", "icon": "features__circular_pattern" },
-    { "name": "Linear Pattern", "what": "Repeats a feature along one or two directions.", "exam": "both", "lessons": "PF:V LR:T", "clicks": "extrude-blind", "icon": "features__linear_pattern" },
+    { "name": "Circular Pattern", "what": "Repeats a feature about an axis, with an instance count and spacing.", "exam": "both", "lessons": "PN:F BR:T PF:V WF:T", "clicks": "circular-bolt-circle", "icon": "features__circular_pattern" },
+    { "name": "Linear Pattern", "what": "Repeats a feature along one or two directions.", "exam": "both", "lessons": "PF:V LR:T", "clicks": "linear-one-direction linear-two-directions", "icon": "features__linear_pattern" },
     { "name": "Fill Pattern", "what": "Fills a boundary with copies of a feature, such as a vent grille.", "exam": "both", "lessons": "", "icon": "features__fill_patterns" },
-    { "name": "Mirror (feature)", "what": "Copies a feature across a plane. Use it instead of mirroring the sketch.", "exam": "both", "lessons": "CY:F RE:R VB:R YK:R TH:R", "icon": "features__mirror_feature" }
+    { "name": "Mirror (feature)", "what": "Copies a feature across a plane. Use it instead of mirroring the sketch.", "exam": "both", "lessons": "CY:F RE:R VB:R YK:R TH:R", "clicks": "mirror-feature", "icon": "features__mirror_feature" }
    ]
   },
   {

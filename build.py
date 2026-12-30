@@ -5,12 +5,20 @@ MATE = ('Width', 'Gear', 'Screw')
 RELATION = ('Midpoint', 'Vertical', 'Equal', 'Symmetric', 'Concentric', 'Tangent')
 data = json.loads((SRC / 'skills.json').read_text(encoding='utf8'))
 skills, use = {}, {}
+buddy = json.loads((SRC / 'buddy.json').read_text(encoding='utf8'))
+BUDDY_CMD = {h: c for c in buddy for h in [c['h']] + [s['h'] for s in c['s']]}
+for c in buddy: c['k'] = []
 for t in data['topics']:
     for i, s in enumerate(t['skills']):
         key, name = f"{t['id']}-{i}", s['name']
         if t['id'] == 'mates' or (t['id'] == 'advmates' and name in MATE): name += ' mate'
         if t['id'] == 'relations' and name in RELATION: name += ' relation'
         skills[key] = [name, {'CSWA': 1, 'CSWP': 2, 'both': 3}[s['exam']], s['what']]
+        # 'clicks' names the Modeling Buddy sequences that show the skill. The first one is the link.
+        for h in s.get('clicks', '').split():
+            assert h in BUDDY_CMD, f'{h} is not in src/buddy.json. Run buddy.cjs.'
+            if key not in BUDDY_CMD[h]['k']: BUDDY_CMD[h]['k'].append(key)
+        if s.get('clicks'): skills[key].append(s['clicks'].split()[0])
         # CODE:level. F teaches it, V shows it, R practices it, T uses it in an assignment (a side quest).
         for c in s['lessons'].split():
             code, level = c.split(':'); code = code.split('#')[0]
@@ -21,12 +29,13 @@ MIME = {'.webp': 'image/webp', '.svg': 'image/svg+xml'}
 pics = {f.stem: f'data:{MIME[f.suffix]};base64,' + base64.b64encode(f.read_bytes()).decode()
         for f in sorted((SRC / 'pictures').iterdir()) if f.stem != 'gear-build'}
 gears = re.sub(r' xmlns="[^"]+"', '', (SRC / 'pictures/gear-build.svg').read_text())
-js = f'const SK={json.dumps(skills)},USE={json.dumps(use)},PIC={json.dumps(pics)},GEARS={json.dumps(gears)};'
+js = f'const SK={json.dumps(skills)},USE={json.dumps(use)},PIC={json.dumps(pics)},GEARS={json.dumps(gears)},BUDDY={json.dumps(buddy)};'
 page = (SRC / 'page.html').read_text(encoding='utf8')
 assert page.count('/*DATA*/') == 1
+for c in buddy: assert f"'{c['h']}'" in page, f"{c['h']}: add this Modeling Buddy command to MBS in src/page.html"
 out = pathlib.Path(__file__).parent / 'index.html'
 out.write_text(page.replace('/*DATA*/', js), encoding='utf8')
-print(f'index.html {out.stat().st_size // 1024} KB, {len(skills)} skills, {len(pics)} pictures')
+print(f'index.html {out.stat().st_size // 1024} KB, {len(skills)} skills, {len(pics)} pictures, {len(buddy)} Modeling Buddy commands')
 
 # timed exams: one page, drawings stay beside it in exam/drawings/
 QUEST = {'screw-bit': 'sb', 'hex-key': 'hk', 'tank': 'tk', 'bearing-cage': 'bc', 'brake-rotor': 'br'}

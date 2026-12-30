@@ -47,7 +47,7 @@ if new is None:
 elif json.loads(new) != json.loads(old):
     if APPLY:
         (SRC / 'skills.json').write_bytes(new)
-        fixed.append('skills.json copied. Check the skill counts typed in src/page.html.')
+        fixed.append('skills.json copied.')
     else:
         todo.append('skills.json changed.')
 
@@ -155,6 +155,18 @@ for p in sorted(linked - live):
 for p in sorted(live - used):
     if not any(p.startswith(i) for i in lock['pages_left_out']):
         todo.append(f'{p} is live on the tutorials site but not on the map. Add it, or list it in pages_left_out.')
+
+# 6. The Modeling Buddy's commands and sequences, read from its page
+raw = read('me1670-tutorials', 'modeling-buddy/index.html')
+if raw is not None and sha(raw) != lock.get('buddy'):
+    if APPLY:
+        with tempfile.TemporaryDirectory() as t:
+            (pathlib.Path(t) / 'index.html').write_bytes(raw)
+            subprocess.run(['node', str(HERE / 'buddy.cjs'), f'{t}/index.html'], check=True)
+        lock['buddy'] = sha(raw)
+        fixed.append('Modeling Buddy commands and pictures read again. A new command also needs a place in MBS in src/page.html.')
+    else:
+        todo.append('The Modeling Buddy page changed.')
 
 if APPLY or REVIEWED:
     dump(SRC / 'sync.json', lock, indent=1)

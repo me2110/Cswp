@@ -1,0 +1,522 @@
+[
+ {
+  "h": "extrude",
+  "cmd": "Extruded Boss/Base",
+  "shape": "Constant profile",
+  "ex": "Brackets, plates, clevises and heat sinks",
+  "s": [
+   {
+    "h": "extrude-blind",
+    "name": "One direction",
+    "when": "The solid starts on the sketch plane and extends to one side.",
+    "set": "Blind, 50 mm",
+    "p": 0
+   },
+   {
+    "h": "extrude-mid-plane",
+    "name": "Centered on the plane",
+    "when": "The solid is symmetric about the sketch plane, half on each side.",
+    "set": "Mid Plane, 24 mm",
+    "p": 0
+   },
+   {
+    "h": "extrude-two-directions",
+    "name": "Different depth each way",
+    "when": "The sketch plane sits inside the solid, but not at its center.",
+    "set": "Direction 1 + Direction 2",
+    "p": 0
+   },
+   {
+    "h": "extrude-offset",
+    "name": "Starts away from the plane",
+    "when": "There is a set distance between the sketch plane and the solid.",
+    "set": "From: Offset, 15 mm",
+    "p": 0
+   },
+   {
+    "h": "extrude-up-to-surface",
+    "name": "Up to a surface",
+    "when": "The end follows another face, flat or curved.",
+    "set": "Up To Surface",
+    "p": 0
+   },
+   {
+    "h": "extrude-draft",
+    "name": "With sloped sides",
+    "when": "The sides taper so a molded or cast part releases from its tool.",
+    "set": "Draft On/Off, 8°",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "revolve",
+  "cmd": "Revolved Boss/Base",
+  "shape": "Profile turned about an axis",
+  "ex": "Pulleys, bearings, guards and shafts",
+  "s": [
+   {
+    "h": "revolve-360",
+    "name": "All the way around",
+    "when": "The solid is round, with the same profile at every angle.",
+    "set": "Blind, 360°",
+    "p": 0
+   },
+   {
+    "h": "revolve-one-direction",
+    "name": "Part of a turn, one side",
+    "when": "The solid starts on the sketch plane and turns to one side.",
+    "set": "Blind, 270°",
+    "p": 0
+   },
+   {
+    "h": "revolve-mid-plane",
+    "name": "Centered on the plane",
+    "when": "The solid is symmetric about the sketch plane, half the angle on each side.",
+    "set": "Mid Plane, 180°",
+    "p": 0
+   },
+   {
+    "h": "revolve-two-directions",
+    "name": "Different angle each way",
+    "when": "The sketch plane sits inside the solid, but not at its center.",
+    "set": "Direction1 + Direction2",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "sweep",
+  "cmd": "Swept Boss/Base",
+  "shape": "Profile along a path",
+  "ex": "Handles, tubes, bottles and screw threads",
+  "s": [
+   {
+    "h": "sweep-round",
+    "name": "Round bar",
+    "when": "Handles, hooks, wire and rod that follow a path.",
+    "set": "Circular Profile, 12 mm",
+    "p": 0
+   },
+   {
+    "h": "sweep-tube",
+    "name": "Tube",
+    "when": "A pipe or tube with one wall thickness.",
+    "set": "Circular Profile + Thin Feature",
+    "p": 0
+   },
+   {
+    "h": "sweep-profile",
+    "name": "Any other profile",
+    "when": "The cross section is not a circle.",
+    "set": "Sketch Profile, 25 by 5 mm",
+    "p": 0
+   },
+   {
+    "h": "sweep-guide-curves",
+    "name": "Guide curves",
+    "when": "The cross section changes along the path and follows curves that you draw.",
+    "set": "Ellipse, two guide curves",
+    "p": 1
+   },
+   {
+    "h": "sweep-twist",
+    "name": "Twist along the path",
+    "when": "A thread or spiral with a profile you draw at 90° to the axis.",
+    "set": "Specify Twist Value, 3.5 revolutions",
+    "p": 1
+   }
+  ]
+ },
+ {
+  "h": "loft",
+  "cmd": "Lofted Boss/Base",
+  "shape": "Profile that changes shape",
+  "ex": "Ducts, crane hooks, crank arms and propellers",
+  "s": [
+   {
+    "h": "loft-two-profiles",
+    "name": "Two profiles on parallel planes",
+    "when": "The cross section changes size or shape between two planes.",
+    "set": "Two profiles, 300 mm apart",
+    "p": 0
+   },
+   {
+    "h": "loft-square-to-round",
+    "name": "Square to round",
+    "when": "The profiles have different shapes. Split the circle so both have four vertices.",
+    "set": "Circle split into four arcs",
+    "p": 0
+   },
+   {
+    "h": "loft-constraints",
+    "name": "Start and end constraints",
+    "when": "The surface must leave a profile square to its plane, for example to continue a straight duct.",
+    "set": "Normal To Profile at both ends",
+    "p": 1
+   },
+   {
+    "h": "loft-guide-curves",
+    "name": "Guide curves",
+    "when": "The side of the part follows a curve that you define.",
+    "set": "Three profiles, two guide curves",
+    "p": 1
+   },
+   {
+    "h": "loft-closed",
+    "name": "Closed loft",
+    "when": "The solid is a loop, and its cross section changes on the way around.",
+    "set": "Four profiles on two planes, Close loft",
+    "p": 1
+   },
+   {
+    "h": "loft-between-faces",
+    "name": "Connect two solids",
+    "when": "An arm, handle or duct must run smoothly from one solid into another. Loft between their faces, with no extra sketch.",
+    "set": "Two faces, Tangency To Face",
+    "p": 1
+   },
+   {
+    "h": "loft-cut-naca-duct",
+    "name": "NACA duct in a domed panel",
+    "when": "An air inlet sits flush in a curved surface, such as an aerospace blister panel.",
+    "set": "Two profiles, Normal To Profile",
+    "p": 1
+   },
+   {
+    "h": "loft-propeller",
+    "name": "Twisted propeller",
+    "when": "A blade changes chord and angle from root to tip. Loft one blade, then pattern it.",
+    "set": "Three NACA 4412 profiles",
+    "p": 1
+   }
+  ]
+ },
+ {
+  "h": "cut",
+  "cmd": "Extruded Cut",
+  "shape": "Constant profile",
+  "ex": "Keyways, slots and square ends",
+  "s": [
+   {
+    "h": "cut-blind",
+    "name": "To a set depth",
+    "when": "A pocket or blind hole with a floor.",
+    "set": "Blind, 4 mm",
+    "p": 0
+   },
+   {
+    "h": "cut-through-all",
+    "name": "All the way through",
+    "when": "A hole or slot that must stay open when the thickness changes.",
+    "set": "Through All",
+    "p": 0
+   },
+   {
+    "h": "cut-through-both",
+    "name": "Through both sides",
+    "when": "The sketch plane is inside the part and the cut leaves both faces.",
+    "set": "Through All - Both",
+    "p": 0
+   },
+   {
+    "h": "cut-flip-side",
+    "name": "Everything outside the sketch",
+    "when": "You know the shape that stays, not the shape that is removed.",
+    "set": "Flip side to cut, 16 mm",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "revolve-cut",
+  "cmd": "Revolved Cut",
+  "shape": "Profile turned about an axis",
+  "ex": "O-ring grooves, stop slots and undercuts",
+  "s": [
+   {
+    "h": "revolve-cut-360",
+    "name": "All the way around",
+    "when": "A groove, taper or undercut on a round part.",
+    "set": "Blind, 360°",
+    "p": 0
+   },
+   {
+    "h": "revolve-cut-partial",
+    "name": "Part of a turn",
+    "when": "A slot or window that covers a set angle.",
+    "set": "Mid Plane, 120°",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "hole",
+  "cmd": "Hole Wizard",
+  "shape": "Hole for a screw",
+  "ex": "Counterbores, tapped holes and bearing seats",
+  "s": [
+   {
+    "h": "hole-counterbore",
+    "name": "Socket head screw, head flush",
+    "when": "A cap screw passes through and its head sits below the surface.",
+    "set": "Counterbore, M8, Through All",
+    "p": 0
+   },
+   {
+    "h": "hole-tapped",
+    "name": "Tapped hole",
+    "when": "A screw threads directly into this part.",
+    "set": "Straight Tap, M8x1.25, Blind",
+    "p": 0
+   },
+   {
+    "h": "hole-several",
+    "name": "Same hole at several points",
+    "when": "A pattern of identical screw holes on one face.",
+    "set": "Counterbore, M8, two points",
+    "p": 0
+   },
+   {
+    "h": "hole-custom-profile",
+    "name": "Custom profile, bearing seat",
+    "when": "The hole you need is not in the Hole Wizard library. Edit the profile sketch of the closest one.",
+    "set": "M8 counterbore, edited for a 608 bearing",
+    "p": 1
+   }
+  ]
+ },
+ {
+  "h": "fillet",
+  "cmd": "Fillet",
+  "shape": "Round an edge",
+  "ex": "Grips, inside corners and smooth edges",
+  "s": [
+   {
+    "h": "fillet-edge",
+    "name": "One edge",
+    "when": "An inside corner that carries load needs a radius.",
+    "set": "Constant size, 6 mm",
+    "p": 0
+   },
+   {
+    "h": "fillet-edges",
+    "name": "Several edges, one radius",
+    "when": "The edges must always share the same radius.",
+    "set": "Two edges, 10 mm",
+    "p": 0
+   },
+   {
+    "h": "fillet-face",
+    "name": "Every edge of a face",
+    "when": "The whole outline of a face needs a radius.",
+    "set": "One face, 3 mm",
+    "p": 0
+   },
+   {
+    "h": "fillet-equation",
+    "name": "Outside radius by equation",
+    "when": "A wall must keep the same thickness around a bend.",
+    "set": "Inside radius + wall thickness",
+    "p": 1
+   }
+  ]
+ },
+ {
+  "h": "chamfer",
+  "cmd": "Chamfer",
+  "shape": "Bevel an edge",
+  "ex": "Weld preparation, lead-ins and sharp edges",
+  "s": [
+   {
+    "h": "chamfer-angle",
+    "name": "Distance and angle",
+    "when": "The bevel has a set width and a set angle, such as a weld preparation.",
+    "set": "6 mm at 60°",
+    "p": 0
+   },
+   {
+    "h": "chamfer-equal",
+    "name": "Equal distances",
+    "when": "The bevel removes the same distance from both faces.",
+    "set": "Distance Distance, 1 mm",
+    "p": 0
+   },
+   {
+    "h": "chamfer-face",
+    "name": "Every edge of a face",
+    "when": "All the edges around a face need the same small bevel.",
+    "set": "One face, 1 mm at 45°",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "shell",
+  "cmd": "Shell",
+  "shape": "Hollow a solid",
+  "ex": "Enclosures, ducts and housings",
+  "s": [
+   {
+    "h": "shell-open",
+    "name": "Open on one face",
+    "when": "A box, cup or cover with one wall thickness.",
+    "set": "2 mm, one face removed",
+    "p": 0
+   },
+   {
+    "h": "shell-two-faces",
+    "name": "Open on two faces",
+    "when": "A duct, channel or guard that is open on more than one side.",
+    "set": "2 mm, two faces removed",
+    "p": 0
+   },
+   {
+    "h": "shell-thicker-wall",
+    "name": "One thicker wall",
+    "when": "One wall carries screws or more load than the others.",
+    "set": "2 mm, one wall 6 mm",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "linear",
+  "cmd": "Linear Pattern",
+  "shape": "Rows and grids",
+  "ex": "Slots, ribs and tapped holes",
+  "s": [
+   {
+    "h": "linear-one-direction",
+    "name": "One direction",
+    "when": "Equal copies in one row, such as slots, ribs or vents.",
+    "set": "6 slots, 25 mm apart",
+    "p": 0
+   },
+   {
+    "h": "linear-two-directions",
+    "name": "Rows and columns",
+    "when": "A grid of equal features on one face.",
+    "set": "4 × 3 holes, 50 mm apart",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "circular-bolt-circle",
+  "cmd": "Circular Pattern",
+  "shape": "Copies around an axis",
+  "ex": "Bolt circles, spokes and vanes",
+  "s": [
+   {
+    "h": "circular-bolt-circle",
+    "name": "Around a full circle",
+    "when": "Copies around an axis",
+    "set": "6 holes, 360° equal spacing",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "mirror-feature",
+  "cmd": "Mirror",
+  "shape": "Two matching sides",
+  "ex": "Mounting feet, arms and bosses",
+  "s": [
+   {
+    "h": "mirror-feature",
+    "name": "Both sides of a plane",
+    "when": "Two matching sides",
+    "set": "A foot and its hole, about the Right Plane",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "planes",
+  "cmd": "Reference Geometry",
+  "shape": "New plane or axis",
+  "ex": "Angled ports, lofts and midplanes",
+  "s": [
+   {
+    "h": "plane-offset",
+    "name": "Plane at a distance",
+    "when": "The next sketch sits a set distance from a flat face.",
+    "set": "Offset, 70 mm from a face",
+    "p": 0
+   },
+   {
+    "h": "plane-angle",
+    "name": "Plane at an angle",
+    "when": "A port, boss or cut is tilted from the faces of the part.",
+    "set": "45° to the top face",
+    "p": 0
+   },
+   {
+    "h": "plane-midway",
+    "name": "Plane midway",
+    "when": "You need the middle of a part, and no default plane is there.",
+    "set": "Midway between two references",
+    "p": 0
+   },
+   {
+    "h": "axis",
+    "name": "Axis of a round face",
+    "when": "A later feature or mate needs a centerline by name.",
+    "set": "Cylindrical/Conical Face",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "mass",
+  "cmd": "Material and Mass",
+  "shape": "Material and mass",
+  "ex": "Set the density, then read the mass",
+  "s": [
+   {
+    "h": "mass-material",
+    "name": "Set the material",
+    "when": "The part is new, or the mass looks wrong.",
+    "set": "ABS",
+    "p": 0
+   },
+   {
+    "h": "mass-properties",
+    "name": "Read the mass",
+    "when": "A question or a specification asks for mass, volume or center of mass.",
+    "set": "Mass and center of mass",
+    "p": 0
+   }
+  ]
+ },
+ {
+  "h": "combine",
+  "cmd": "Combine",
+  "shape": "Join, cut or intersect bodies",
+  "ex": "Pipe tees, valve manifolds and pulls",
+  "s": [
+   {
+    "h": "combine-add",
+    "name": "Join bodies",
+    "when": "Two overlapping solids become one part.",
+    "set": "Add",
+    "p": 1
+   },
+   {
+    "h": "combine-subtract",
+    "name": "Cut one body with another",
+    "when": "The cut has the shape of another solid, such as a set of passages or a mold cavity.",
+    "set": "Subtract",
+    "p": 1
+   },
+   {
+    "h": "combine-common",
+    "name": "Keep only the overlap",
+    "when": "The part is defined by two outlines from two directions.",
+    "set": "Common",
+    "p": 1
+   }
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 Reads the released branches (main, and spring-2027 for the tutorials) of the clones beside this folder:
 me1670, me1670-assets and me1670-tutorials. What was used last time is in src/sync.json.
 """
-import csv, hashlib, io, json, pathlib, re, subprocess, sys, tempfile
+import csv, hashlib, io, json, math, pathlib, re, subprocess, sys, tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 SRC = HERE / 'src'
@@ -83,11 +83,41 @@ for e in bank['exams']:
 if APPLY:
     dump(SRC / 'exams.json', bank, indent=1)
 
+# 2b. The item banks behind side quest questions. A question names its family, its item and its letters.
+quests = json.loads((SRC / 'quests.json').read_text(encoding='utf8'))
+for o in quests:
+    for q in (q for s in o['s'] for q in s.get('q', []) if 'fam' in q):
+        raw = read('me1670', f"src/itembank/families/{q['fam']}/sweep.csv")
+        if raw is None:
+            todo.append(f"{o['name']}: sweep.csv is missing in me1670.")
+            continue
+        now = []
+        for r in csv.DictReader(io.StringIO(raw.decode())):
+            if r['item'] == q['item']:
+                # the item bank kit's accept_range: 0.25 percent, rounded outward to 2 decimals
+                m = float(r['mass'])
+                now.append({'c': q['code'] + (f"-{int(r['variant']):02d}" if int(r['variant']) else ''),
+                            'v': [r[c] for c in q['cols']], 'x': [f'{float(r[c]):g}' for c in 'XYZ'],
+                            'm': lock['materials'][r['material']], 'a': f'{m:.2f}',
+                            'r': [math.floor(m * .9975 * 100 + 1e-9) / 100, math.ceil(m * 1.0025 * 100 - 1e-9) / 100]})
+        if now != q.get('bank'):
+            if APPLY:
+                q['bank'] = now
+                fixed.append(f"{o['name']} {q['code']}: {len(now)} versions copied.")
+            else:
+                todo.append(f"{o['name']} {q['code']}: the values or masses changed.")
+if APPLY:
+    dump(SRC / 'quests.json', quests, indent=1)
+
 
 # 3. Drawings and pictures
 def render(raw, page, dest, size):
     from PIL import Image
     dest = HERE / dest
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if dest.suffix.upper() == '.SLDPRT':
+        dest.write_bytes(raw)
+        return
     if dest.suffix == '.pdf':
         import pikepdf
         d = pikepdf.open(io.BytesIO(raw))

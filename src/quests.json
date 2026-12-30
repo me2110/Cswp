@@ -1241,7 +1241,7 @@
       "n": "Assembly",
       "img": "files/dc/daisy-assembly.webp",
       "pdf": "files/dc/daisy-assembly.pdf",
-      "alt": "Assembly drawing of the Daisy Cylinders mechanism, ANSI C, scale 1 to 2, third angle projection. Top view: five capsules bolted in a ring around the crank, 5X 72 degrees apart, each with a piston inside. Section A-A, through the capsule that holds the queen piston: the crank journal turns in the hub formed by the capsules, held between its disk above and its shoulder below. The queen piston sits on the crankpin under a retaining ring, and the court pistons hang below its plate on pins. Across from it, a screw with two washers and a nut clamps two half-thickness capsule tabs. Exploded view with item numbers. Parts list: item 1, quantity 5, capsule, 6061-t6 aluminum; item 2, quantity 1, queen piston, 6061-t6 aluminum; item 3, quantity 4, court piston, 6061-t6 aluminum; item 4, quantity 1, crank, 6061-t6 aluminum; item 5, quantity 4, pin, 6061-t6 aluminum; item 6, quantity 4, external retaining ring, 1/2 in shaft, spring steel; item 7, quantity 1, external retaining ring, 3/4 in shaft, spring steel; item 8, quantity 5, socket head cap screw, 1/4-20 x 1.50, alloy steel; item 9, quantity 10, flat washer, 1/4, steel; item 10, quantity 5, hex nut, 1/4-20, steel. Note: fit the capsules around the crank journal, then install the screws. The crank cannot go in after the capsules are joined. Drawn by M. Jacobson, December 2026. Opens the PDF.",
+      "alt": "Assembly drawing of the Daisy Cylinders mechanism, ANSI C, scale 1 to 2, third angle projection. Top view: five capsules bolted in a ring around the crank, 5X 72 degrees apart, each with a piston inside. Section A-A, through the capsule that holds the queen piston: the crank journal turns in the hub formed by the capsules, held between its disk above and its shoulder below. The queen piston sits on the crankpin under a retaining ring, and the court pistons hang below its plate on pins. Across from it, a screw with two washers and a nut clamps two half-thickness capsule tabs. Exploded view with item numbers. Bill of materials: item 1, quantity 5, capsule, 6061-t6 aluminum; item 2, quantity 1, queen piston, 6061-t6 aluminum; item 3, quantity 4, court piston, 6061-t6 aluminum; item 4, quantity 1, crank, 6061-t6 aluminum; item 5, quantity 4, pin, 6061-t6 aluminum; item 6, quantity 4, external retaining ring, 1/2 in shaft, spring steel; item 7, quantity 1, external retaining ring, 3/4 in shaft, spring steel; item 8, quantity 5, socket head cap screw, 1/4-20 x 1.50, alloy steel; item 9, quantity 10, flat washer, 1/4, steel; item 10, quantity 5, hex nut, 1/4-20, steel. Note: fit the capsules around the crank journal, then install the screws. The crank cannot go in after the capsules are joined. Drawn by M. Jacobson, December 2026. Opens the PDF.",
       "w": 2200,
       "h": 1700
      },
@@ -1936,127 +1936,2208 @@
   "id": "gp",
   "name": "That Green Part",
   "units": "MMGS",
-  "intro": "Analyze a part someone else modeled, then change it three times. This is the hardest type of question on the CSWP.",
+  "intro": "Edit a part someone else modeled, then revise it three times. This prepares you for one of the most difficult problems on the CSWP exam, known as the Green Part. It is not a copy of the exam part.",
   "s": [
    {
-    "h": "Study the part",
+    "h": "Match the drawing",
     "p": [
-     "You do not model this part. Open the file and compare its features with the drawing. No final condition has a sharp edge."
+     "The part is a rocker link. It turns on its pivot bore and transfers the force of a pushrod to a shock absorber held in the fork.",
+     "Download the part and study how it was made before you change anything. Roll back through the FeatureManager design tree and find the sketch or feature that controls each dimension on the drawing. Then edit the part to the values below.",
+     "Every edge has an R1 fillet at the end of each question, and the fillets go on last. Save a copy after each question, so you can return to it."
     ],
     "files": [
      [
-      "CSWP4_That_Green_Part.SLDPRT",
-      "files/gp/CSWP4_That_Green_Part.SLDPRT"
+      "That_Green_Part_Start.SLDPRT",
+      "files/gp/That_Green_Part_Start.SLDPRT"
+     ]
+    ],
+    "links": [
+     [
+      "Rotate and section the part in 3D",
+      "https://me1670.martinjacobson.com/part-viewer/pro-that-green-part/?q=Q1"
      ]
     ],
     "dw": [
      {
-      "n": "Stage 1",
-      "img": "files/gp/cswp4-that-green-part-all-stages.webp",
-      "pdf": "files/gp/cswp4-that-green-part-all-stages.pdf",
-      "alt": "That Green Part, Stage 1 drawing: front and side views, Section A-A at 2 to 1, and a 3D view. Dimensions include 30.00, 20.00, 12.50, 5.00, 3.00, 25.00, 42.00, 15.00, diameter 20.00 and 10.00 holes, diameter 5.00 and 10.00, R7.50, and 5.00 TYP.",
-      "w": 1430,
-      "h": 1105
+      "n": "Drawing sheet 1 of 3",
+      "img": "files/gp/green-part-sheet1.webp",
+      "pdf": "files/gp/green-part-sheet1.pdf",
+      "alt": "Engineering drawing of a rocker link, sheet 1 of 3, the solid part, at scale 1.5 to 1 in millimeters, third angle projection. The front view shows two arms that meet at a pivot bore of diameter 24 in a round boss of radius 24. One arm runs right to the shock bore at distance A. The other runs up to the pushrod bore at distance B. The angle between the arms is C. Both outer bores have diameter 12 and the arm ends have radius 14. The inside corner between the arms has radius 15. A tapered window in the right arm leaves a rim of 8 along both sides, starts 32 from the pivot bore and ends 22 from the shock bore. The top view shows the hub with thickness E. The right arm splits into a fork with an opening D and two plates 7 thick. Each fork face is at angle J to the plane of symmetry, from a sharp corner 34 from the pivot bore. The crotch has radius 4 and the six bends have radius 6. A shaded view shows the part. Notes: all edges R1 unless shown. The part is symmetric about the plane through the middle of the hub thickness. X, Y and Z are the overall length, height and width, for reference. Values of the letters are given in each question.",
+      "w": 2200,
+      "h": 1700
      }
-    ]
-   },
-   {
-    "h": "Stage 2",
-    "p": [
-     "Change the part to match the drawing. Any dimension not given is unchanged, and some of the given dimensions may be unchanged too."
     ],
-    "dw": [
-     {
-      "n": "Stage 2",
-      "img": "files/gp/cswp4-that-green-part-all-stages-2.webp",
-      "pdf": "files/gp/cswp4-that-green-part-all-stages.pdf",
-      "alt": "That Green Part, Stage 2 drawing: Section D-D at 2 to 1 shows a 60 degree angle, 2.50 wall widths, 10.00, and 4.00. Front and side views include 5.00 TYP, R2.00, and 25.00.",
-      "w": 1430,
-      "h": 1105
-     }
+    "img": [
+     [
+      "files/gp/green-part-stages.webp",
+      "Three pictures of the same green rocker link with two arms, one of them split into a fork. First the solid part. Then the part with a pocket in both sides. Then the part with a pocket in the front side only, turned to show that its back side is solid.",
+      1500,
+      428
+     ]
     ],
     "q": [
      {
-      "t": "Surface area of the part",
-      "o": [
-       "4325.28 mm²",
-       "4628.35 mm²",
-       "4498.16 mm²"
+      "t": "Mass of the part",
+      "u": "g",
+      "fam": "that_green_part",
+      "item": "Q1",
+      "code": "Q1",
+      "cols": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "J"
       ],
-      "c": 1
+      "chk": "https://me1670.martinjacobson.com/step-check/pro-that-green-part/",
+      "fb": "Check the material first. Then measure A, B and C between the bore axes, D between the inside faces of the fork, E across the hub, and J from the plane of symmetry to a sloped face of the fork. Both sides of the fork bend at J. The fork plates stay 7 thick when D changes, so the depth of Boss-Extrude1 has to change with D: it is D + 14. Confirm that every edge still has its R1 fillet.",
+      "bank": [
+       {
+        "c": "Q1",
+        "v": [
+         "94",
+         "62",
+         "100",
+         "28",
+         "18",
+         "40"
+        ],
+        "x": [
+         "132.77",
+         "99.06",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "236.17",
+        "r": [
+         235.57,
+         236.77
+        ]
+       }
+      ]
      }
     ]
    },
    {
-    "h": "Stage 3",
+    "h": "Change the values",
     "p": [
-     "Change the part again and use titanium, 4600 kg/m³."
+     "Edit the solid part again. Drawing sheet 1 still applies. The drawing is not redrawn for your values. Use the numbers, not the picture."
+    ],
+    "links": [
+     [
+      "Rotate and section the part in 3D",
+      "https://me1670.martinjacobson.com/part-viewer/pro-that-green-part/?q=Q2"
+     ]
     ],
     "dw": [
      {
-      "n": "Stage 3",
-      "img": "files/gp/cswp4-that-green-part-all-stages-3.webp",
-      "pdf": "files/gp/cswp4-that-green-part-all-stages.pdf",
-      "alt": "That Green Part, Stage 3 drawing: Section A-A and Section C-C at 2 to 1, Detail B at 10 to 1 showing R0.50 fillets and 1.00 wall typical, and Detail D at 5 to 1 showing 1.00 and 2.00.",
-      "w": 1430,
-      "h": 1105
+      "n": "Drawing sheet 1 of 3",
+      "img": "files/gp/green-part-sheet1.webp",
+      "pdf": "files/gp/green-part-sheet1.pdf",
+      "alt": "Engineering drawing of a rocker link, sheet 1 of 3, the solid part, at scale 1.5 to 1 in millimeters, third angle projection. The front view shows two arms that meet at a pivot bore of diameter 24 in a round boss of radius 24. One arm runs right to the shock bore at distance A. The other runs up to the pushrod bore at distance B. The angle between the arms is C. Both outer bores have diameter 12 and the arm ends have radius 14. The inside corner between the arms has radius 15. A tapered window in the right arm leaves a rim of 8 along both sides, starts 32 from the pivot bore and ends 22 from the shock bore. The top view shows the hub with thickness E. The right arm splits into a fork with an opening D and two plates 7 thick. Each fork face is at angle J to the plane of symmetry, from a sharp corner 34 from the pivot bore. The crotch has radius 4 and the six bends have radius 6. A shaded view shows the part. Notes: all edges R1 unless shown. The part is symmetric about the plane through the middle of the hub thickness. X, Y and Z are the overall length, height and width, for reference. Values of the letters are given in each question.",
+      "w": 2200,
+      "h": 1700
      }
     ],
     "q": [
      {
       "t": "Mass of the part",
       "u": "g",
-      "a": "14.00",
-      "r": [
-       13.93,
-       14.07
+      "fam": "that_green_part",
+      "item": "F1",
+      "code": "Q2",
+      "cols": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "J"
+      ],
+      "chk": "https://me1670.martinjacobson.com/step-check/pro-that-green-part/",
+      "fb": "Measure each lettered dimension in the model, because a sketch can solve to the wrong side when an angle changes. Check that the window still starts 32 from the pivot bore, ends 22 from the shock bore and leaves a rim of 8. Then look for a rebuild error on the fillet. If Fillet1 still fails after your last edit, delete it and add R1 to every edge again.",
+      "bank": [
+       {
+        "c": "Q2-01",
+        "v": [
+         "98",
+         "68",
+         "110",
+         "28",
+         "19",
+         "60"
+        ],
+        "x": [
+         "149.26",
+         "101.9",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "263.14",
+        "r": [
+         262.48,
+         263.8
+        ]
+       },
+       {
+        "c": "Q2-02",
+        "v": [
+         "94",
+         "60",
+         "100",
+         "28",
+         "19",
+         "44"
+        ],
+        "x": [
+         "132.42",
+         "97.09",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "242.39",
+        "r": [
+         241.78,
+         243.0
+        ]
+       },
+       {
+        "c": "Q2-03",
+        "v": [
+         "94",
+         "62",
+         "90",
+         "32",
+         "17",
+         "54"
+        ],
+        "x": [
+         "132",
+         "100",
+         "46"
+        ],
+        "m": "6061 Alloy",
+        "a": "228.29",
+        "r": [
+         227.71,
+         228.87
+        ]
+       },
+       {
+        "c": "Q2-04",
+        "v": [
+         "96",
+         "60",
+         "95",
+         "26",
+         "16",
+         "58"
+        ],
+        "x": [
+         "134",
+         "97.77",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "217.11",
+        "r": [
+         216.56,
+         217.66
+        ]
+       },
+       {
+        "c": "Q2-05",
+        "v": [
+         "104",
+         "56",
+         "95",
+         "28",
+         "17",
+         "46"
+        ],
+        "x": [
+         "142",
+         "93.79",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "222.81",
+        "r": [
+         222.25,
+         223.37
+        ]
+       },
+       {
+        "c": "Q2-06",
+        "v": [
+         "90",
+         "54",
+         "115",
+         "32",
+         "16",
+         "40"
+        ],
+        "x": [
+         "140.82",
+         "86.94",
+         "46"
+        ],
+        "m": "6061 Alloy",
+        "a": "202.47",
+        "r": [
+         201.96,
+         202.98
+        ]
+       },
+       {
+        "c": "Q2-07",
+        "v": [
+         "92",
+         "62",
+         "115",
+         "30",
+         "17",
+         "42"
+        ],
+        "x": [
+         "146.2",
+         "94.19",
+         "44"
+        ],
+        "m": "6061 Alloy",
+        "a": "226.26",
+        "r": [
+         225.69,
+         226.83
+        ]
+       },
+       {
+        "c": "Q2-08",
+        "v": [
+         "88",
+         "68",
+         "115",
+         "32",
+         "16",
+         "52"
+        ],
+        "x": [
+         "144.74",
+         "99.63",
+         "46"
+        ],
+        "m": "6061 Alloy",
+        "a": "225.57",
+        "r": [
+         225.0,
+         226.14
+        ]
+       },
+       {
+        "c": "Q2-09",
+        "v": [
+         "98",
+         "70",
+         "85",
+         "28",
+         "18",
+         "50"
+        ],
+        "x": [
+         "136",
+         "107.73",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "253.03",
+        "r": [
+         252.39,
+         253.67
+        ]
+       },
+       {
+        "c": "Q2-10",
+        "v": [
+         "100",
+         "54",
+         "100",
+         "24",
+         "21",
+         "52"
+        ],
+        "x": [
+         "138",
+         "91.18",
+         "38"
+        ],
+        "m": "6061 Alloy",
+        "a": "252.76",
+        "r": [
+         252.12,
+         253.4
+        ]
+       },
+       {
+        "c": "Q2-11",
+        "v": [
+         "90",
+         "62",
+         "85",
+         "26",
+         "18",
+         "48"
+        ],
+        "x": [
+         "128",
+         "99.76",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "232.99",
+        "r": [
+         232.4,
+         233.58
+        ]
+       },
+       {
+        "c": "Q2-12",
+        "v": [
+         "98",
+         "68",
+         "90",
+         "28",
+         "17",
+         "54"
+        ],
+        "x": [
+         "136",
+         "106",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "240.44",
+        "r": [
+         239.83,
+         241.05
+        ]
+       },
+       {
+        "c": "Q2-13",
+        "v": [
+         "98",
+         "62",
+         "85",
+         "26",
+         "18",
+         "54"
+        ],
+        "x": [
+         "136",
+         "99.76",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "238.88",
+        "r": [
+         238.28,
+         239.48
+        ]
+       },
+       {
+        "c": "Q2-14",
+        "v": [
+         "98",
+         "70",
+         "100",
+         "28",
+         "19",
+         "44"
+        ],
+        "x": [
+         "138.16",
+         "106.94",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "264.07",
+        "r": [
+         263.4,
+         264.74
+        ]
+       },
+       {
+        "c": "Q2-15",
+        "v": [
+         "92",
+         "70",
+         "105",
+         "26",
+         "20",
+         "56"
+        ],
+        "x": [
+         "138.12",
+         "105.61",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "272.17",
+        "r": [
+         271.48,
+         272.86
+        ]
+       },
+       {
+        "c": "Q2-16",
+        "v": [
+         "94",
+         "58",
+         "115",
+         "30",
+         "20",
+         "52"
+        ],
+        "x": [
+         "146.51",
+         "90.57",
+         "44"
+        ],
+        "m": "6061 Alloy",
+        "a": "249.73",
+        "r": [
+         249.1,
+         250.36
+        ]
+       },
+       {
+        "c": "Q2-17",
+        "v": [
+         "100",
+         "64",
+         "90",
+         "26",
+         "16",
+         "40"
+        ],
+        "x": [
+         "138",
+         "102",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "222.91",
+        "r": [
+         222.35,
+         223.47
+        ]
+       },
+       {
+        "c": "Q2-18",
+        "v": [
+         "102",
+         "64",
+         "100",
+         "30",
+         "19",
+         "56"
+        ],
+        "x": [
+         "141.11",
+         "101.03",
+         "44"
+        ],
+        "m": "6061 Alloy",
+        "a": "257.00",
+        "r": [
+         256.35,
+         257.65
+        ]
+       },
+       {
+        "c": "Q2-19",
+        "v": [
+         "94",
+         "64",
+         "90",
+         "34",
+         "16",
+         "52"
+        ],
+        "x": [
+         "132",
+         "102",
+         "48"
+        ],
+        "m": "6061 Alloy",
+        "a": "221.93",
+        "r": [
+         221.37,
+         222.49
+        ]
+       },
+       {
+        "c": "Q2-20",
+        "v": [
+         "90",
+         "54",
+         "95",
+         "26",
+         "19",
+         "60"
+        ],
+        "x": [
+         "128",
+         "91.79",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "230.03",
+        "r": [
+         229.45,
+         230.61
+        ]
+       },
+       {
+        "c": "Q2-21",
+        "v": [
+         "96",
+         "68",
+         "110",
+         "26",
+         "19",
+         "44"
+        ],
+        "x": [
+         "147.26",
+         "101.9",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "259.26",
+        "r": [
+         258.61,
+         259.91
+        ]
+       },
+       {
+        "c": "Q2-22",
+        "v": [
+         "94",
+         "60",
+         "110",
+         "28",
+         "18",
+         "46"
+        ],
+        "x": [
+         "142.52",
+         "94.38",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "233.60",
+        "r": [
+         233.01,
+         234.19
+        ]
+       },
+       {
+        "c": "Q2-23",
+        "v": [
+         "92",
+         "66",
+         "85",
+         "28",
+         "17",
+         "42"
+        ],
+        "x": [
+         "130",
+         "103.75",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "231.12",
+        "r": [
+         230.54,
+         231.7
+        ]
+       },
+       {
+        "c": "Q2-24",
+        "v": [
+         "88",
+         "58",
+         "100",
+         "34",
+         "21",
+         "50"
+        ],
+        "x": [
+         "126.07",
+         "95.12",
+         "48"
+        ],
+        "m": "6061 Alloy",
+        "a": "254.74",
+        "r": [
+         254.1,
+         255.38
+        ]
+       },
+       {
+        "c": "Q2-25",
+        "v": [
+         "96",
+         "68",
+         "90",
+         "26",
+         "17",
+         "44"
+        ],
+        "x": [
+         "134",
+         "106",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "237.46",
+        "r": [
+         236.86,
+         238.06
+        ]
+       },
+       {
+        "c": "Q2-26",
+        "v": [
+         "90",
+         "62",
+         "115",
+         "24",
+         "19",
+         "52"
+        ],
+        "x": [
+         "144.2",
+         "94.19",
+         "38"
+        ],
+        "m": "6061 Alloy",
+        "a": "244.68",
+        "r": [
+         244.06,
+         245.3
+        ]
+       },
+       {
+        "c": "Q2-27",
+        "v": [
+         "96",
+         "54",
+         "115",
+         "30",
+         "18",
+         "42"
+        ],
+        "x": [
+         "146.82",
+         "86.94",
+         "44"
+        ],
+        "m": "6061 Alloy",
+        "a": "224.00",
+        "r": [
+         223.44,
+         224.56
+        ]
+       },
+       {
+        "c": "Q2-28",
+        "v": [
+         "102",
+         "56",
+         "105",
+         "28",
+         "17",
+         "46"
+        ],
+        "x": [
+         "144.49",
+         "92.09",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "222.12",
+        "r": [
+         221.56,
+         222.68
+        ]
+       }
       ]
      }
     ]
    },
    {
-    "h": "Stage 4",
+    "h": "Remove material from both sides",
     "p": [
-     "Change the part to its final condition."
+     "The hub becomes an I section and each fork plate becomes a channel that opens outward. The drawing is not redrawn for your values. Use the numbers, not the picture."
+    ],
+    "links": [
+     [
+      "Rotate and section the part in 3D",
+      "https://me1670.martinjacobson.com/part-viewer/pro-that-green-part/?q=Q3"
+     ]
     ],
     "dw": [
      {
-      "n": "Stage 4",
-      "img": "files/gp/cswp4-that-green-part-all-stages-4.webp",
-      "pdf": "files/gp/cswp4-that-green-part-all-stages.pdf",
-      "alt": "That Green Part, Stage 4 (final) drawing: Section B-B at 2 to 1 with 8.00, 3.00, and 2.50, Detail C at 10 to 1 with R0.50 fillet typical, and a front view with 1.00 wall typical, 2.00, diameter 14.00 and 10.00, 10.00, and 42.00.",
-      "w": 1430,
-      "h": 1105
+      "n": "Drawing sheet 2 of 3",
+      "img": "files/gp/green-part-sheet2.webp",
+      "pdf": "files/gp/green-part-sheet2.pdf",
+      "alt": "Engineering drawing of the same rocker link, sheet 2 of 3, with a pocket in both sides. The front view shows a pocket that follows the outline, the window and the three bores. Section M-M, along the right arm, shows an I shaped section at the pivot bore and channel shaped fork plates that open outward. Section N-N, through the pivot bore, shows the I section with a web of 2F. Detail P at 6 to 1 shows one fork plate at the shock bore: wall thickness F and floor thickness F. A shaded view shows the part. Notes: all edges R1 unless shown. Every pocket wall and floor has thickness F. X, Y and Z are the overall length, height and width, for reference. Dimensions not shown are on sheet 1.",
+      "w": 2200,
+      "h": 1700
      }
-    ],
-    "img": [
-     [
-      "files/gp/4-1.webp",
-      "The final green part rendered from the front, showing the two triangular plates, holes, and pockets.",
-      823,
-      578
-     ],
-     [
-      "files/gp/4-2.webp",
-      "The final green part with edges highlighted in light blue around its pocket and hole outlines.",
-      1025,
-      750
-     ],
-     [
-      "files/gp/4-3.webp",
-      "Section view of the final green part, cut to show the thin-walled channel shape of the webs, with blue cut faces.",
-      969,
-      690
-     ]
     ],
     "q": [
      {
-      "t": "Volume of the part",
-      "u": "mm³",
-      "a": "4440.66",
-      "r": [
-       4415.66,
-       4465.66
+      "t": "Mass of the part",
+      "u": "g",
+      "fam": "that_green_part",
+      "item": "F2",
+      "code": "Q3",
+      "cols": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "J"
+      ],
+      "chk": "https://me1670.martinjacobson.com/step-check/pro-that-green-part/",
+      "fb": "Measure the web at the hub. It is 2F thick, because each half of the part is shelled to a thickness of F and the halves meet at the plane of symmetry. A Shell on the whole part cannot leave that web. Roll back above the fillets, split the part at the plane of symmetry, shell each half with its outer faces removed, then combine the two bodies. Shelling one half and mirroring it gives the same mass, but the mirror forces both sides to match, which Q4 does not allow. Finish with R1 on every edge, the pocket edges included.",
+      "bank": [
+       {
+        "c": "Q3-01",
+        "v": [
+         "88",
+         "68",
+         "115",
+         "32",
+         "17",
+         "2.4",
+         "52"
+        ],
+        "x": [
+         "144.74",
+         "99.63",
+         "46"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "123.43",
+        "r": [
+         123.12,
+         123.74
+        ]
+       },
+       {
+        "c": "Q3-02",
+        "v": [
+         "104",
+         "64",
+         "115",
+         "30",
+         "17",
+         "2.5",
+         "60"
+        ],
+        "x": [
+         "159.05",
+         "96",
+         "44"
+        ],
+        "m": "AISI 304",
+        "a": "379.56",
+        "r": [
+         378.61,
+         380.51
+        ]
+       },
+       {
+        "c": "Q3-03",
+        "v": [
+         "100",
+         "68",
+         "90",
+         "26",
+         "17",
+         "2.5",
+         "54"
+        ],
+        "x": [
+         "138",
+         "106",
+         "40"
+        ],
+        "m": "Alloy Steel",
+        "a": "361.66",
+        "r": [
+         360.75,
+         362.57
+        ]
+       },
+       {
+        "c": "Q3-04",
+        "v": [
+         "102",
+         "64",
+         "110",
+         "30",
+         "16",
+         "2.8",
+         "58"
+        ],
+        "x": [
+         "151.89",
+         "98.14",
+         "44"
+        ],
+        "m": "6061 Alloy",
+        "a": "136.24",
+        "r": [
+         135.89,
+         136.59
+        ]
+       },
+       {
+        "c": "Q3-05",
+        "v": [
+         "102",
+         "60",
+         "105",
+         "34",
+         "20",
+         "2.3",
+         "48"
+        ],
+        "x": [
+         "145.53",
+         "95.96",
+         "48"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "126.94",
+        "r": [
+         126.62,
+         127.26
+        ]
+       },
+       {
+        "c": "Q3-06",
+        "v": [
+         "96",
+         "62",
+         "95",
+         "30",
+         "21",
+         "2.6",
+         "60"
+        ],
+        "x": [
+         "134",
+         "99.76",
+         "44"
+        ],
+        "m": "AISI 304",
+        "a": "404.79",
+        "r": [
+         403.77,
+         405.81
+        ]
+       },
+       {
+        "c": "Q3-07",
+        "v": [
+         "100",
+         "66",
+         "95",
+         "30",
+         "21",
+         "2.5",
+         "58"
+        ],
+        "x": [
+         "138",
+         "103.75",
+         "44"
+        ],
+        "m": "Alloy Steel",
+        "a": "389.74",
+        "r": [
+         388.76,
+         390.72
+        ]
+       },
+       {
+        "c": "Q3-08",
+        "v": [
+         "94",
+         "60",
+         "115",
+         "34",
+         "16",
+         "2.7",
+         "42"
+        ],
+        "x": [
+         "147.36",
+         "92.38",
+         "48"
+        ],
+        "m": "6061 Alloy",
+        "a": "124.55",
+        "r": [
+         124.23,
+         124.87
+        ]
+       },
+       {
+        "c": "Q3-09",
+        "v": [
+         "92",
+         "66",
+         "100",
+         "26",
+         "16",
+         "2.7",
+         "34"
+        ],
+        "x": [
+         "131.46",
+         "103",
+         "40"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "131.26",
+        "r": [
+         130.93,
+         131.59
+        ]
+       },
+       {
+        "c": "Q3-10",
+        "v": [
+         "90",
+         "66",
+         "85",
+         "26",
+         "20",
+         "2.3",
+         "56"
+        ],
+        "x": [
+         "128",
+         "103.75",
+         "40"
+        ],
+        "m": "AISI 304",
+        "a": "353.88",
+        "r": [
+         352.99,
+         354.77
+        ]
+       },
+       {
+        "c": "Q3-11",
+        "v": [
+         "100",
+         "70",
+         "100",
+         "26",
+         "16",
+         "2.5",
+         "36"
+        ],
+        "x": [
+         "140.16",
+         "106.94",
+         "40"
+        ],
+        "m": "Alloy Steel",
+        "a": "355.87",
+        "r": [
+         354.98,
+         356.76
+        ]
+       },
+       {
+        "c": "Q3-12",
+        "v": [
+         "92",
+         "62",
+         "110",
+         "26",
+         "21",
+         "2.5",
+         "54"
+        ],
+        "x": [
+         "141.21",
+         "96.26",
+         "40"
+        ],
+        "m": "6061 Alloy",
+        "a": "129.95",
+        "r": [
+         129.62,
+         130.28
+        ]
+       },
+       {
+        "c": "Q3-13",
+        "v": [
+         "90",
+         "68",
+         "110",
+         "30",
+         "19",
+         "2.7",
+         "48"
+        ],
+        "x": [
+         "141.26",
+         "101.9",
+         "44"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "142.13",
+        "r": [
+         141.77,
+         142.49
+        ]
+       },
+       {
+        "c": "Q3-14",
+        "v": [
+         "104",
+         "54",
+         "110",
+         "28",
+         "17",
+         "2.8",
+         "38"
+        ],
+        "x": [
+         "150.47",
+         "88.74",
+         "42"
+        ],
+        "m": "AISI 304",
+        "a": "387.13",
+        "r": [
+         386.16,
+         388.1
+        ]
+       },
+       {
+        "c": "Q3-15",
+        "v": [
+         "94",
+         "70",
+         "115",
+         "28",
+         "16",
+         "2.3",
+         "40"
+        ],
+        "x": [
+         "151.58",
+         "101.44",
+         "42"
+        ],
+        "m": "Alloy Steel",
+        "a": "326.80",
+        "r": [
+         325.98,
+         327.62
+        ]
+       },
+       {
+        "c": "Q3-16",
+        "v": [
+         "92",
+         "66",
+         "85",
+         "24",
+         "17",
+         "2.3",
+         "54"
+        ],
+        "x": [
+         "130",
+         "103.75",
+         "38"
+        ],
+        "m": "6061 Alloy",
+        "a": "113.10",
+        "r": [
+         112.81,
+         113.39
+        ]
+       },
+       {
+        "c": "Q3-17",
+        "v": [
+         "92",
+         "66",
+         "115",
+         "28",
+         "18",
+         "2.5",
+         "46"
+        ],
+        "x": [
+         "147.89",
+         "97.82",
+         "42"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "129.95",
+        "r": [
+         129.62,
+         130.28
+        ]
+       },
+       {
+        "c": "Q3-18",
+        "v": [
+         "104",
+         "58",
+         "115",
+         "34",
+         "18",
+         "2.5",
+         "54"
+        ],
+        "x": [
+         "156.51",
+         "90.57",
+         "48"
+        ],
+        "m": "AISI 304",
+        "a": "374.31",
+        "r": [
+         373.37,
+         375.25
+        ]
+       },
+       {
+        "c": "Q3-19",
+        "v": [
+         "90",
+         "60",
+         "105",
+         "30",
+         "17",
+         "2.6",
+         "56"
+        ],
+        "x": [
+         "133.53",
+         "95.96",
+         "44"
+        ],
+        "m": "Alloy Steel",
+        "a": "348.41",
+        "r": [
+         347.53,
+         349.29
+        ]
+       },
+       {
+        "c": "Q3-20",
+        "v": [
+         "104",
+         "64",
+         "115",
+         "32",
+         "18",
+         "2.3",
+         "44"
+        ],
+        "x": [
+         "159.05",
+         "96",
+         "46"
+        ],
+        "m": "6061 Alloy",
+        "a": "120.54",
+        "r": [
+         120.23,
+         120.85
+        ]
+       },
+       {
+        "c": "Q3-21",
+        "v": [
+         "92",
+         "66",
+         "95",
+         "28",
+         "16",
+         "2.9",
+         "56"
+        ],
+        "x": [
+         "130",
+         "103.75",
+         "42"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "140.83",
+        "r": [
+         140.47,
+         141.19
+        ]
+       },
+       {
+        "c": "Q3-22",
+        "v": [
+         "88",
+         "64",
+         "90",
+         "28",
+         "18",
+         "2.9",
+         "56"
+        ],
+        "x": [
+         "126",
+         "102",
+         "42"
+        ],
+        "m": "AISI 304",
+        "a": "406.67",
+        "r": [
+         405.65,
+         407.69
+        ]
+       },
+       {
+        "c": "Q3-23",
+        "v": [
+         "92",
+         "66",
+         "115",
+         "24",
+         "16",
+         "2.9",
+         "38"
+        ],
+        "x": [
+         "147.89",
+         "97.82",
+         "38"
+        ],
+        "m": "Alloy Steel",
+        "a": "382.19",
+        "r": [
+         381.23,
+         383.15
+        ]
+       },
+       {
+        "c": "Q3-24",
+        "v": [
+         "94",
+         "60",
+         "85",
+         "32",
+         "19",
+         "2.7",
+         "58"
+        ],
+        "x": [
+         "132",
+         "97.77",
+         "46"
+        ],
+        "m": "6061 Alloy",
+        "a": "132.61",
+        "r": [
+         132.27,
+         132.95
+        ]
+       },
+       {
+        "c": "Q3-25",
+        "v": [
+         "92",
+         "66",
+         "85",
+         "34",
+         "17",
+         "2.4",
+         "52"
+        ],
+        "x": [
+         "130",
+         "103.75",
+         "48"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "122.96",
+        "r": [
+         122.65,
+         123.27
+        ]
+       },
+       {
+        "c": "Q3-26",
+        "v": [
+         "90",
+         "56",
+         "90",
+         "32",
+         "16",
+         "2.7",
+         "40"
+        ],
+        "x": [
+         "128",
+         "94",
+         "46"
+        ],
+        "m": "AISI 304",
+        "a": "351.55",
+        "r": [
+         350.67,
+         352.43
+        ]
+       },
+       {
+        "c": "Q3-27",
+        "v": [
+         "102",
+         "60",
+         "110",
+         "34",
+         "17",
+         "2.3",
+         "40"
+        ],
+        "x": [
+         "150.52",
+         "94.38",
+         "48"
+        ],
+        "m": "Alloy Steel",
+        "a": "327.01",
+        "r": [
+         326.19,
+         327.83
+        ]
+       },
+       {
+        "c": "Q3-28",
+        "v": [
+         "92",
+         "68",
+         "105",
+         "32",
+         "18",
+         "2.8",
+         "40"
+        ],
+        "x": [
+         "137.6",
+         "103.68",
+         "46"
+        ],
+        "m": "6061 Alloy",
+        "a": "138.19",
+        "r": [
+         137.84,
+         138.54
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Fill the pocket on one side",
+    "p": [
+     "One side keeps its pocket and the other side is solid. The fork is no longer symmetric: the plate on the pocketed side bends at J and the plate on the solid side bends at K. The outside diameter of the wall around the pivot bore and the depth of the pocket at the hub also change.",
+     "The drawing is not redrawn for your values. Use the numbers, not the picture."
+    ],
+    "links": [
+     [
+      "Rotate and section the part in 3D",
+      "https://me1670.martinjacobson.com/part-viewer/pro-that-green-part/?q=Q4"
+     ]
+    ],
+    "dw": [
+     {
+      "n": "Drawing sheet 3 of 3",
+      "img": "files/gp/green-part-sheet3.webp",
+      "pdf": "files/gp/green-part-sheet3.pdf",
+      "alt": "Engineering drawing of the same rocker link, sheet 3 of 3, with a pocket in the front side only. The back side is solid. Section M-M, along the right arm, shows the front fork plate as a channel and the back fork plate solid, 7 thick. The front plate bends at angle J and the back plate at a steeper angle K. Section N-N, through the pivot bore, shows a pocket of depth H at the hub. The front view gives the outside diameter G of the wall around the pivot bore. All other pocket walls, and the floor in the fork plate, stay at thickness F. Two shaded views show the pocketed side and the solid side. Notes: all edges R1 unless shown. X, Y and Z are the overall length, height and width, for reference. Dimensions not shown are on sheets 1 and 2.",
+      "w": 2200,
+      "h": 1700
+     }
+    ],
+    "q": [
+     {
+      "t": "Mass of the part",
+      "u": "g",
+      "fam": "that_green_part",
+      "item": "F3",
+      "code": "Q4",
+      "cols": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G",
+       "H",
+       "J",
+       "K"
+      ],
+      "chk": "https://me1670.martinjacobson.com/step-check/pro-that-green-part/",
+      "fb": "Work before the fillets. Set J and K first, in the sketch that cuts the fork. If a Mirror feature made the second half, both plates follow J, so replace the mirror with a Split, a Shell on each half and a Combine. Confirm that J is on the pocketed side. Delete Face, with Delete and Patch, removes a pocket when every face inside it is selected: the floor, the outer wall, and the walls around the window and the three bores. To select them together, pick the hub floor of the pocket, then Internal to feature on the selection toolbar. Then use a section view to confirm that side is solid with no internal void. Move Face, with Offset, sets G on the outside of the pivot bore wall and H on the hub floor. G is a diameter, so the face moves by half of the change in diameter. The distance in Move Face is the change, not the final size. The other walls and the fork floor stay at F. Finish with R1 on every edge.",
+      "bank": [
+       {
+        "c": "Q4-01",
+        "v": [
+         "104",
+         "60",
+         "115",
+         "34",
+         "16",
+         "2.5",
+         "33",
+         "4.5",
+         "40",
+         "60"
+        ],
+        "x": [
+         "157.36",
+         "92.38",
+         "48"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "190.07",
+        "r": [
+         189.59,
+         190.55
+        ]
+       },
+       {
+        "c": "Q4-02",
+        "v": [
+         "98",
+         "66",
+         "110",
+         "28",
+         "16",
+         "2.4",
+         "33",
+         "3.5",
+         "58",
+         "36"
+        ],
+        "x": [
+         "148.57",
+         "100.02",
+         "42"
+        ],
+        "m": "AISI 304",
+        "a": "564.68",
+        "r": [
+         563.26,
+         566.1
+        ]
+       },
+       {
+        "c": "Q4-03",
+        "v": [
+         "98",
+         "56",
+         "105",
+         "30",
+         "16",
+         "2.9",
+         "35",
+         "4.0",
+         "60",
+         "36"
+        ],
+        "x": [
+         "140.49",
+         "92.09",
+         "44"
+        ],
+        "m": "Alloy Steel",
+        "a": "515.13",
+        "r": [
+         513.84,
+         516.42
+        ]
+       },
+       {
+        "c": "Q4-04",
+        "v": [
+         "104",
+         "70",
+         "105",
+         "24",
+         "16",
+         "2.3",
+         "33",
+         "4.5",
+         "60",
+         "36"
+        ],
+        "x": [
+         "150.12",
+         "105.61",
+         "38"
+        ],
+        "m": "6061 Alloy",
+        "a": "189.88",
+        "r": [
+         189.4,
+         190.36
+        ]
+       },
+       {
+        "c": "Q4-05",
+        "v": [
+         "100",
+         "54",
+         "100",
+         "34",
+         "16",
+         "2.4",
+         "36",
+         "4.5",
+         "38",
+         "60"
+        ],
+        "x": [
+         "138",
+         "91.18",
+         "48"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "180.63",
+        "r": [
+         180.17,
+         181.09
+        ]
+       },
+       {
+        "c": "Q4-06",
+        "v": [
+         "94",
+         "64",
+         "95",
+         "30",
+         "18",
+         "2.3",
+         "33",
+         "3.5",
+         "42",
+         "58"
+        ],
+        "x": [
+         "132",
+         "101.76",
+         "44"
+        ],
+        "m": "AISI 304",
+        "a": "607.93",
+        "r": [
+         606.41,
+         609.45
+        ]
+       },
+       {
+        "c": "Q4-07",
+        "v": [
+         "104",
+         "56",
+         "105",
+         "30",
+         "17",
+         "2.5",
+         "32",
+         "5.0",
+         "38",
+         "56"
+        ],
+        "x": [
+         "146.49",
+         "92.09",
+         "44"
+        ],
+        "m": "Alloy Steel",
+        "a": "517.95",
+        "r": [
+         516.65,
+         519.25
+        ]
+       },
+       {
+        "c": "Q4-08",
+        "v": [
+         "88",
+         "58",
+         "90",
+         "30",
+         "16",
+         "2.9",
+         "34",
+         "3.0",
+         "42",
+         "60"
+        ],
+        "x": [
+         "126",
+         "96",
+         "44"
+        ],
+        "m": "6061 Alloy",
+        "a": "182.99",
+        "r": [
+         182.53,
+         183.45
+        ]
+       },
+       {
+        "c": "Q4-09",
+        "v": [
+         "90",
+         "56",
+         "115",
+         "32",
+         "17",
+         "2.3",
+         "35",
+         "3.5",
+         "38",
+         "58"
+        ],
+        "x": [
+         "141.67",
+         "88.75",
+         "46"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "191.49",
+        "r": [
+         191.01,
+         191.97
+        ]
+       },
+       {
+        "c": "Q4-10",
+        "v": [
+         "90",
+         "60",
+         "90",
+         "26",
+         "16",
+         "2.8",
+         "35",
+         "4.0",
+         "58",
+         "38"
+        ],
+        "x": [
+         "128",
+         "98",
+         "40"
+        ],
+        "m": "AISI 304",
+        "a": "530.20",
+        "r": [
+         528.87,
+         531.53
+        ]
+       },
+       {
+        "c": "Q4-11",
+        "v": [
+         "100",
+         "66",
+         "95",
+         "34",
+         "18",
+         "2.4",
+         "35",
+         "5.0",
+         "42",
+         "60"
+        ],
+        "x": [
+         "138",
+         "103.75",
+         "48"
+        ],
+        "m": "Alloy Steel",
+        "a": "581.28",
+        "r": [
+         579.82,
+         582.74
+        ]
+       },
+       {
+        "c": "Q4-12",
+        "v": [
+         "94",
+         "64",
+         "115",
+         "28",
+         "16",
+         "2.3",
+         "35",
+         "4.5",
+         "56",
+         "40"
+        ],
+        "x": [
+         "149.05",
+         "96",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "179.37",
+        "r": [
+         178.92,
+         179.82
+        ]
+       },
+       {
+        "c": "Q4-13",
+        "v": [
+         "104",
+         "54",
+         "95",
+         "24",
+         "16",
+         "2.8",
+         "36",
+         "3.5",
+         "34",
+         "60"
+        ],
+        "x": [
+         "142",
+         "91.79",
+         "38"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "190.85",
+        "r": [
+         190.37,
+         191.33
+        ]
+       },
+       {
+        "c": "Q4-14",
+        "v": [
+         "94",
+         "70",
+         "110",
+         "32",
+         "17",
+         "2.4",
+         "36",
+         "5.5",
+         "38",
+         "60"
+        ],
+        "x": [
+         "145.94",
+         "103.78",
+         "46"
+        ],
+        "m": "AISI 304",
+        "a": "572.47",
+        "r": [
+         571.03,
+         573.91
+        ]
+       },
+       {
+        "c": "Q4-15",
+        "v": [
+         "100",
+         "62",
+         "115",
+         "34",
+         "16",
+         "2.4",
+         "35",
+         "3.5",
+         "44",
+         "58"
+        ],
+        "x": [
+         "154.2",
+         "94.19",
+         "48"
+        ],
+        "m": "Alloy Steel",
+        "a": "540.53",
+        "r": [
+         539.17,
+         541.89
+        ]
+       },
+       {
+        "c": "Q4-16",
+        "v": [
+         "98",
+         "64",
+         "110",
+         "32",
+         "17",
+         "2.5",
+         "32",
+         "3.0",
+         "60",
+         "38"
+        ],
+        "x": [
+         "147.89",
+         "98.14",
+         "46"
+        ],
+        "m": "6061 Alloy",
+        "a": "202.52",
+        "r": [
+         202.01,
+         203.03
+        ]
+       },
+       {
+        "c": "Q4-17",
+        "v": [
+         "90",
+         "68",
+         "110",
+         "28",
+         "17",
+         "2.5",
+         "35",
+         "5.0",
+         "42",
+         "60"
+        ],
+        "x": [
+         "141.26",
+         "101.9",
+         "42"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "199.68",
+        "r": [
+         199.18,
+         200.18
+        ]
+       },
+       {
+        "c": "Q4-18",
+        "v": [
+         "102",
+         "62",
+         "105",
+         "34",
+         "17",
+         "2.4",
+         "36",
+         "3.0",
+         "44",
+         "60"
+        ],
+        "x": [
+         "146.05",
+         "97.89",
+         "48"
+        ],
+        "m": "AISI 304",
+        "a": "604.23",
+        "r": [
+         602.71,
+         605.75
+        ]
+       },
+       {
+        "c": "Q4-19",
+        "v": [
+         "100",
+         "68",
+         "105",
+         "32",
+         "16",
+         "2.7",
+         "36",
+         "3.0",
+         "38",
+         "60"
+        ],
+        "x": [
+         "145.6",
+         "103.68",
+         "46"
+        ],
+        "m": "Alloy Steel",
+        "a": "580.50",
+        "r": [
+         579.04,
+         581.96
+        ]
+       },
+       {
+        "c": "Q4-20",
+        "v": [
+         "100",
+         "54",
+         "105",
+         "32",
+         "16",
+         "2.3",
+         "36",
+         "5.0",
+         "58",
+         "44"
+        ],
+        "x": [
+         "141.98",
+         "90.16",
+         "46"
+        ],
+        "m": "6061 Alloy",
+        "a": "168.81",
+        "r": [
+         168.38,
+         169.24
+        ]
+       },
+       {
+        "c": "Q4-21",
+        "v": [
+         "102",
+         "56",
+         "95",
+         "30",
+         "18",
+         "2.4",
+         "36",
+         "4.5",
+         "40",
+         "60"
+        ],
+        "x": [
+         "140",
+         "93.79",
+         "44"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "202.23",
+        "r": [
+         201.72,
+         202.74
+        ]
+       },
+       {
+        "c": "Q4-22",
+        "v": [
+         "88",
+         "56",
+         "100",
+         "28",
+         "16",
+         "2.5",
+         "35",
+         "5.0",
+         "38",
+         "56"
+        ],
+        "x": [
+         "126",
+         "93.15",
+         "42"
+        ],
+        "m": "AISI 304",
+        "a": "490.59",
+        "r": [
+         489.36,
+         491.82
+        ]
+       },
+       {
+        "c": "Q4-23",
+        "v": [
+         "104",
+         "68",
+         "115",
+         "34",
+         "17",
+         "2.3",
+         "34",
+         "5.0",
+         "38",
+         "58"
+        ],
+        "x": [
+         "160.74",
+         "99.63",
+         "48"
+        ],
+        "m": "Alloy Steel",
+        "a": "562.12",
+        "r": [
+         560.71,
+         563.53
+        ]
+       },
+       {
+        "c": "Q4-24",
+        "v": [
+         "102",
+         "62",
+         "115",
+         "34",
+         "17",
+         "2.3",
+         "34",
+         "3.0",
+         "58",
+         "40"
+        ],
+        "x": [
+         "156.2",
+         "94.19",
+         "48"
+        ],
+        "m": "6061 Alloy",
+        "a": "201.11",
+        "r": [
+         200.6,
+         201.62
+        ]
+       },
+       {
+        "c": "Q4-25",
+        "v": [
+         "90",
+         "60",
+         "115",
+         "28",
+         "18",
+         "2.4",
+         "32",
+         "3.5",
+         "40",
+         "58"
+        ],
+        "x": [
+         "143.36",
+         "92.38",
+         "42"
+        ],
+        "m": "7075-T6 (SN)",
+        "a": "206.07",
+        "r": [
+         205.55,
+         206.59
+        ]
+       },
+       {
+        "c": "Q4-26",
+        "v": [
+         "94",
+         "68",
+         "115",
+         "30",
+         "16",
+         "2.9",
+         "34",
+         "4.5",
+         "58",
+         "42"
+        ],
+        "x": [
+         "150.74",
+         "99.63",
+         "44"
+        ],
+        "m": "AISI 304",
+        "a": "563.49",
+        "r": [
+         562.08,
+         564.9
+        ]
+       },
+       {
+        "c": "Q4-27",
+        "v": [
+         "92",
+         "58",
+         "110",
+         "32",
+         "16",
+         "2.9",
+         "35",
+         "3.5",
+         "42",
+         "58"
+        ],
+        "x": [
+         "139.84",
+         "92.5",
+         "46"
+        ],
+        "m": "Alloy Steel",
+        "a": "524.31",
+        "r": [
+         522.99,
+         525.63
+        ]
+       },
+       {
+        "c": "Q4-28",
+        "v": [
+         "102",
+         "62",
+         "100",
+         "28",
+         "16",
+         "2.9",
+         "36",
+         "4.0",
+         "36",
+         "56"
+        ],
+        "x": [
+         "140.77",
+         "99.06",
+         "42"
+        ],
+        "m": "6061 Alloy",
+        "a": "191.00",
+        "r": [
+         190.52,
+         191.48
+        ]
+       }
       ]
      }
     ]
@@ -2093,7 +4174,7 @@
       "n": "Sheet 1",
       "img": "files/rm/qrmech-1.webp",
       "pdf": "files/rm/qrmech-1.pdf",
-      "alt": "QRMech quick-return mechanism, drawing sheet 1 of 7. The parts list below names each part and the parts it is mated to.",
+      "alt": "QRMech quick-return mechanism, drawing sheet 1 of 7. The bill of materials below names each part and the parts it is mated to.",
       "w": 1300,
       "h": 1300
      },
@@ -2101,7 +4182,7 @@
       "n": "Sheet 3",
       "img": "files/rm/qrmech-1-3.webp",
       "pdf": "files/rm/qrmech-1.pdf",
-      "alt": "QRMech quick-return mechanism, drawing sheet 3 of 7. The parts list below names each part and the parts it is mated to.",
+      "alt": "QRMech quick-return mechanism, drawing sheet 3 of 7. The bill of materials below names each part and the parts it is mated to.",
       "w": 1300,
       "h": 1300
      },
@@ -2109,7 +4190,7 @@
       "n": "Sheet 4",
       "img": "files/rm/qrmech-1-4.webp",
       "pdf": "files/rm/qrmech-1.pdf",
-      "alt": "QRMech quick-return mechanism, drawing sheet 4 of 7. The parts list below names each part and the parts it is mated to.",
+      "alt": "QRMech quick-return mechanism, drawing sheet 4 of 7. The bill of materials below names each part and the parts it is mated to.",
       "w": 1300,
       "h": 1300
      },
@@ -2117,7 +4198,7 @@
       "n": "Sheet 5",
       "img": "files/rm/qrmech-1-5.webp",
       "pdf": "files/rm/qrmech-1.pdf",
-      "alt": "QRMech quick-return mechanism, drawing sheet 5 of 7. The parts list below names each part and the parts it is mated to.",
+      "alt": "QRMech quick-return mechanism, drawing sheet 5 of 7. The bill of materials below names each part and the parts it is mated to.",
       "w": 1300,
       "h": 1300
      },
@@ -2125,7 +4206,7 @@
       "n": "Sheet 6",
       "img": "files/rm/qrmech-1-6.webp",
       "pdf": "files/rm/qrmech-1.pdf",
-      "alt": "QRMech quick-return mechanism, drawing sheet 6 of 7. The parts list below names each part and the parts it is mated to.",
+      "alt": "QRMech quick-return mechanism, drawing sheet 6 of 7. The bill of materials below names each part and the parts it is mated to.",
       "w": 1203,
       "h": 965
      },
@@ -2133,7 +4214,7 @@
       "n": "Sheet 7",
       "img": "files/rm/qrmech-1-7.webp",
       "pdf": "files/rm/qrmech-1.pdf",
-      "alt": "QRMech quick-return mechanism, drawing sheet 7 of 7. The parts list below names each part and the parts it is mated to.",
+      "alt": "QRMech quick-return mechanism, drawing sheet 7 of 7. The bill of materials below names each part and the parts it is mated to.",
       "w": 921,
       "h": 819
      }
@@ -2484,14 +4565,14 @@
     ],
     "dw": [
      {
-      "n": "Side view and parts list",
+      "n": "Side view and bill of materials",
       "img": "files/cq/sw-wizard-chain.webp",
       "alt": "Side view of the sprocket stand with balloons and a bill of materials: 1 Base, 2 Link, 3 6280K641 (quantity 2), 4 6280K661, 5 6280K691, 8 Pin (quantity 3), 9 Pin_Short.",
       "w": 2200,
       "h": 1700
      },
      {
-      "n": "Isometric view and parts list",
+      "n": "Isometric view and bill of materials",
       "img": "files/cq/sw-wizard-chain-2.webp",
       "alt": "Front 3D view of the same sprocket stand with the same balloons and bill of materials.",
       "w": 2200,

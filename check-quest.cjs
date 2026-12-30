@@ -26,7 +26,15 @@ async function run(b, w) {
     ok(!broken.length, o.id + ' pictures ' + broken);
     for (let i = 0; i < o.s.length; i++) {
       for (let j = 0; j < (o.s[i].q || []).length; j++) {
-        const q = o.s[i].q[j], k = '[data-k="' + [o.id, i, j].join('.') + '"]', send = () => p.click(k + ' form .btn');
+        let q = o.s[i].q[j];
+        const k = '[data-k="' + [o.id, i, j].join('.') + '"]', send = () => p.click(k + ' form .btn');
+        if (q.bank) {
+          const id = [o.id, i, j].join('.'), at = () => p.evaluate(id => JSON.parse(localStorage.getItem('cswp-quests-1')).pk[id].i, id);
+          if (q.bank.length > 1) { const n = await at(); await p.click(k + ' [data-deal]'); ok(n !== await at(), k + ' new values'); }
+          q = Object.assign({}, q, q.bank[await at()]);
+          const t = await p.textContent(k + ' .vals');
+          ok(q.v.every(v => t.includes(v)) && t.includes(q.m), k + ' values shown');
+        }
         if (q.o) await p.click(k + ' input[value="' + (q.c + 1) % q.o.length + '"]');
         else await p.fill(k + ' input', String(q.r[1] * 1.2 + 1));
         await send();

@@ -6,7 +6,9 @@
   "brass": "Brass",
   "alloy_steel": "Alloy Steel",
   "stainless_ferritic": "Stainless Steel (ferritic)",
-  "aisi_4340_normalized": "AISI 4340 Steel, normalized"
+  "aisi_4340_normalized": "AISI 4340 Steel, normalized",
+  "al6061": "6061 Alloy",
+  "al7075": "7075-T6 (SN)"
  },
  "files": {
   "quest/files/vq/vblock-multiview.webp": {
@@ -643,6 +645,42 @@
     400,
     200
    ]
+  },
+  "quest/files/gp/green-part-sheet1.webp": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet1.pdf",
+   "sha": "999d088b67b39236"
+  },
+  "quest/files/gp/green-part-sheet1.pdf": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet1.pdf",
+   "sha": "999d088b67b39236"
+  },
+  "quest/files/gp/green-part-sheet2.webp": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet2.pdf",
+   "sha": "63e5ab1b66891e90"
+  },
+  "quest/files/gp/green-part-sheet2.pdf": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet2.pdf",
+   "sha": "63e5ab1b66891e90"
+  },
+  "quest/files/gp/green-part-sheet3.webp": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet3.pdf",
+   "sha": "4d161248fd6af35b"
+  },
+  "quest/files/gp/green-part-sheet3.pdf": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet3.pdf",
+   "sha": "4d161248fd6af35b"
+  },
+  "quest/files/gp/green-part-stages.webp": {
+   "src": "Canvas Build/build-figures/GreenPart_Stages.png",
+   "sha": "c267b159a122b01e",
+   "max": [
+    1500,
+    1500
+   ]
+  },
+  "quest/files/gp/That_Green_Part_Start.SLDPRT": {
+   "src": "Canvas Build/build-figures/That_Green_Part_Start.SLDPRT",
+   "sha": "9e93c1ba4446da22"
   }
  },
  "watch": {
@@ -713,6 +751,14 @@
   "src/steps/s104_module_plan.py": {
    "for": "the lesson order on the map",
    "sha": "fe5b9a69d2bb1a81"
+  },
+  "src/itembank/families/that_green_part/family.yaml": {
+   "sha": "e566ddb763a70581",
+   "for": "That Green Part in src/quests.json"
+  },
+  "src/steps/s121_pro_that_green_part.py": {
+   "sha": "3082162472d47173",
+   "for": "That Green Part in src/quests.json"
   }
  },
  "pages_left_out": {
@@ -725,7 +771,8 @@
   "best-practices/mates/": "text version of the Mates explainer",
   "hand-drawing/section-layers/": "shown inside a lesson that is on the map",
   "hand-drawing/think-simple/": "shown inside a lesson that is on the map",
-  "hand-drawing/upside-down/": "shown inside a lesson that is on the map"
+  "hand-drawing/upside-down/": "shown inside a lesson that is on the map",
+  "part-viewer/": "opened from the quest it belongs to"
  },
- "buddy": "4fb93e6ebe08684c"
+ "buddy": "bf97d0e0f81906f2"
 }

@@ -25,11 +25,14 @@ for t in data['topics']:
             if level in 'FVRT':
                 keys = use.setdefault(code, {}).setdefault(level, [])
                 if key not in keys: keys.append(key)
+# Competency groups. skills.json in me1670 is the master once it holds them, src/groups.json is the draft until then.
+groups = data.get('groups') or json.loads((SRC / 'groups.json').read_text(encoding='utf8'))
+assert sorted(t for g in groups for t in g['topics']) == sorted(t['id'] for t in data['topics']), 'a topic has no competency group'
 MIME = {'.webp': 'image/webp', '.svg': 'image/svg+xml'}
 pics = {f.stem: f'data:{MIME[f.suffix]};base64,' + base64.b64encode(f.read_bytes()).decode()
         for f in sorted((SRC / 'pictures').iterdir()) if f.stem != 'gear-build'}
 gears = re.sub(r' xmlns="[^"]+"', '', (SRC / 'pictures/gear-build.svg').read_text())
-js = f'const SK={json.dumps(skills)},USE={json.dumps(use)},PIC={json.dumps(pics)},GEARS={json.dumps(gears)},BUDDY={json.dumps(buddy)};'
+js = f'const SK={json.dumps(skills)},USE={json.dumps(use)},PIC={json.dumps(pics)},GEARS={json.dumps(gears)},BUDDY={json.dumps(buddy)},GROUPS={json.dumps(groups)};'
 page = (SRC / 'page.html').read_text(encoding='utf8')
 assert page.count('/*DATA*/') == 1
 for c in buddy: assert f"'{c['h']}'" in page, f"{c['h']}: add this Modeling Buddy command to MBS in src/page.html"

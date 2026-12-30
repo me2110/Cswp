@@ -64,6 +64,7 @@
   "GT": { "name": "Gear Train walkthrough", "module": "A1", "url": "a1/gear-train/" },
   "GQ": { "name": "Gear Train", "module": "A1" },
   "PM": { "name": "Part Modeling Dos and Don'ts", "module": "Reference", "url": "best-practices/part-modeling/" },
+  "UJ": { "name": "Double U-Joint", "module": "Pro", "url": "pro/u-joint/" },
   "AD": { "name": "Assembly Dos and Don'ts", "module": "Reference", "url": "best-practices/assemblies/" },
   "SK": { "name": "Sketching in SOLIDWORKS", "module": "Explainer", "url": "sketch/" },
   "MT": { "name": "Mates", "module": "Explainer", "url": "mates/" },
@@ -488,8 +489,8 @@
    "summary": "Replace parts and work with subassemblies.",
    "check": "Replace one part with a revised version and repair any mates that lost a reference. Then insert a subassembly that moves and drag it, first rigid and then flexible.",
    "skills": [
-    { "name": "Insert a subassembly", "what": "Inserts an assembly as one component, so its parts and mates come in together.", "exam": "CSWP", "lessons": "" },
-    { "name": "Rigid and flexible subassemblies", "what": "A rigid subassembly moves as one solid component. Set it to Flexible when its own parts must move in the main assembly.", "exam": "CSWP", "lessons": "AD:V", "icon": "assembly__flexible_or_rigid" },
+    { "name": "Insert a subassembly", "what": "Inserts an assembly as one component, so its parts and mates come in together.", "exam": "CSWP", "lessons": "UJ#place:F" },
+    { "name": "Rigid and flexible subassemblies", "what": "A rigid subassembly moves as one solid component. Set it to Flexible when its own parts must move in the main assembly.", "exam": "CSWP", "lessons": "UJ#flex:F AD:V", "icon": "assembly__flexible_or_rigid" },
     { "name": "Replace a component", "what": "Swaps a part for another file and keeps its mates where the references match.", "exam": "CSWP", "lessons": "RP:V LR:T", "icon": "assembly__replace_components" },
     { "name": "Choose a component configuration", "what": "Sets which version of a part the assembly shows.", "exam": "CSWP", "lessons": "AS:F" },
     { "name": "Pack and Go", "what": "Copies an assembly with every file it references.", "exam": "CSWP", "lessons": "AS:F VA:R CD:T" }

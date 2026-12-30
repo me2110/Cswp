@@ -154,7 +154,7 @@ q:[
 ['b-mold',3,1,'Chocolate mold','build','','mold',['Combine: Subtract','Draft','Mass Properties'],'Design a mold for a chocolate in a shape you invent.','bo',['Every wall has draft, so the chocolate releases','The shape has no undercuts','Report the cavity volume and the mass of one chocolate, at about 1.3 g/cm³']],
 ['ls',4,1,'Loft and Sweep','soon','','','LS','Create shapes that follow a path or change section along their length.'],
 ['s3d',5,1,'Splines and 3D Sketching','soon','','',['Define a spline with few points','Sketch a path in 3D'],'Define smooth curves with few points, in 2D and in 3D.','ls'],
-['hp',2,2,'Hose Port','soon','','',['Combine: Add, Subtract and Common'],'Model a hose fitting click by click with all three Combine operations.','bo','In review']],
+['hp',2,2,'Remote Control Mold',T,'a1/combine/','remote-mold',['Combine: Subtract, Common and Add','Copy a body to use as a tool','Close each opening with a shut-off surface'],'Build an injection mold around a curved remote control cover, with a start file and all three Combine operations.','bo']],
 q:[
 ['tk','Tank','q-tank','TK','Model a molded tank from its drawing, then change its values and cut threads into its ports. Three questions in 45 minutes.','bf bo','',[['Start the timed exam','exam/index.html#tank'],['STEP Check','step-check/a1-tank/']]],
 ['eq','Equations','q-equations','EQ','Build one part with two configurations, driven by global variables and equations.','wv sp','',[['Start the quest','quest/index.html#eq']]],
@@ -167,7 +167,7 @@ q:[
 ['mp',2,1,'Multi-Part Files','soon','','','MP','Scale a part, split one file into several, and create a part from several files.','pf'],
 ['dm',3,1,'Move and Delete Face','soon','','','DM','Change a part with no usable feature tree. Direct modeling is the core of CSWP Segment 2.','mp'],
 ['rp',4,1,'Replacing Parts','soon','','','RP','Swap a component in an assembly and keep its mates.','dm'],
-['uj',5,1,'Flexible Subassemblies','soon','','',['Rigid and flexible subassemblies','Reference geometry for mates'],'Assemble a double U-joint whose subassemblies still move.','rp','In progress'],
+['uj',5,1,'Flexible Subassemblies',T,'pro/u-joint/','u-joint','UJ','Assemble a double U-joint, insert it in a drive as a subassembly, then make it flexible so the joints turn.','rp'],
 ['lb',5,2,'Layout Sketches and Blocks','soon','','','LB','Set the positions of a mechanism in one sketch before you model the parts.','uj'],
 ['td',4,2,'Top-Down Assemblies','soon','','','TD','Model a part inside its assembly from the geometry around it.','lb'],
 ['bt',3,2,'Bottle Cap Retainer','soon','','',['In-context sketches','A flexible part in two positions'],'Design a flexible retainer from sketches in the assembly.','td','In progress'],
@@ -210,7 +210,7 @@ q:[
 ['b-print',5,1,'Print a repair','build','','print',['Function before form','Ribs and fillets','Printing clearance'],'Repair or replace something broken in your home with a printed part.','p3',['State the function of the part in one sentence','No solid blocks: use ribs or a shell','Post the part in use, beside the original if you still have it']]],
 q:[['ft','Function Tree Builder','function-tree',['Break a product into sub-functions','Compare concepts for each function'],'List what a product must do before you choose what it looks like.','p3','',[['Open the builder','function-tree/']]]]}];
 // STEP Checks for parts the core lessons build
-const CK={pr:'step-check/qs-coilover-piston-rod/',pn:'step-check/qs-coilover-preload-nut/',cy:'step-check/qs-coilover-cylinder/',ss:'step-check/qs-coilover-spring-seat/',re:'step-check/qs-coilover-rod-end/',sp:'step-check/qs-coilover-spring/',vb:'step-check/a1-vblock/',yk:'step-check/a1-yoke/',yd:'step-check/a1-yoke-dfm/',th:'step-check/a1-thumbscrew/'};
+const CK={pr:'step-check/qs-coilover-piston-rod/',pn:'step-check/qs-coilover-preload-nut/',cy:'step-check/qs-coilover-cylinder/',ss:'step-check/qs-coilover-spring-seat/',re:'step-check/qs-coilover-rod-end/',sp:'step-check/qs-coilover-spring/',vb:'step-check/a1-vblock/',yk:'step-check/a1-yoke/',yd:'step-check/a1-yoke-dfm/',th:'step-check/a1-thumbscrew/',hp:'step-check/a1-remote-mold/'};
 const N={},ORDER=[];
 STAGES.forEach((s,i)=>s.n=s.n.map(a=>{const o={id:a[0],c:a[1],r:a[2],name:a[3],kind:a[4],url:a[5],pic:a[6],sk:a[7],txt:a[8],pre:(a[9]||'').split(' ').filter(Boolean),req:a[4]==='build'?a[10]:null,st:a[10]||'Not on the site yet',s:i};N[o.id]=o;ORDER.push(o);return o}));
 // Modeling Buddy: each command sits in the stage where the lessons first need it. src/buddy.json holds its sequences

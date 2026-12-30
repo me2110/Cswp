@@ -17,7 +17,12 @@
    "minutes": 20,
    "units": "MMGS",
    "intro": "Model a hex bit with revolved cuts at both ends, then change its length.",
-   "check": [],
+   "check": [
+    [
+     "Screw Bit solution, step by step",
+     "a1/screw-bit/"
+    ]
+   ],
    "letters": [
     "Overall length (mm)"
    ],
@@ -126,7 +131,12 @@
    "minutes": 30,
    "units": "IPS for dimensions, grams for mass",
    "intro": "Model a bent hexagonal bar, then change its size, legs and material.",
-   "check": [],
+   "check": [
+    [
+     "Hex Key solution, step by step",
+     "a1/hex-key/"
+    ]
+   ],
    "letters": [
     "A, hexagon across the flats (in)",
     "B, overall height (in)",

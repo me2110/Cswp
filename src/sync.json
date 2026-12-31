@@ -825,6 +825,56 @@
   "quest/files/op/that-one-part-4-triangle-draft.pdf": {
    "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle_Draft.pdf",
    "sha": "43d968f3a0218157"
+  },
+  "quest/files/ph/handpiece.pdf": {
+   "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
+   "sha": "f43c57793ae7f4e3"
+  },
+  "quest/files/ph/handpiece.webp": {
+   "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
+   "sha": "f43c57793ae7f4e3"
+  },
+  "quest/files/ph/handpiece-loft.webp": {
+   "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
+   "page": 2,
+   "sha": "f43c57793ae7f4e3"
+  },
+  "quest/files/ph/handpiece-steps.webp": {
+   "src": "Canvas Build/build-figures/Phone_Steps_Handpiece.png",
+   "max": [
+    1500,
+    1500
+   ],
+   "sha": "1b29be43b72e47b1"
+  },
+  "quest/files/ph/base.pdf": {
+   "src": "Canvas Build/build-figures/Phone_Base.pdf",
+   "sha": "a20ecfdf203ec8dd"
+  },
+  "quest/files/ph/base.webp": {
+   "src": "Canvas Build/build-figures/Phone_Base.pdf",
+   "sha": "a20ecfdf203ec8dd"
+  },
+  "quest/files/ph/base-loft.webp": {
+   "src": "Canvas Build/build-figures/Phone_Base.pdf",
+   "page": 2,
+   "sha": "a20ecfdf203ec8dd"
+  },
+  "quest/files/ph/base-steps.webp": {
+   "src": "Canvas Build/build-figures/Phone_Steps_Base.png",
+   "max": [
+    1500,
+    1500
+   ],
+   "sha": "d8e88f4081f3cc65"
+  },
+  "quest/files/ph/cord.webp": {
+   "src": "Canvas Build/build-figures/Phone_Cord.png",
+   "max": [
+    1500,
+    1500
+   ],
+   "sha": "0b6972e54dc40c37"
   }
  },
  "watch": {
@@ -878,7 +928,7 @@
   },
   "src/itembank/families/tank/family.yaml": {
    "for": "exam Tank",
-   "sha": "168e12b86de8fa62"
+   "sha": "4be590ca515333bb"
   },
   "src/itembank/families/bearing_cage/family.yaml": {
    "for": "exam Bearing Cage",
@@ -911,6 +961,10 @@
   "src/steps/s120_pro_that_one_part.py": {
    "sha": "e91aff9b4f0d1b01",
    "for": "That One Part in src/quests.json"
+  },
+  "src/steps/s129_a2_phone.py": {
+   "for": "quest Phone",
+   "sha": "677013d5afd57606"
   }
  },
  "pages_left_out": {
@@ -926,7 +980,9 @@
   "hand-drawing/upside-down/": "shown inside a lesson that is on the map",
   "turntable/": "opening pictures of the course quizzes",
   "step-check/a2-governor-": "proctored course quiz, stays out until Marty asks for it",
-  "part-viewer/": "opened from the quest it belongs to"
+  "part-viewer/": "opened from the quest it belongs to",
+  "hand-drawing/cubes-solution/": "opened from the lesson it solves",
+  "hand-drawing/cylinders-solution/": "opened from the lesson it solves"
  },
  "buddy": "a645c5159a127db0"
 }

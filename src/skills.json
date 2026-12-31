@@ -46,7 +46,7 @@
   "DC": { "name": "Daisy Cylinders", "module": "Pro" },
   "LC": { "name": "Lid and Cap", "module": "A2" },
   "BR": { "name": "Brake Rotor", "module": "A2" },
-  "PH": { "name": "Loft and Sweep: Phone", "module": "A2" },
+  "PH": { "name": "Loft and Sweep: Phone", "module": "A2", "url": "a2/phone/" },
   "PF": { "name": "Pattern Features", "module": "Pro" },
   "RM": { "name": "Refining a Mechanical Design", "module": "Pro" },
   "DT": { "name": "Drawing Tools Sample Exams", "module": "Pro-Adv" },

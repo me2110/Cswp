@@ -1382,7 +1382,7 @@
        "a": 53.62
       }
      ],
-     "fb": "Use the McMaster-Carr model and Combine: Subtract, not a cosmetic thread or a tapped hole. Check that both fittings are seated on the port end faces."
+     "fb": "Use the McMaster-Carr model and Combine: Subtract, not a cosmetic thread or a tapped hole. If Insert Part asks to replace the current material, click No. Yes replaces ABS with the material of the fitting. Confirm that the tank is still ABS before you read the mass. Check that both fittings are seated on the port end faces."
     }
    ]
   },

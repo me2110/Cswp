@@ -1126,98 +1126,138 @@
   "id": "ph",
   "name": "Phone",
   "units": "IPS",
-  "intro": "Model a desk telephone with lofts and sweeps. Its cord is a 3D sketch that follows the handset.",
+  "intro": "Model a desk telephone after the Western Electric Model 500 of the 1950s, with lofts, guide curves and a cord that is a 3D sketch. Try each part from its drawing first. The click-by-click steps are there if you get stuck.",
   "s": [
    {
-    "h": "Model the handset",
+    "h": "Model the handpiece",
     "p": [
-     "Use 6061-T6 aluminum. Keep the part symmetric about its center plane, and confirm it with the Symmetry Check tool."
+     "Use 6061-T6 aluminum. Sheet 2 holds only the loft sketches. The picture shows the order to make them in, with each new sketch in orange.",
+     "Keep the part symmetric. Run the Symmetry Check tool before you add the cord stub and the Domes.",
+     "Measure the mass before you add the two Domes. Then add both Domes and save. You need the finished part for the Base."
     ],
     "dw": [
      {
-      "n": "Handset",
-      "img": "files/ph/phone-2-1.webp",
-      "pdf": "files/ph/phone-2-1.pdf",
-      "alt": "Drawing of a telephone handset built from a loft, with a 3D view and top, front, and end views. Loft sketches 1, 2, and 3 are labeled along the handle. Dimensions include R0.100, R0.875 at each end, 3.00 from center to each end, 4.00, diameter 1.95 cups, and Dome Feature 0.200 inch x2.",
-      "w": 1430,
-      "h": 1105
+      "n": "Handpiece, finished part",
+      "img": "files/ph/handpiece.webp",
+      "pdf": "files/ph/handpiece.pdf",
+      "alt": "Sheet 1, the finished handpiece: front and right views and a shaded view, with the overall sizes, the fillets, the cord stub and the two Domes. Every dimension is in the PDF.",
+      "w": 2200,
+      "h": 1700
+     },
+     {
+      "n": "Handpiece, loft geometry",
+      "img": "files/ph/handpiece-loft.webp",
+      "pdf": "files/ph/handpiece.pdf",
+      "alt": "Sheet 2, the loft sketches of the handpiece: the two guides on the center plane, a true view of the end rectangle, the angled rectangle and the two circles, and a picture of all sketches on their planes. Every dimension is in the PDF.",
+      "w": 2200,
+      "h": 1700
      }
+    ],
+    "img": [
+     [
+      "files/ph/handpiece-steps.webp",
+      "The handpiece in eight steps. 1: two guide curves on the Front Plane, an arc on top and a line below. Both end on two planes, one on each side of the Right Plane. 2: the same rectangle on each plane, with its height set by the guide ends. 3: loft the mid piece. 4: a circle on a plane sloped 15 degrees through the origin, split into four equal arcs. 5: the angled rectangle on a plane parallel to the circle plane, starting at the top edge of the mid piece. 6: loft the cup from the circle to the angled rectangle, with each arc end connected to its nearest corner. 7: the cap circle on a plane .63 below the first circle, offset .07 inward, then loft and fillet. 8: mirror the cup and cap with Geometry Pattern, then add the cord stub, fillets and Domes.",
+      907,
+      1500
+     ]
+    ],
+    "links": [
+     [
+      "Handpiece STEP Check",
+      "https://me1670.martinjacobson.com/step-check/a2-phone-handpiece/"
+     ],
+     [
+      "Phone, step by step",
+      "https://me1670.martinjacobson.com/a2/phone/"
+     ]
     ],
     "q": [
      {
-      "t": "Mass of the handset",
+      "t": "Mass of the handpiece before the Domes",
       "u": "lb",
-      "a": "0.918",
+      "a": "1.876",
       "r": [
-       0.908,
-       0.928
-      ]
+       1.857,
+       1.895
+      ],
+      "fb": "Check that the mid piece uses both guides, that the cup and cap lofts start normal to the circle, and that all four fillets are there."
      }
     ]
    },
    {
-    "h": "Model the base",
+    "h": "Model the Base",
     "p": [
-     "Use ABS. The second drawing shows the same part before its fillets and chamfers, which makes the loft profiles easier to read."
+     "Use ABS. The Cavity is the last feature. Insert the Base and the handpiece in an assembly with their origins and planes aligned. Then edit the Base in the assembly and cut the Cavity with the handpiece, at 0% scaling."
     ],
     "dw": [
      {
-      "n": "Base",
-      "img": "files/ph/base-1-1.webp",
-      "pdf": "files/ph/base-1-1.pdf",
-      "alt": "Drawing of the phone base: a flared block 6.00 by 5.25 and 3.00 tall, with a cavity cut using the phone part, 0.1 inch chamfers, 1 inch fillets, and an extrude with a 45 degree draft angle. The origin is on the same plane as the handle's circle sketches. A brown 3D view is included.",
-      "w": 1430,
-      "h": 1105
+      "n": "Base, finished part",
+      "img": "files/ph/base.webp",
+      "pdf": "files/ph/base.pdf",
+      "alt": "Sheet 1, the finished Base: left and top views, Section A-A and a shaded view, with the posts, the ledges, the foot, the cord boss and the fillets. Every dimension is in the PDF.",
+      "w": 2200,
+      "h": 1700
      },
      {
-      "n": "Base without fillets",
-      "img": "files/ph/base-nofillet-1.webp",
-      "pdf": "files/ph/base-nofillet-1.pdf",
-      "alt": "The same phone base drawing with fillets and chamfers removed for clarity: 6.00 by 5.25 by 3.00, a 45 degree draft, and the cavity created using the phone part.",
-      "w": 1430,
-      "h": 1105
+      "n": "Base, loft geometry",
+      "img": "files/ph/base-loft.webp",
+      "pdf": "files/ph/base.pdf",
+      "alt": "Sheet 2, the loft sketches of the Base: the front and back guides on the center plane, true views of the upper and lower profiles, and a picture of all four sketches on their planes. Every dimension is in the PDF.",
+      "w": 2200,
+      "h": 1700
      }
+    ],
+    "img": [
+     [
+      "files/ph/base-steps.webp",
+      "The Base loft in six steps. 1: the upper profile, a rectangle on a plane .25 below the Top Plane. 2: the lower profile, a rectangle on a plane 2.25 below the Top Plane. 3: the front guide, a three-point Style Spline on the Right Plane that pierces the two front edges. 4: the back guide, a line in its own sketch that pierces the two back edges. 5: loft the two rectangles with both guides. 6: extrude, cut and fillet the loft to finish the Base.",
+      1125,
+      1500
+     ]
+    ],
+    "links": [
+     [
+      "Base STEP Check",
+      "https://me1670.martinjacobson.com/step-check/a2-phone-base/"
+     ]
     ],
     "q": [
      {
-      "t": "Mass of the base",
+      "t": "Mass of the Base after the Cavity",
       "u": "lb",
-      "a": "2.693",
+      "a": "4.274",
       "r": [
-       2.658,
-       2.728
-      ]
+       4.231,
+       4.317
+      ],
+      "fb": "Check that the loft uses both guide curves, that the front guide is a curve and not a straight line, and that the ledges and the slope behind the posts are cut."
      }
     ]
    },
    {
     "h": "Add the cord",
     "p": [
-     "Assemble the handset on the base. Create a 3D sketch with one spline. Its ends are on the centers of the two circular bosses, tangent to the temporary axes of the bosses. Set the spline handle weights shown in the pictures."
+     "In the assembly, create a 3D sketch with one spline and two points. Its ends are at the centers of the circular faces of the cord stub and the cord boss.",
+     "At each end, make the spline tangent to the temporary axis, pointing away from the phone. Use the spline handle weights shown, in inches: 20 at the handpiece and 10 at the Base."
     ],
     "img": [
      [
-      "files/ph/cswp8-3-1-1.webp",
-      "The phone on its base with a cord path drawn as a spline from the handset to a boss on the base's front. The spline handles are labeled with weights of 20 at the handset end and 10 at the base end.",
-      795,
-      523
-     ],
-     [
-      "files/ph/cswp8-4-1.webp",
-      "Another angle of the same spline cord path, showing the handle weights of 20 at the handset and 10 at the base.",
-      1334,
-      795
+      "files/ph/cord.webp",
+      "Pictorial and front view of the phone with the cord. The cord is a spline from the center of the cord stub on the handpiece to the center of the cord boss on the Base. Both spline handles point to the left, straight out of the phone. The weight is 20 at the handpiece and 10 at the Base. The length of the cord is marked with a question mark.",
+      1500,
+      589
      ]
     ],
     "q": [
      {
       "t": "Length of the spline",
       "u": "in",
-      "a": "10.61",
+      "a": "8.89",
       "r": [
-       10.53,
-       10.69
-      ]
+       8.8,
+       8.98
+      ],
+      "fb": "If yours is shorter, check that both handles point away from the phone. Then check that the document units are inches and that the weights are 20 and 10."
      }
     ]
    }

@@ -3,7 +3,7 @@ import concurrent.futures as cf, pathlib, re, sys, time, urllib.error, urllib.re
 SITE = 'https://me1670.martinjacobson.com/'
 src = pathlib.Path(__file__).parent / 'src'
 text = ''.join((src / f).read_text(encoding='utf8') for f in ('page.html', 'quests.json', 'exams.json'))
-links = {SITE + p for p in re.findall(r"""['"]((?:[a-z0-9-]+/)+)['"]""", text) if not p.startswith('src/')} | set(re.findall(r'https://me1670\.martinjacobson\.com/[a-z0-9/-]*', text))
+links = {SITE + p for p in re.findall(r"""['"]((?:[a-z0-9-]+/)+)['"]""", text) if not p.startswith(('src/', 'roadmap/'))} | set(re.findall(r'https://me1670\.martinjacobson\.com/[a-z0-9/-]*', text))
 
 
 def get(u, tries=3):

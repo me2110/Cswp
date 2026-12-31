@@ -35,6 +35,10 @@ page = (SRC / 'page.html').read_text(encoding='utf8')
 assert page.count('/*DATA*/') == 1
 out = pathlib.Path(__file__).parent / 'index.html'
 out.write_text(page.replace('/*DATA*/', js), encoding='utf8')
+mesh = (SRC / 'coilover-mesh.json').read_text(); code = (SRC / 'coilover.js').read_text(encoding='utf8'); assert code.count('/*MESH*/null') == 1
+(out.parent / 'coilover.js').write_text(code.replace('/*MESH*/null', mesh), encoding='utf8')
+on = re.findall(r"^\['([\w-]+)','.*?',[TXRP],'", page, re.M); pic = {f.stem for f in (out.parent / 'roadmap').glob('*.webp')}
+assert set(on) == pic, f'roadmap/ needs one picture for each lesson. See src/renders/README.md: {sorted(set(on) ^ pic)}'
 print(f'index.html {out.stat().st_size // 1024} KB, {len(skills)} skills, {len(pics)} pictures, {len(buddy)} Modeling Buddy commands')
 
 # timed exams: one page, drawings stay beside it in exam/drawings/

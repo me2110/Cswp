@@ -67,6 +67,8 @@
   "GQ": { "name": "Gear Train", "module": "A1" },
   "PM": { "name": "Part Modeling Dos and Don'ts", "module": "Reference", "url": "best-practices/part-modeling/" },
   "UJ": { "name": "Double U-Joint", "module": "Pro", "url": "pro/u-joint/" },
+  "FB": { "name": "Flexible Boot", "module": "Pro", "url": "pro/flexible-boot/" },
+  "BC": { "name": "Bottle Cap Retainer", "module": "Pro", "url": "pro/bottle-retainer/" },
   "AD": { "name": "Assembly Dos and Don'ts", "module": "Reference", "url": "best-practices/assemblies/" },
   "SK": { "name": "Sketching in SOLIDWORKS", "module": "Explainer", "url": "sketch/" },
   "MT": { "name": "Mates", "module": "Explainer", "url": "mates/" },
@@ -463,7 +465,7 @@
    "summary": "Several versions of a part in one file.",
    "check": "Make three sizes of one part. Suppress a feature in the smallest, then report the mass of each.",
    "skills": [
-    { "name": "Switch between configurations", "what": "Double-click a name in the ConfigurationManager.", "exam": "CSWP", "lessons": "SP:F AS:R EQ:T BR:T OP:T" },
+    { "name": "Switch between configurations", "what": "Double-click a name in the ConfigurationManager.", "exam": "CSWP", "lessons": "SP:F AS:R FB#fold:R EQ:T BR:T OP:T" },
     { "name": "Add a configuration to an existing part", "what": "Creates a new version from the active one.", "exam": "CSWP", "lessons": "SP:F EQ:T BR:T OP:T" },
     { "name": "Set a dimension for one configuration", "what": "Choose This Configuration or All Configurations before you accept the value.", "exam": "CSWP", "lessons": "SP:F WV:V EQ:T BR:T OP:T" },
     { "name": "Suppress a feature in one configuration", "what": "Turns a feature off in one version and leaves it on in the others.", "exam": "CSWP", "lessons": "BR:T", "icon": "features__suppress" },
@@ -506,7 +508,7 @@
     { "name": "Slot, set by percent along the slot", "what": "Holds a pin in a slot, free or at a set position.", "exam": "CSWP", "lessons": "CD:T RM:T", "icon": "mates__slot" },
     { "name": "Gear", "what": "Links the rotation of two gears by a ratio. Select the pitch circles, not the tips of the teeth.", "exam": "CSWP", "lessons": "GT#mate:F MT#gear:V GQ:T", "icon": "mates__gear" },
     { "name": "Path mate", "what": "Holds a point on a part to a curve, so the part travels along it.", "exam": "CSWP", "lessons": "", "icon": "mates__path_mate" },
-    { "name": "Screw", "what": "Links rotation to travel by the pitch.", "exam": "CSWP", "lessons": "AS:F MT#screw:V", "icon": "mates__screw" },
+    { "name": "Screw", "what": "Links rotation to travel by the pitch.", "exam": "CSWP", "lessons": "AS:F BC#screw:F MT#screw:V", "icon": "mates__screw" },
     { "name": "Limit distance and limit angle", "what": "Allows motion between a minimum and a maximum value.", "exam": "CSWP", "lessons": "", "icon": "mates__limit_distance" },
     { "name": "Change a mate to move the assembly to a new position", "what": "Edit the distance or angle value, rebuild, then measure again.", "exam": "CSWP", "lessons": "VA:F CD:T CH:T RM:T", "icon": "mates__angle" }
    ]
@@ -560,7 +562,8 @@
    "check": "Pattern a bolt around a hole circle in an assembly, then design a cover that references the edges of the part below it.",
    "skills": [
     { "name": "Layout sketches and blocks in an assembly", "what": "A sketch in the assembly that sets where parts go.", "exam": "CSWP", "lessons": "LB:V LR:T" },
-    { "name": "Top-down assembly design", "what": "Models a part inside the assembly from the geometry around it.", "exam": "CSWP", "lessons": "TD:V" },
+    { "name": "Top-down assembly design", "what": "Models a part inside the assembly from the geometry around it.", "exam": "CSWP", "lessons": "FB#newpart:F BC#newpart:F TD:V" },
+    { "name": "Make Part Flexible", "what": "Lets one part change shape in an assembly, such as a boot that follows a shock, while its own file stays the same. An extra, not named in the exam topics.", "exam": "CSWP", "lessons": "FB#flexible:F", "icon": "assembly__flexible_or_rigid" },
     { "name": "Component patterns", "what": "Repeats a component in a line, in a circle or along a chain.", "exam": "CSWP", "lessons": "CP:T", "icon": "assembly__linear_component_pattern" },
     { "name": "External references: list and break", "what": "Finds which parts depend on others, and cuts the link when you need to.", "exam": "CSWP", "lessons": "" },
     { "name": "Assembly features", "what": "A cut or hole made in the assembly. The part files do not change.", "exam": "CSWP", "lessons": "" }

@@ -5,7 +5,10 @@ await Promise.all([1360,760,375].map(async width=>{const c=await b.newContext({v
  // the hosted lessons are checked by check-links.py, so an empty page stands in for them here
  await c.route(/^https?:/,r=>r.fulfill({contentType:'text/html',body:''}));
  const look=async m=>{ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),width+' '+m+' is wider than the screen');ok(!/undefined|NaN|\[object/.test(await p.textContent('#app')),width+' '+m+' text');ok(await p.$$eval('#app img',e=>e.every(i=>i.complete?i.naturalWidth:1)),width+' '+m+' picture')};
- await p.goto(U);await look('start');ok(await p.isHidden('#rl'),'roadmap link before the start');await p.click('[data-start]');
+ await p.goto(U);await look('start');
+ // the intro coilover starts, moves, and stops with its button. Without WebGL 2 the picture stays, so both are fine
+ await p.waitForFunction(()=>window.COILOVER);if(await p.$('.spin.live')){const at=()=>p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>r(document.querySelector('.spin canvas').toDataURL()))));await p.click('.spin button');ok(await p.getAttribute('.spin button','aria-label')==='Play the animation','pause button');await p.waitForTimeout(400);const a=await at();await p.waitForTimeout(300);ok(a===await at(),width+' the coilover does not pause')}
+ ok(await p.isHidden('#rl'),'roadmap link before the start');await p.click('[data-start]');
  let n=0;const offered=new Set(),cmds=new Set();
  for(;;){const id=(await p.evaluate(()=>location.hash)).slice(1);await p.waitForSelector('a.go[href="#'+id+'/open"]');await look(id);(await p.$$eval('a[href*="modeling-buddy/#"]',e=>e.map(x=>x.href.split('#')[1]))).forEach(x=>cmds.add(x));
   await p.click('a.go[href="#'+id+'/open"]');await p.waitForSelector('.run iframe');await p.click('[data-finish="'+id+'"]');await p.waitForSelector('.tick');await look(id+' done');n++;(await p.$$eval('.more .c',e=>e.map(x=>x.hash.slice(1)))).forEach(x=>offered.add(x));

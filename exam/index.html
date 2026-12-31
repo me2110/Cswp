@@ -4,23 +4,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,300..800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1E2329;--ink2:#545D69;--rule:#D9DDE3;--pur:#54308A;--good:#107C41;--goodf:#E4F4EA;--bad:#B3261E;--badf:#FBE9E7;--sun:#FFC93C;--sunf:#FFF3CF}
+:root{--ink:#1E2329;--ink2:#545D69;--rule:#D9DDE3;--acc:#3F5F7F;--good:#107C41;--goodf:#E4F4EA;--bad:#B3261E;--badf:#FBE9E7;--sun:#FFC93C;--sunf:#FFF3CF}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 "Roboto Flex",system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,table{margin:0}ul,ol{padding:0;list-style:none}
 button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
 :focus-visible{outline:3px solid #2F6FD6;outline-offset:2px}h1:focus,h2:focus{outline:0}
 .in{max-width:1280px;margin:0 auto;padding:0 20px}
-.top{padding:10px 0 24px;border-bottom:1px solid var(--rule)}.top a{display:inline-flex;align-items:center;min-height:44px;color:#54308A;font-weight:650;text-decoration:none}.top a:hover{text-decoration:underline}
+.top{padding:10px 0 24px;border-bottom:1px solid var(--rule)}.top a{display:inline-flex;align-items:center;min-height:44px;color:#3F5F7F;font-weight:650;text-decoration:none}.top a:hover{text-decoration:underline}
 h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;font-weight:760;font-stretch:86%}
 h2{font-size:23px;line-height:1.15;font-weight:730;font-stretch:90%}h3{font-size:16px;font-weight:700}
 .top p{max-width:640px;margin-top:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:8px;border:1.5px solid var(--pur);background:#fff;color:var(--pur);font-weight:650;text-decoration:none}
-.btn.main{background:var(--pur);color:#fff}.btn.on{background:var(--sunf);border-color:#B58500;color:#6B4E00}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:8px;border:1.5px solid var(--acc);background:#fff;color:var(--acc);font-weight:650;text-decoration:none}
+.btn.main{background:var(--acc);color:#fff}.btn.on{background:var(--sunf);border-color:#B58500;color:#6B4E00}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 section,section.in{padding-block:28px}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}
-.card{display:block;width:100%;padding:0;text-align:left;background:#fff;border:1.5px solid #B9C0CA;border-radius:10px;overflow:hidden}.card:hover{border-color:var(--pur)}
+.card{display:block;width:100%;padding:0;text-align:left;background:#fff;border:1.5px solid #B9C0CA;border-radius:10px;overflow:hidden}.card:hover{border-color:var(--acc)}
 .card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--rule)}
 .card span{display:block;padding:10px 13px 13px}.card b{display:block;font-size:18px;font-weight:700}.card small{display:block;font-size:14.5px;color:var(--ink2)}.card .best{color:var(--good);font-weight:650}
 .lead{background:#F6F7F9}.lead p{max-width:680px;margin:4px 0 16px}
@@ -28,12 +28,12 @@ section,section.in{padding-block:28px}
 table{border-collapse:collapse;width:100%;max-width:680px;background:#fff;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 12px;border-top:1px solid #E3E6EA;font-size:15px}th{font-weight:650;color:var(--ink2)}
 .brief{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:36px;align-items:start}.brief img{width:100%;border-radius:12px;border:1px solid var(--rule)}
 .facts{display:flex;flex-wrap:wrap;gap:12px 36px;margin:18px 0}.facts b{display:block;font-size:28px;line-height:1.1;font-weight:730;font-variant-numeric:tabular-nums}.facts span{font-size:14.5px;color:var(--ink2)}
-.rules li{padding-left:18px;position:relative;margin-top:7px;max-width:640px}.rules li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;background:var(--pur);border-radius:2px}
+.rules li{padding-left:18px;position:relative;margin-top:7px;max-width:640px}.rules li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;background:var(--acc);border-radius:2px}
 .note{background:var(--sunf);border-radius:8px;padding:10px 13px;margin-top:16px;font-size:15px}
 .run{display:flex;flex-direction:column;height:100dvh}
-.clock{background:var(--pur);color:#fff;flex:none}.clock .in{max-width:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding-block:8px}
+.clock{background:var(--acc);color:#fff;flex:none}.clock .in{max-width:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding-block:8px}
 .clock b{font-size:17px;font-weight:700}.time{font-size:28px;line-height:1.2;font-weight:740;font-variant-numeric:tabular-nums;margin-left:auto}.clock.low{background:var(--bad)}
-.qs{display:flex;gap:6px}.qs button{position:relative;width:44px;height:44px;border-radius:8px;border:1.5px solid #ffffff80;background:none;color:#fff;font-weight:700}.qs button[aria-current=true]{background:#fff;color:var(--pur)}.qs .ans::after{content:"";position:absolute;left:9px;right:9px;bottom:5px;height:3px;border-radius:2px;background:var(--sun)}.qs .flag::before{content:"";position:absolute;right:-5px;top:-5px;width:15px;height:15px;border-radius:8px;background:var(--sun);border:2px solid var(--pur)}
+.qs{display:flex;gap:6px}.qs button{position:relative;width:44px;height:44px;border-radius:8px;border:1.5px solid #ffffff80;background:none;color:#fff;font-weight:700}.qs button[aria-current=true]{background:#fff;color:var(--acc)}.qs .ans::after{content:"";position:absolute;left:9px;right:9px;bottom:5px;height:3px;border-radius:2px;background:var(--sun)}.qs .flag::before{content:"";position:absolute;right:-5px;top:-5px;width:15px;height:15px;border-radius:8px;background:var(--sun);border:2px solid var(--acc)}
 .clock .btn{border-color:#fff}
 .work{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 350px}
 .draw{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--rule)}

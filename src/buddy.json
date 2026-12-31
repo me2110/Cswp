@@ -193,6 +193,21 @@
   ]
  },
  {
+  "h": "3d-sketch",
+  "cmd": "3D Sketch",
+  "shape": "Path that bends in 3D",
+  "ex": "Brake lines, roll cages and frames",
+  "s": [
+   {
+    "h": "3d-sketch",
+    "name": "Brake line",
+    "when": "Path that bends in 3D",
+    "set": "Three lines, then a swept tube",
+    "p": 1
+   }
+  ]
+ },
+ {
   "h": "cut",
   "cmd": "Extruded Cut",
   "shape": "Constant profile",
@@ -476,6 +491,28 @@
   ]
  },
  {
+  "h": "reference-images",
+  "cmd": "Sketch Picture",
+  "shape": "Model from pictures",
+  "ex": "Scale and align photos and old drawings",
+  "s": [
+   {
+    "h": "reference-image",
+    "name": "Scale one picture",
+    "when": "You model from a photo, a scan or an old drawing.",
+    "set": "Scale tool, one known length",
+    "p": 1
+   },
+   {
+    "h": "reference-image-views",
+    "name": "Align three views",
+    "when": "You have front, side and top views of the same object.",
+    "set": "One picture on each plane",
+    "p": 1
+   }
+  ]
+ },
+ {
   "h": "mass",
   "cmd": "Material and Mass",
   "shape": "Material and mass",
@@ -609,6 +646,42 @@
     "name": "Keep only the overlap",
     "when": "The part is defined by two outlines from two directions.",
     "set": "Common",
+    "p": 1
+   }
+  ]
+ },
+ {
+  "h": "skeleton",
+  "cmd": "Skeleton parts",
+  "shape": "Layout before the parts",
+  "ex": "Suspensions, linkages and frames",
+  "s": [
+   {
+    "h": "skeleton-part",
+    "name": "Draw a skeleton part",
+    "when": "You know where the joints are, but not the shape of the part.",
+    "set": "One sketch, no solid",
+    "p": 1
+   },
+   {
+    "h": "skeleton-mates",
+    "name": "Mate the skeletons",
+    "when": "You need the parts to move before you model them.",
+    "set": "Lines for hinges, points for ball joints",
+    "p": 1
+   },
+   {
+    "h": "skeleton-test",
+    "name": "Test and change it",
+    "when": "You need to know if the geometry works.",
+    "set": "Drag, change one dimension, drag again",
+    "p": 1
+   },
+   {
+    "h": "skeleton-tube",
+    "name": "Build a part on it",
+    "when": "A part must follow the layout when it changes.",
+    "set": "New Part, Convert Entities",
     "p": 1
    }
   ]

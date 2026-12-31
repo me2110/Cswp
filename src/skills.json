@@ -525,7 +525,7 @@
    "summary": "Find where the parts interfere.",
    "check": "Drag an arm until it stops against another part, then measure the angle at contact.",
    "skills": [
-    { "name": "Drag a part to test its remaining freedom", "what": "Shows a missing mate or an extra one before you measure.", "exam": "CSWP", "lessons": "AS:F CD:T" },
+    { "name": "Drag a part to test its remaining freedom", "what": "Shows a missing mate or an extra one before you measure.", "exam": "CSWP", "lessons": "AS:F CD:T", "clicks": "skeleton-test" },
     { "name": "Collision Detection", "what": "In Move Component. Turn on Stop at collision to find the limit of travel.", "exam": "CSWP", "lessons": "RM:T", "icon": "assembly__move_component" },
     { "name": "Interference Detection", "what": "Calculates the volume where parts overlap in the current position.", "exam": "CSWP", "lessons": "RM:T", "icon": "assembly__interference_detection" }
    ]
@@ -561,8 +561,8 @@
    "summary": "On the exam list, outside the three main problem types.",
    "check": "Pattern a bolt around a hole circle in an assembly, then design a cover that references the edges of the part below it.",
    "skills": [
-    { "name": "Layout sketches and blocks in an assembly", "what": "A sketch in the assembly that sets where parts go.", "exam": "CSWP", "lessons": "LB:V LR:T" },
-    { "name": "Top-down assembly design", "what": "Models a part inside the assembly from the geometry around it.", "exam": "CSWP", "lessons": "FB#newpart:F BC#newpart:F TD:V" },
+    { "name": "Layout sketches and blocks in an assembly", "what": "A sketch in the assembly that sets where parts go.", "exam": "CSWP", "lessons": "LB:V LR:T", "clicks": "skeleton-mates" },
+    { "name": "Top-down assembly design", "what": "Models a part inside the assembly from the geometry around it.", "exam": "CSWP", "lessons": "FB#newpart:F BC#newpart:F TD:V", "clicks": "skeleton-tube" },
     { "name": "Make Part Flexible", "what": "Lets one part change shape in an assembly, such as a boot that follows a shock, while its own file stays the same. An extra, not named in the exam topics.", "exam": "CSWP", "lessons": "FB#flexible:F", "icon": "assembly__flexible_or_rigid" },
     { "name": "Component patterns", "what": "Repeats a component in a line, in a circle or along a chain.", "exam": "CSWP", "lessons": "CP:T", "icon": "assembly__linear_component_pattern" },
     { "name": "External references: list and break", "what": "Finds which parts depend on others, and cuts the link when you need to.", "exam": "CSWP", "lessons": "" },

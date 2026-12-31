@@ -40,10 +40,10 @@ for repo, br in BRANCH.items():
     if git(repo, 'fetch', '-q', 'origin', f'+refs/heads/{br}:refs/remotes/origin/{br}') is None:
         sys.exit(f'Could not fetch {repo}, so nothing was compared.')
 
-# 1. The skills list
-new, old = read('me1670', 'src/modeling_buddy/skills/skills.json'), (SRC / 'skills.json').read_bytes()
+# 1. The skills list. me1670 pull request 402 moves it to src/cert_matrix/
+new, old = read('me1670', 'src/cert_matrix/skills.json') or read('me1670', 'src/modeling_buddy/skills/skills.json'), (SRC / 'skills.json').read_bytes()
 if new is None:
-    print('NOTE  skills.json is not on me1670 main yet (pull request 377), so it was not compared.')
+    todo.append('skills.json is at neither known path on me1670 main. Find it and correct the path in sync.py.')
 elif json.loads(new) != json.loads(old):
     if APPLY:
         (SRC / 'skills.json').write_bytes(new)

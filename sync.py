@@ -40,10 +40,10 @@ for repo, br in BRANCH.items():
     if git(repo, 'fetch', '-q', 'origin', f'+refs/heads/{br}:refs/remotes/origin/{br}') is None:
         sys.exit(f'Could not fetch {repo}, so nothing was compared.')
 
-# 1. The skills list. me1670 pull request 402 moves it to src/cert_matrix/
-new, old = read('me1670', 'src/cert_matrix/skills.json') or read('me1670', 'src/modeling_buddy/skills/skills.json'), (SRC / 'skills.json').read_bytes()
+# 1. The skills list
+new, old = read('me1670', 'src/cert_matrix/skills.json'), (SRC / 'skills.json').read_bytes()
 if new is None:
-    todo.append('skills.json is at neither known path on me1670 main. Find it and correct the path in sync.py.')
+    todo.append('skills.json is not at src/cert_matrix/ on me1670 main. Find it and correct the path in sync.py.')
 elif json.loads(new) != json.loads(old):
     if APPLY:
         (SRC / 'skills.json').write_bytes(new)
@@ -94,12 +94,14 @@ for o in quests:
         now = []
         for r in csv.DictReader(io.StringIO(raw.decode())):
             if r['item'] == q['item']:
-                # the item bank kit's accept_range: 0.25 percent, rounded outward to 2 decimals
-                m = float(r['mass'])
+                # the item bank kit's accept_range: 0.25 percent unless the question has its own tol, rounded outward to 2 decimals
+                m, tol = float(r['mass']), q.get('tol', .0025)
                 now.append({'c': q['code'] + (f"-{int(r['variant']):02d}" if int(r['variant']) else ''),
-                            'v': [r[c] for c in q['cols']], 'x': [f'{float(r[c]):g}' for c in 'XYZ'],
-                            'm': lock['materials'][r['material']], 'a': f'{m:.2f}',
-                            'r': [math.floor(m * .9975 * 100 + 1e-9) / 100, math.ceil(m * 1.0025 * 100 - 1e-9) / 100]})
+                            'v': [f'{float(r[c]):g}' if q.get('shape') else r[c] for c in q['cols']],
+                            # a question with 'shape' has its own drawing for each arm count and bore
+                            **({'s': f"{r['N']}-{r['bore'].title()}" + ('-Draft' if float(r['K']) else ''), 'm': '6061-T6 (SS)'} if q.get('shape')
+                               else {'x': [f'{float(r[c]):g}' for c in 'XYZ'], 'm': lock['materials'][r['material']]}), 'a': f'{m:.2f}',
+                            'r': [math.floor(m * (1 - tol) * 100 + 1e-9) / 100, math.ceil(m * (1 + tol) * 100 - 1e-9) / 100]})
         if now != q.get('bank'):
             if APPLY:
                 q['bank'] = now

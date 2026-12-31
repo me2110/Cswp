@@ -54,7 +54,7 @@ print(f"exam/index.html, {len(ex['exams'])} exams, {sum(len(q['bank']) for e in 
 # side quests: one page, drawings and files stay beside it in quest/files/
 qs = json.loads((SRC / 'quests.json').read_text(encoding='utf8'))
 used = {f"quest/{p}" for o in qs for s in o['s'] for p in [m[0] for m in s.get('img', [])] + [f[1] for f in s.get('files', [])]
-        + [d[k] for d in s.get('dw', []) for k in ('img', 'pdf') if k in d]}
+        + [d[k] for d in [*s.get('dw', []), *o.get('sheets', {}).values()] for k in ('img', 'pdf') if k in d]}
 have = {str(p.relative_to(out.parent)) for p in (out.parent / 'quest/files').rglob('*') if p.is_file()}
 assert used == have, (sorted(used - have), sorted(have - used))
 page = (SRC / 'quest.html').read_text(encoding='utf8')

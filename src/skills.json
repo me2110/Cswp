@@ -2,6 +2,8 @@
  "exams": {
   "CSWA": {
    "name": "Certified SOLIDWORKS Associate",
+   "points": "The academic exam has 14 questions worth 240 points: 15 for drawings, 105 for parts and 120 for assemblies.",
+   "points_url": "https://www.solidworks.com/sw/support/cswa-academic.htm",
    "facts": "3 hours, hands-on. 70% to pass. You build parts and assemblies from drawings and answer with masses, distances and other values.",
    "source": {
     "text": "CSWA exam topics, SOLIDWORKS Design Associate page, checked Dec 11, 2026",
@@ -70,12 +72,23 @@
   "MT": { "name": "Mates", "module": "Explainer", "url": "mates/" },
   "BF": { "name": "Seven Basic Features", "module": "Explainer", "url": "basic-features/" }
  },
+ "groups": [
+  {"id": "drawings", "name": "Drawings", "exam": "CSWA", "color": "#4A5568", "tint": "#EDF0F4", "needs": [], "can": "Read a multiview drawing without help, and make one that someone else can build from.", "topics": ["read", "drawing"]},
+  {"id": "sketching", "name": "Sketching", "exam": "CSWA", "color": "#1F5FBF", "tint": "#E8F0FB", "needs": ["drawings"], "can": "Draw a profile, fully define it, and change it without breaking it.", "topics": ["sketch", "dims", "relations", "tools"]},
+  {"id": "solid", "name": "Solid modeling", "exam": "CSWA", "color": "#8A5700", "tint": "#FBF1DD", "needs": ["sketching"], "can": "Choose the right feature for each shape, and build a part that survives a change in dimensions.", "topics": ["extrude", "refgeo", "holes", "patterns", "revolve", "sweep"]},
+  {"id": "assemblies", "name": "Assembly", "exam": "CSWA", "color": "#0B6B70", "tint": "#E2F3F3", "needs": ["solid"], "can": "Mate parts so each joint moves the way the real one does.", "topics": ["assembly", "mates"]},
+  {"id": "evaluation", "name": "Evaluation", "exam": "CSWA", "color": "#A1306B", "tint": "#FAEAF2", "needs": ["solid"], "can": "Set the material, then measure the model and report its mass.", "topics": ["mass"]},
+  {"id": "parametric", "name": "Parametric design", "exam": "CSWP", "color": "#1F5FBF", "tint": "#E8F0FB", "needs": ["drawings", "sketching"], "can": "Drive a part with equations and configurations, so one value updates everything that depends on it.", "topics": ["equations", "modify", "configs"]},
+  {"id": "dfm", "name": "Design for manufacturing", "exam": "CSWP", "color": "#8A5700", "tint": "#FBF1DD", "needs": ["solid"], "can": "Add the ribs and draft that a molded part needs.", "topics": ["molded"]},
+  {"id": "directedit", "name": "Direct modeling and editing", "exam": "CSWP", "color": "#A8431A", "tint": "#FBEBE3", "needs": ["solid"], "can": "Change a part that someone else built, with or without its feature tree.", "topics": ["direct", "editpart", "multibody"]},
+  {"id": "advassembly", "name": "Advanced assembly", "exam": "CSWP", "color": "#0B6B70", "tint": "#E2F3F3", "needs": ["assemblies"], "can": "Work with subassemblies, replace parts, and add mates that limit or drive motion.", "topics": ["components", "other", "advmates"]},
+  {"id": "advevaluation", "name": "Advanced evaluation", "exam": "CSWP", "color": "#A1306B", "tint": "#FAEAF2", "needs": ["evaluation"], "can": "Find where parts interfere, and report the center of mass from any coordinate system.", "topics": ["motion", "csys"]}
+ ],
  "topics": [
   {
    "id": "read",
    "name": "Read the drawing",
    "exam": "CSWA",
-   "row": 1,
    "needs": [],
    "icon": "annotation__hole_callout",
    "summary": "Every exam problem starts from a drawing.",
@@ -89,7 +102,6 @@
    "id": "sketch",
    "name": "Sketch entities",
    "exam": "CSWA",
-   "row": 1,
    "needs": [],
    "icon": "sketch__line",
    "summary": "The lines and curves that make up a profile.",
@@ -110,7 +122,6 @@
    "id": "dims",
    "name": "Dimensions",
    "exam": "CSWA",
-   "row": 2,
    "needs": [
     "read",
     "sketch"
@@ -131,7 +142,6 @@
    "id": "relations",
    "name": "Sketch relations",
    "exam": "CSWA",
-   "row": 2,
    "needs": [
     "sketch"
    ],
@@ -153,7 +163,6 @@
    "id": "tools",
    "name": "Sketch tools",
    "exam": "CSWA",
-   "row": 2,
    "needs": [
     "sketch"
    ],
@@ -171,7 +180,6 @@
    "id": "extrude",
    "name": "Extrude and cut",
    "exam": "CSWA",
-   "row": 3,
    "needs": [
     "dims",
     "relations",
@@ -195,7 +203,6 @@
    "id": "refgeo",
    "name": "Reference geometry",
    "exam": "CSWA",
-   "row": 3,
    "needs": [
     "relations"
    ],
@@ -214,7 +221,6 @@
    "id": "holes",
    "name": "Holes, fillets and shells",
    "exam": "CSWA",
-   "row": 4,
    "needs": [
     "extrude"
    ],
@@ -232,7 +238,6 @@
    "id": "mass",
    "name": "Material and mass",
    "exam": "CSWA",
-   "row": 4,
    "needs": [
     "extrude"
    ],
@@ -249,7 +254,6 @@
    "id": "patterns",
    "name": "Patterns and mirror",
    "exam": "CSWA",
-   "row": 4,
    "needs": [
     "extrude",
     "refgeo"
@@ -268,7 +272,6 @@
    "id": "revolve",
    "name": "Revolve",
    "exam": "CSWA",
-   "row": 4,
    "needs": [
     "extrude"
    ],
@@ -284,7 +287,6 @@
    "id": "sweep",
    "name": "Sweep and loft",
    "exam": "CSWA",
-   "row": 4,
    "needs": [
     "extrude",
     "refgeo"
@@ -301,7 +303,6 @@
    "id": "drawing",
    "name": "Drawing views and notes",
    "exam": "CSWA",
-   "row": 5,
    "needs": [
     "read",
     "holes"
@@ -318,10 +319,7 @@
    "id": "assembly",
    "name": "Build an assembly",
    "exam": "CSWA",
-   "row": 5,
-   "needs": [
-    "mass"
-   ],
+   "needs": ["refgeo"],
    "icon": "assembly__insert_components",
    "summary": "Bring parts into one file.",
    "check": "Start a new assembly, place the base part on the origin, then insert the other parts.",
@@ -334,7 +332,6 @@
    "id": "mates",
    "name": "Standard mates",
    "exam": "CSWA",
-   "row": 5,
    "needs": [
     "assembly"
    ],
@@ -349,23 +346,6 @@
     { "name": "Parallel", "what": "Holds two faces parallel and leaves the distance between them free.", "exam": "CSWA", "lessons": "MT#parallel:V", "icon": "mates__parallel" },
     { "name": "Perpendicular", "what": "Holds two faces at 90°.", "exam": "both", "lessons": "RM:T MT#perpendicular:V", "icon": "mates__perpendicular" },
     { "name": "Angle", "what": "Holds two faces or planes at a set angle. Exam questions often change this value.", "exam": "both", "lessons": "CD:T CH:T RM:T MT#angle:V", "icon": "mates__angle" }
-   ]
-  },
-  {
-   "id": "molded",
-   "name": "Rib and parting line draft",
-   "exam": "CSWP",
-   "segment": 1,
-   "needs": [
-    "extrude",
-    "holes"
-   ],
-   "icon": "features__rib",
-   "summary": "Features of molded and cast parts.",
-   "check": "Shell a drafted box to 2 mm, add a rib across the inside, then draft both halves from a parting line.",
-   "skills": [
-    { "name": "Rib", "what": "Extends an open sketch to the walls around it as a thin support.", "exam": "CSWP", "lessons": "OP:T", "icon": "features__rib" },
-    { "name": "Draft from a parting line", "what": "Tapers the faces on each side of the line where two mold halves meet.", "exam": "CSWP", "lessons": "OP:T", "icon": "features__draft" }
    ]
   },
   {
@@ -390,10 +370,7 @@
    "name": "Modify the part",
    "exam": "CSWP",
    "segment": 1,
-   "needs": [
-    "equations",
-    "molded"
-   ],
+   "needs": ["equations"],
    "icon": "features__extruded_cut",
    "summary": "Segment 1 changes the same part several times.",
    "check": "Open your Tank or Linear Rail. Change three dimensions at once, rebuild, and report the new mass with no errors in the tree.",
@@ -401,6 +378,23 @@
     { "name": "Change a value and rebuild without errors", "what": "Tests your design intent. Sketches that are fully defined survive the change.", "exam": "CSWP", "lessons": "YK:F YD:R WV:V TK:T OP:T LR:T" },
     { "name": "Edit a sketch or feature already in the tree", "what": "Changes the original feature instead of adding a correction after it.", "exam": "CSWP", "lessons": "YD:F OP:T GP:T" },
     { "name": "Add features to a finished part", "what": "Adds the new geometry from the next drawing and keeps everything else.", "exam": "CSWP", "lessons": "YD:F BR:T OP:T GP:T" }
+   ]
+  },
+  {
+   "id": "molded",
+   "name": "Rib and parting line draft",
+   "exam": "CSWP",
+   "segment": 1,
+   "needs": [
+    "extrude",
+    "holes"
+   ],
+   "icon": "features__rib",
+   "summary": "Features of molded and cast parts.",
+   "check": "Shell a drafted box to 2 mm, add a rib across the inside, then draft both halves from a parting line.",
+   "skills": [
+    { "name": "Rib", "what": "Extends an open sketch to the walls around it as a thin support.", "exam": "CSWP", "lessons": "OP:T", "icon": "features__rib" },
+    { "name": "Draft from a parting line", "what": "Tapers the faces on each side of the line where two mold halves meet.", "exam": "CSWP", "lessons": "OP:T", "icon": "features__draft" }
    ]
   },
   {
@@ -548,9 +542,9 @@
    "check": "Create a coordinate system on a corner of an assembly, then report the center of mass from it.",
    "skills": [
     { "name": "Center of mass of an assembly", "what": "Read X, Y and Z in Mass Properties after every part has its material.", "exam": "CSWP", "lessons": "VA:R CD:T CH:T LR:T", "icon": "tools__mass_properties" },
-    { "name": "Override the mass and center of mass of a part", "what": "Enter the values the exam gives with Override Mass Properties, for a part you do not model in full.", "exam": "CSWP", "lessons": "", "icon": "tools__mass_properties" },
-    { "name": "Create a coordinate system", "what": "Set the origin at a vertex, then set two axes from edges.", "exam": "CSWP", "lessons": "", "icon": "reference_geometry__coordinate_system" },
-    { "name": "Center of mass from a coordinate system", "what": "Choose it in Mass Properties under Report coordinate values relative to.", "exam": "CSWP", "lessons": "", "icon": "tools__mass_properties" }
+    { "name": "Override the mass and center of mass of a part", "what": "Enter the values the exam gives with Override Mass Properties, for a part you do not model in full.", "exam": "CSWP", "lessons": "", "icon": "tools__mass_properties", "clicks": "mass-override" },
+    { "name": "Create a coordinate system", "what": "Set the origin at a vertex, then set two axes from edges.", "exam": "CSWP", "lessons": "", "icon": "reference_geometry__coordinate_system", "clicks": "coordinate-system" },
+    { "name": "Center of mass from a coordinate system", "what": "Choose it in Mass Properties under Report coordinate values relative to.", "exam": "CSWP", "lessons": "", "icon": "tools__mass_properties", "clicks": "center-of-mass-corner" }
    ]
   },
   {

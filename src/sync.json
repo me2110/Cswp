@@ -681,6 +681,150 @@
   "quest/files/gp/That_Green_Part_Start.SLDPRT": {
    "src": "Canvas Build/build-figures/That_Green_Part_Start.SLDPRT",
    "sha": "9e93c1ba4446da22"
+  },
+  "quest/files/op/that-one-part-2-square.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Square.pdf",
+   "sha": "ae1e6eb6d83f7637"
+  },
+  "quest/files/op/that-one-part-2-square.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Square.pdf",
+   "sha": "ae1e6eb6d83f7637"
+  },
+  "quest/files/op/that-one-part-2-square-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Square_Draft.pdf",
+   "sha": "f07992b68d6424f5"
+  },
+  "quest/files/op/that-one-part-2-square-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Square_Draft.pdf",
+   "sha": "f07992b68d6424f5"
+  },
+  "quest/files/op/that-one-part-2-hexagon.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Hexagon.pdf",
+   "sha": "f49c263ea2b00d19"
+  },
+  "quest/files/op/that-one-part-2-hexagon.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Hexagon.pdf",
+   "sha": "f49c263ea2b00d19"
+  },
+  "quest/files/op/that-one-part-2-hexagon-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Hexagon_Draft.pdf",
+   "sha": "d25145997c640496"
+  },
+  "quest/files/op/that-one-part-2-hexagon-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Hexagon_Draft.pdf",
+   "sha": "d25145997c640496"
+  },
+  "quest/files/op/that-one-part-2-triangle.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Triangle.pdf",
+   "sha": "a5a138f8f711f6c4"
+  },
+  "quest/files/op/that-one-part-2-triangle.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Triangle.pdf",
+   "sha": "a5a138f8f711f6c4"
+  },
+  "quest/files/op/that-one-part-2-triangle-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Triangle_Draft.pdf",
+   "sha": "4b10ddb43f6dc88c"
+  },
+  "quest/files/op/that-one-part-2-triangle-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Triangle_Draft.pdf",
+   "sha": "4b10ddb43f6dc88c"
+  },
+  "quest/files/op/that-one-part-3-square.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Square.pdf",
+   "sha": "cd3a2226e8cd4b7d"
+  },
+  "quest/files/op/that-one-part-3-square.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Square.pdf",
+   "sha": "cd3a2226e8cd4b7d"
+  },
+  "quest/files/op/that-one-part-3-square-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Square_Draft.pdf",
+   "sha": "708275eecad8a07d"
+  },
+  "quest/files/op/that-one-part-3-square-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Square_Draft.pdf",
+   "sha": "708275eecad8a07d"
+  },
+  "quest/files/op/that-one-part-3-hexagon.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Hexagon.pdf",
+   "sha": "1bd2cc246016628c"
+  },
+  "quest/files/op/that-one-part-3-hexagon.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Hexagon.pdf",
+   "sha": "1bd2cc246016628c"
+  },
+  "quest/files/op/that-one-part-3-hexagon-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Hexagon_Draft.pdf",
+   "sha": "c3fbfb7a262f0d31"
+  },
+  "quest/files/op/that-one-part-3-hexagon-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Hexagon_Draft.pdf",
+   "sha": "c3fbfb7a262f0d31"
+  },
+  "quest/files/op/that-one-part-3-triangle.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Triangle.pdf",
+   "sha": "6a27a9fea8b16a1b"
+  },
+  "quest/files/op/that-one-part-3-triangle.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Triangle.pdf",
+   "sha": "6a27a9fea8b16a1b"
+  },
+  "quest/files/op/that-one-part-3-triangle-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Triangle_Draft.pdf",
+   "sha": "785c3aee6147ab89"
+  },
+  "quest/files/op/that-one-part-3-triangle-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Triangle_Draft.pdf",
+   "sha": "785c3aee6147ab89"
+  },
+  "quest/files/op/that-one-part-4-square.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Square.pdf",
+   "sha": "97a01d833810c76b"
+  },
+  "quest/files/op/that-one-part-4-square.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Square.pdf",
+   "sha": "97a01d833810c76b"
+  },
+  "quest/files/op/that-one-part-4-square-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Square_Draft.pdf",
+   "sha": "0209146c72137ed2"
+  },
+  "quest/files/op/that-one-part-4-square-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Square_Draft.pdf",
+   "sha": "0209146c72137ed2"
+  },
+  "quest/files/op/that-one-part-4-hexagon.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Hexagon.pdf",
+   "sha": "5d33e1d03489a46c"
+  },
+  "quest/files/op/that-one-part-4-hexagon.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Hexagon.pdf",
+   "sha": "5d33e1d03489a46c"
+  },
+  "quest/files/op/that-one-part-4-hexagon-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Hexagon_Draft.pdf",
+   "sha": "a0584bf34a19cf20"
+  },
+  "quest/files/op/that-one-part-4-hexagon-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Hexagon_Draft.pdf",
+   "sha": "a0584bf34a19cf20"
+  },
+  "quest/files/op/that-one-part-4-triangle.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle.pdf",
+   "sha": "5f8e13b42afd5328"
+  },
+  "quest/files/op/that-one-part-4-triangle.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle.pdf",
+   "sha": "5f8e13b42afd5328"
+  },
+  "quest/files/op/that-one-part-4-triangle-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle_Draft.pdf",
+   "sha": "43d968f3a0218157"
+  },
+  "quest/files/op/that-one-part-4-triangle-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle_Draft.pdf",
+   "sha": "43d968f3a0218157"
   }
  },
  "watch": {
@@ -759,13 +903,21 @@
   "src/steps/s121_pro_that_green_part.py": {
    "sha": "3082162472d47173",
    "for": "That Green Part in src/quests.json"
+  },
+  "src/itembank/families/that_one_part/family.yaml": {
+   "sha": "ede3d3dd4ec6338b",
+   "for": "That One Part in src/quests.json"
+  },
+  "src/steps/s120_pro_that_one_part.py": {
+   "sha": "e91aff9b4f0d1b01",
+   "for": "That One Part in src/quests.json"
   }
  },
  "pages_left_out": {
   "checkin/": "enrolled students only",
   "dashboard/": "enrolled students only",
-  "cswa/": "old address",
-  "cswp/": "old address",
+  "cswa/": "linked from the roadmap",
+  "cswp/": "opened from the CSWA matrix",
   "study-guide/": "old address",
   "a2/daisy-cylinders/": "earlier copy of pro/daisy-cylinders",
   "best-practices/mates/": "text version of the Mates explainer",
@@ -774,5 +926,5 @@
   "hand-drawing/upside-down/": "shown inside a lesson that is on the map",
   "part-viewer/": "opened from the quest it belongs to"
  },
- "buddy": "bf97d0e0f81906f2"
+ "buddy": "8f6bfb646d9069db"
 }

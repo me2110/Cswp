@@ -1518,85 +1518,2581 @@
   "id": "op",
   "name": "That One Part",
   "units": "MMGS",
-  "intro": "Model a part like one on the CSWP, then change it twice. The target is 20 minutes for the first stage and 10 more for the other two.",
+  "intro": "A part like one on the CSWP exam, with a web that jogs, a rib, a tapped hole on a round face and parting line draft. Your target is 20 minutes or less for the first stage, and 15 more for the other three.",
+  "sheets": {
+   "2-Square": {
+    "n": "Part drawing, 2 arms, square bore",
+    "img": "files/op/that-one-part-2-square.webp",
+    "pdf": "files/op/that-one-part-2-square.pdf",
+    "alt": "That One Part with 2 arms and a square bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the square bore outline offset by wall thickness A, with 4 corner radii of A centered on the bore corners. 2 identical arms, 180 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 2C plus 28, width 1.414B plus 2A plus 6, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "2-Square-Draft": {
+    "n": "Draft drawing, 2 arms, square bore",
+    "img": "files/op/that-one-part-2-square-draft.webp",
+    "pdf": "files/op/that-one-part-2-square-draft.pdf",
+    "alt": "That One Part with 2 arms and a square bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 2C plus 28, width 1.414B plus 2A plus 6, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "2-Hexagon": {
+    "n": "Part drawing, 2 arms, hexagonal bore",
+    "img": "files/op/that-one-part-2-hexagon.webp",
+    "pdf": "files/op/that-one-part-2-hexagon.pdf",
+    "alt": "That One Part with 2 arms and a hexagonal bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the hexagon bore outline offset by wall thickness A, with 6 corner radii of A centered on the bore corners. 2 identical arms, 180 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 2C plus 28, width 1.155B plus 2A plus 6, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "2-Hexagon-Draft": {
+    "n": "Draft drawing, 2 arms, hexagonal bore",
+    "img": "files/op/that-one-part-2-hexagon-draft.webp",
+    "pdf": "files/op/that-one-part-2-hexagon-draft.pdf",
+    "alt": "That One Part with 2 arms and a hexagonal bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 2C plus 28, width 1.155B plus 2A plus 6, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "2-Triangle": {
+    "n": "Part drawing, 2 arms, triangular bore",
+    "img": "files/op/that-one-part-2-triangle.webp",
+    "pdf": "files/op/that-one-part-2-triangle.pdf",
+    "alt": "That One Part with 2 arms and a triangular bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the triangle bore outline offset by wall thickness A, with 3 corner radii of A centered on the bore corners. 2 identical arms, 180 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 2C plus 28, width 2B plus 2A plus 6, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "2-Triangle-Draft": {
+    "n": "Draft drawing, 2 arms, triangular bore",
+    "img": "files/op/that-one-part-2-triangle-draft.webp",
+    "pdf": "files/op/that-one-part-2-triangle-draft.pdf",
+    "alt": "That One Part with 2 arms and a triangular bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 2C plus 28, width 2B plus 2A plus 6, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "3-Square": {
+    "n": "Part drawing, 3 arms, square bore",
+    "img": "files/op/that-one-part-3-square.webp",
+    "pdf": "files/op/that-one-part-3-square.pdf",
+    "alt": "That One Part with 3 arms and a square bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the square bore outline offset by wall thickness A, with 4 corner radii of A centered on the bore corners. 3 identical arms, 120 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 1.5C plus 28, width 1.732C plus 28, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "3-Square-Draft": {
+    "n": "Draft drawing, 3 arms, square bore",
+    "img": "files/op/that-one-part-3-square-draft.webp",
+    "pdf": "files/op/that-one-part-3-square-draft.pdf",
+    "alt": "That One Part with 3 arms and a square bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 1.5C plus 28, width 1.732C plus 28, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "3-Hexagon": {
+    "n": "Part drawing, 3 arms, hexagonal bore",
+    "img": "files/op/that-one-part-3-hexagon.webp",
+    "pdf": "files/op/that-one-part-3-hexagon.pdf",
+    "alt": "That One Part with 3 arms and a hexagonal bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the hexagon bore outline offset by wall thickness A, with 6 corner radii of A centered on the bore corners. 3 identical arms, 120 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 1.5C plus 28, width 1.732C plus 28, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "3-Hexagon-Draft": {
+    "n": "Draft drawing, 3 arms, hexagonal bore",
+    "img": "files/op/that-one-part-3-hexagon-draft.webp",
+    "pdf": "files/op/that-one-part-3-hexagon-draft.pdf",
+    "alt": "That One Part with 3 arms and a hexagonal bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 1.5C plus 28, width 1.732C plus 28, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "3-Triangle": {
+    "n": "Part drawing, 3 arms, triangular bore",
+    "img": "files/op/that-one-part-3-triangle.webp",
+    "pdf": "files/op/that-one-part-3-triangle.pdf",
+    "alt": "That One Part with 3 arms and a triangular bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the triangle bore outline offset by wall thickness A, with 3 corner radii of A centered on the bore corners. 3 identical arms, 120 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 1.5C plus 28, width 1.732C plus 28, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "3-Triangle-Draft": {
+    "n": "Draft drawing, 3 arms, triangular bore",
+    "img": "files/op/that-one-part-3-triangle-draft.webp",
+    "pdf": "files/op/that-one-part-3-triangle-draft.pdf",
+    "alt": "That One Part with 3 arms and a triangular bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 1.5C plus 28, width 1.732C plus 28, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "4-Square": {
+    "n": "Part drawing, 4 arms, square bore",
+    "img": "files/op/that-one-part-4-square.webp",
+    "pdf": "files/op/that-one-part-4-square.pdf",
+    "alt": "That One Part with 4 arms and a square bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the square bore outline offset by wall thickness A, with 4 corner radii of A centered on the bore corners. 4 identical arms, 90 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 2C plus 28, width 2C plus 28, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "4-Square-Draft": {
+    "n": "Draft drawing, 4 arms, square bore",
+    "img": "files/op/that-one-part-4-square-draft.webp",
+    "pdf": "files/op/that-one-part-4-square-draft.pdf",
+    "alt": "That One Part with 4 arms and a square bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 2C plus 28, width 2C plus 28, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "4-Hexagon": {
+    "n": "Part drawing, 4 arms, hexagonal bore",
+    "img": "files/op/that-one-part-4-hexagon.webp",
+    "pdf": "files/op/that-one-part-4-hexagon.pdf",
+    "alt": "That One Part with 4 arms and a hexagonal bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the hexagon bore outline offset by wall thickness A, with 6 corner radii of A centered on the bore corners. 4 identical arms, 90 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 2C plus 28, width 2C plus 28, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "4-Hexagon-Draft": {
+    "n": "Draft drawing, 4 arms, hexagonal bore",
+    "img": "files/op/that-one-part-4-hexagon-draft.webp",
+    "pdf": "files/op/that-one-part-4-hexagon-draft.pdf",
+    "alt": "That One Part with 4 arms and a hexagonal bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 2C plus 28, width 2C plus 28, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "4-Triangle": {
+    "n": "Part drawing, 4 arms, triangular bore",
+    "img": "files/op/that-one-part-4-triangle.webp",
+    "pdf": "files/op/that-one-part-4-triangle.pdf",
+    "alt": "That One Part with 4 arms and a triangular bore. ANSI C sheet, dimensions in millimeters, third angle projection. A hub stands in the middle. Its outline is the triangle bore outline offset by wall thickness A, with 3 corner radii of A centered on the bore corners. 4 identical arms, 90 degrees apart, run out under the hub, jog down and end in a round end with a through hole. Each arm is a flat web with one upright rib on its centerline, from the hub to the round end. Top view: round end axis C from the hub axis, round end diameter 28 with a diameter 14 through hole. At the hub, the web covers a circle 3 outside the hub corners. The straight web edges are tangent to that circle and to the round end. Hub top view: the bore is a regular polygon around a dashed inscribed circle of diameter B, and one flat faces arm 1. Front view: the hub top is G above the web bottom. The round end bottom is D below the web bottom at the hub and the round end is 22 high. The top edge of the rib is a straight line. It starts at the hub flat, 5 below the hub top, and stops at the round end outside diameter, 5 below the round end top. Web profile of arm 1 at scale 1.5 to 1: web thickness E. On the underside, the first bend corner is 48 from the hub axis and the second is 34 from the round end axis. Each bend has two arcs with the same center, radius 14 on the inside and radius 14 plus E on the outside. The first bend has its center below the web and the second has its center above the web. Right view of arm 1: an M8 by 1.25 6H tapped hole on the outer face of the round end, on the arm centerline and 11 above the bottom of the round end, stops at the diameter 14 hole. Section M-M, across the arm: rib thickness F, centered on the web. Overall reference sizes: length 2C plus 28, width 2C plus 28, height D plus G. A shaded isometric shows the whole part. Material 6061-T6 (SS). Values of A to G are given in the question. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   },
+   "4-Triangle-Draft": {
+    "n": "Draft drawing, 4 arms, triangular bore",
+    "img": "files/op/that-one-part-4-triangle-draft.webp",
+    "pdf": "files/op/that-one-part-4-triangle-draft.pdf",
+    "alt": "That One Part with 4 arms and a triangular bore, parting line draft. ANSI C sheet, dimensions in millimeters, third angle projection. Draft angle K is measured from the pull direction, which points up along the hub axis. The front view shows the round ends tapering in toward the top from their bottom edges. Section L-L shows the hub tapering in from the edge where it meets the web top. Hub wall A is at that edge and round end diameter 28 is at the bottom edge. Section M-M, across arm 1 at scale 2 to 1, shows the two web edges tapering in from the bottom edge, and both rib faces widening downward from the top edges of the rib, where the rib is F thick. Overall reference sizes: length 2C plus 28, width 2C plus 28, height D plus G. Leaders mark the three parting lines: the bottom edge of the web and round ends, the edge where the hub meets the web top, and the top edges of the rib. The bore, the through holes and the tapped holes have no draft. A shaded isometric shows the drafted part. All other dimensions are on the part drawing. Notes: interpret per ASME Y14.5-2018. Do not scale the drawing. Title block: That One Part, ME1670 Pro, drawn by M. Jacobson, December 2026, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+    "w": 2200,
+    "h": 1700
+   }
+  },
   "s": [
    {
-    "h": "Stage 1",
+    "h": "Build the part",
     "p": [
-     "Use 6061-T6 aluminum. Save each stage as a configuration."
-    ],
-    "dw": [
-     {
-      "n": "Stage 1",
-      "img": "files/op/phase-1-1.webp",
-      "alt": "That One Part, Phase 1, MMGS to two decimals. Top, front, and side views and a 3D view. A diameter 60.00 hub with a diameter 45.00 bore, 125.00 center distance to a diameter 25.00 boss with a diameter 15.00 hole, a diameter 8.80 THRU M10x1.25 tapped hole, 50.00 height, a 139.40 degree bend, R20.00 4x, and 6.00 web thickness.",
-      "w": 2200,
-      "h": 1700
-     }
+     "Model the part on the drawing with 2 arms and a square bore. Create a global variable for each letter A to G and link the matching dimensions to it. The hub outline is the bore outline offset by A. Plan for a new arm count, a new bore shape and draft in the later stages. Start with a solid hub and a solid round end, then add the jogged web between them. Pattern the arm as a body and combine it with the hub. Add one rib with the Rib tool and both holes, and pattern them. Cut the bore last.",
+     "Use these values, so your mass can be checked."
     ],
     "timer": 1,
     "q": [
      {
       "t": "Mass of the part",
       "u": "g",
-      "a": "248.64",
-      "r": [
-       248.62,
-       248.66
+      "fam": "that_one_part",
+      "item": "Q1",
+      "code": "Q1",
+      "cols": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G"
+      ],
+      "shape": 1,
+      "tol": 0.001,
+      "deg": [
+       "K"
+      ],
+      "names": {
+       "A": "hub wall, offset from the bore to the outside",
+       "B": "bore, diameter of the inscribed circle",
+       "C": "hub axis to round end axis",
+       "D": "drop from the web bottom at the hub to the round end bottom",
+       "E": "web thickness",
+       "F": "rib thickness",
+       "G": "hub top above the web bottom at the hub"
+      },
+      "view": "https://me1670.martinjacobson.com/part-viewer/pro-that-one-part/",
+      "chk": "https://me1670.martinjacobson.com/step-check/pro-that-one-part/",
+      "fb": "Check the material first, then the hub: each corner has radius A, so the wall is A thick all the way around. The web covers a circle 3 mm outside the hub corners. Both web edges are tangent to that circle and to the round end. The web is E thick along the whole arm.\nSketch the rib as one open chain of three lines. Start on the hub axis and go level to the outside flat of the hub, 5 below the hub top. Slope down to the inner side of the round end, 5 below its top. Then go level to the round end axis. The ends of the rib are then inside solid material, so it merges. Cut the bore and the 14 mm hole after the rib.\nThe tapped hole is a Hole Wizard M8 x 1.25 tapped hole on the outer face of each round end. Select M8x1.25 in the size list, not M8x1.0, and set the end condition to Up To Next. The hole then stops at the 14 mm hole and goes through one wall only.\nClear Merge result when you extrude the web, so the hub stays a separate body. Combine the web with the round end, add a reference axis where the Front and Right planes meet, and select the arm under Bodies in Circular Pattern. A pattern of the web features can fail, because the cut that shapes the web is copied too. Combine the arms with the hub before you add the rib.",
+      "bank": [
+       {
+        "c": "Q1",
+        "v": [
+         "14",
+         "30",
+         "124",
+         "30",
+         "8",
+         "6",
+         "46"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "613.69",
+        "r": [
+         613.07,
+         614.31
+        ]
+       }
       ]
      }
     ]
    },
    {
-    "h": "Stage 2",
+    "h": "Change the dimensions",
     "p": [
-     "Change the part to match the second drawing."
-    ],
-    "dw": [
-     {
-      "n": "Stage 2",
-      "img": "files/op/phase-2-1.webp",
-      "alt": "That One Part, Phase 2: the same part with 4.00 degree typical draft added and Section A-A at 1 to 1 showing the web cross-section. Other dimensions are unchanged from Phase 1.",
-      "w": 2200,
-      "h": 1700
-     }
-    ],
-    "timer": 1,
-    "q": [
-     {
-      "t": "Surface area of the part",
-      "u": "mm²",
-      "a": "30409",
-      "r": [
-       30406,
-       30412
-      ]
-     }
-    ]
-   },
-   {
-    "h": "Stage 3",
-    "p": [
-     "Change the part to match the third drawing."
-    ],
-    "dw": [
-     {
-      "n": "Stage 3",
-      "img": "files/op/phase-3-1.webp",
-      "alt": "That One Part, Phase 3: a slot added in the web, centered on the fillet center, with R18.00 and R3.00 radii and 10.00, 18.00, 6.00, and 36.00 locating dimensions. Section A-A at 1 to 1 shows a 4.00 dimension.",
-      "w": 2200,
-      "h": 1700
-     }
+     "Start from your Q1 model, with 2 arms and a square bore. Change the global variables to the values below and rebuild.",
+     "The drawing is not redrawn for your values. Use the numbers, not the picture."
     ],
     "timer": 1,
     "q": [
      {
       "t": "Mass of the part",
       "u": "g",
-      "a": "248.70",
-      "r": [
-       248.6,
-       248.8
+      "fam": "that_one_part",
+      "item": "Q2",
+      "code": "Q2",
+      "cols": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G"
+      ],
+      "shape": 1,
+      "tol": 0.001,
+      "deg": [
+       "K"
+      ],
+      "names": {
+       "A": "hub wall, offset from the bore to the outside",
+       "B": "bore, diameter of the inscribed circle",
+       "C": "hub axis to round end axis",
+       "D": "drop from the web bottom at the hub to the round end bottom",
+       "E": "web thickness",
+       "F": "rib thickness",
+       "G": "hub top above the web bottom at the hub"
+      },
+      "view": "https://me1670.martinjacobson.com/part-viewer/pro-that-one-part/",
+      "chk": "https://me1670.martinjacobson.com/step-check/pro-that-one-part/",
+      "fb": "Every value differs from Q1. If a dimension did not update, it is not linked to its global variable. Check that the web edges are still tangent, that both bends still have a 14 mm inside radius, and that the rib still meets the hub and the round end.",
+      "bank": [
+       {
+        "c": "Q2-01",
+        "v": [
+         "11",
+         "35",
+         "126",
+         "40",
+         "7",
+         "8.5",
+         "56"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "655.20",
+        "r": [
+         654.54,
+         655.86
+        ]
+       },
+       {
+        "c": "Q2-02",
+        "v": [
+         "13",
+         "26",
+         "112",
+         "28",
+         "9",
+         "8.5",
+         "52"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "600.52",
+        "r": [
+         599.91,
+         601.13
+        ]
+       },
+       {
+        "c": "Q2-03",
+        "v": [
+         "13",
+         "31",
+         "112",
+         "32",
+         "9",
+         "5.5",
+         "48"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "598.88",
+        "r": [
+         598.28,
+         599.48
+        ]
+       },
+       {
+        "c": "Q2-04",
+        "v": [
+         "12",
+         "35",
+         "132",
+         "36",
+         "8.5",
+         "8",
+         "52"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "706.12",
+        "r": [
+         705.41,
+         706.83
+        ]
+       },
+       {
+        "c": "Q2-05",
+        "v": [
+         "15",
+         "25",
+         "116",
+         "32",
+         "7",
+         "5",
+         "50"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "574.03",
+        "r": [
+         573.45,
+         574.61
+        ]
+       },
+       {
+        "c": "Q2-06",
+        "v": [
+         "13",
+         "24",
+         "118",
+         "38",
+         "10",
+         "6.5",
+         "50"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "602.43",
+        "r": [
+         601.82,
+         603.04
+        ]
+       },
+       {
+        "c": "Q2-07",
+        "v": [
+         "15",
+         "26",
+         "118",
+         "36",
+         "7.5",
+         "8",
+         "44"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "584.67",
+        "r": [
+         584.08,
+         585.26
+        ]
+       },
+       {
+        "c": "Q2-08",
+        "v": [
+         "13",
+         "32",
+         "112",
+         "32",
+         "9",
+         "5",
+         "44"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "576.40",
+        "r": [
+         575.82,
+         576.98
+        ]
+       },
+       {
+        "c": "Q2-09",
+        "v": [
+         "10",
+         "34",
+         "118",
+         "34",
+         "9.5",
+         "6.5",
+         "56"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "624.54",
+        "r": [
+         623.91,
+         625.17
+        ]
+       },
+       {
+        "c": "Q2-10",
+        "v": [
+         "18",
+         "28",
+         "130",
+         "34",
+         "7",
+         "9",
+         "42"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "690.35",
+        "r": [
+         689.65,
+         691.05
+        ]
+       },
+       {
+        "c": "Q2-11",
+        "v": [
+         "12",
+         "33",
+         "112",
+         "28",
+         "9.5",
+         "7",
+         "44"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "576.99",
+        "r": [
+         576.41,
+         577.57
+        ]
+       },
+       {
+        "c": "Q2-12",
+        "v": [
+         "17",
+         "22",
+         "110",
+         "22",
+         "8.5",
+         "6.5",
+         "52"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "634.03",
+        "r": [
+         633.39,
+         634.67
+        ]
+       },
+       {
+        "c": "Q2-13",
+        "v": [
+         "17",
+         "25",
+         "118",
+         "28",
+         "7.5",
+         "9",
+         "52"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "697.56",
+        "r": [
+         696.86,
+         698.26
+        ]
+       },
+       {
+        "c": "Q2-14",
+        "v": [
+         "16",
+         "33",
+         "114",
+         "22",
+         "9.5",
+         "8.5",
+         "50"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "751.36",
+        "r": [
+         750.6,
+         752.12
+        ]
+       },
+       {
+        "c": "Q2-15",
+        "v": [
+         "16",
+         "21",
+         "132",
+         "36",
+         "8.5",
+         "6.5",
+         "56"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "698.38",
+        "r": [
+         697.68,
+         699.08
+        ]
+       },
+       {
+        "c": "Q2-16",
+        "v": [
+         "10",
+         "36",
+         "130",
+         "40",
+         "9.5",
+         "5.5",
+         "42"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "590.59",
+        "r": [
+         589.99,
+         591.19
+        ]
+       },
+       {
+        "c": "Q2-17",
+        "v": [
+         "15",
+         "21",
+         "110",
+         "24",
+         "9.5",
+         "8.5",
+         "52"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "605.81",
+        "r": [
+         605.2,
+         606.42
+        ]
+       },
+       {
+        "c": "Q2-18",
+        "v": [
+         "18",
+         "21",
+         "116",
+         "24",
+         "10",
+         "8",
+         "44"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "646.90",
+        "r": [
+         646.25,
+         647.55
+        ]
+       },
+       {
+        "c": "Q2-19",
+        "v": [
+         "10",
+         "35",
+         "120",
+         "28",
+         "9",
+         "7",
+         "44"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "551.73",
+        "r": [
+         551.17,
+         552.29
+        ]
+       },
+       {
+        "c": "Q2-20",
+        "v": [
+         "12",
+         "29",
+         "130",
+         "40",
+         "9",
+         "6.5",
+         "50"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "633.80",
+        "r": [
+         633.16,
+         634.44
+        ]
+       },
+       {
+        "c": "Q2-21",
+        "v": [
+         "18",
+         "21",
+         "144",
+         "42",
+         "9",
+         "9",
+         "54"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "829.97",
+        "r": [
+         829.14,
+         830.8
+        ]
+       },
+       {
+        "c": "Q2-22",
+        "v": [
+         "17",
+         "21",
+         "134",
+         "36",
+         "7.5",
+         "5",
+         "52"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "659.86",
+        "r": [
+         659.2,
+         660.52
+        ]
+       },
+       {
+        "c": "Q2-23",
+        "v": [
+         "17",
+         "29",
+         "126",
+         "40",
+         "10",
+         "5",
+         "50"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "787.40",
+        "r": [
+         786.61,
+         788.19
+        ]
+       },
+       {
+        "c": "Q2-24",
+        "v": [
+         "12",
+         "29",
+         "128",
+         "38",
+         "8.5",
+         "9",
+         "52"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "652.25",
+        "r": [
+         651.59,
+         652.91
+        ]
+       },
+       {
+        "c": "Q2-25",
+        "v": [
+         "11",
+         "33",
+         "134",
+         "40",
+         "8.5",
+         "7",
+         "56"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "683.12",
+        "r": [
+         682.43,
+         683.81
+        ]
+       },
+       {
+        "c": "Q2-26",
+        "v": [
+         "11",
+         "32",
+         "126",
+         "36",
+         "7.5",
+         "8",
+         "42"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "539.50",
+        "r": [
+         538.96,
+         540.04
+        ]
+       },
+       {
+        "c": "Q2-27",
+        "v": [
+         "18",
+         "28",
+         "114",
+         "32",
+         "7",
+         "7",
+         "42"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "630.21",
+        "r": [
+         629.57,
+         630.85
+        ]
+       },
+       {
+        "c": "Q2-28",
+        "v": [
+         "15",
+         "25",
+         "134",
+         "40",
+         "9.5",
+         "7",
+         "40"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "632.91",
+        "r": [
+         632.27,
+         633.55
+        ]
+       },
+       {
+        "c": "Q2-29",
+        "v": [
+         "15",
+         "21",
+         "122",
+         "42",
+         "9.5",
+         "8",
+         "56"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "685.22",
+        "r": [
+         684.53,
+         685.91
+        ]
+       },
+       {
+        "c": "Q2-30",
+        "v": [
+         "17",
+         "23",
+         "118",
+         "36",
+         "9.5",
+         "5.5",
+         "42"
+        ],
+        "s": "2-Square",
+        "m": "6061-T6 (SS)",
+        "a": "618.83",
+        "r": [
+         618.21,
+         619.45
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Change the arms and the bore",
+    "p": [
+     "Edit the arm count, the bore shape and the global variables to match the configuration below. The drawing shows the new arm layout and bore shape.",
+     "The drawing is not redrawn for your values. Use the numbers, not the picture."
+    ],
+    "timer": 1,
+    "q": [
+     {
+      "t": "Mass of the part",
+      "u": "g",
+      "fam": "that_one_part",
+      "item": "Q3",
+      "code": "Q3",
+      "cols": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G"
+      ],
+      "shape": 1,
+      "tol": 0.001,
+      "deg": [
+       "K"
+      ],
+      "names": {
+       "A": "hub wall, offset from the bore to the outside",
+       "B": "bore, diameter of the inscribed circle",
+       "C": "hub axis to round end axis",
+       "D": "drop from the web bottom at the hub to the round end bottom",
+       "E": "web thickness",
+       "F": "rib thickness",
+       "G": "hub top above the web bottom at the hub"
+      },
+      "view": "https://me1670.martinjacobson.com/part-viewer/pro-that-one-part/",
+      "chk": "https://me1670.martinjacobson.com/step-check/pro-that-one-part/",
+      "fb": "Open the Solid Bodies folder first. It must show 1 body. If an arm is a separate body, include all bodies in the feature that joins the arms to the hub. SolidWorks gives no error for this, but the mass is wrong.\nB is the diameter of the inscribed circle, also on the triangle. The hub has the same shape as the bore, and one flat of both faces arm 1. The circle that the web covers is 3 mm outside the hub corners, so it changes with the bore shape.",
+      "bank": [
+       {
+        "c": "Q3-01",
+        "v": [
+         "15",
+         "33",
+         "130",
+         "32",
+         "7.5",
+         "6.5",
+         "52"
+        ],
+        "s": "2-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "676.06",
+        "r": [
+         675.38,
+         676.74
+        ]
+       },
+       {
+        "c": "Q3-02",
+        "v": [
+         "18",
+         "21",
+         "130",
+         "32",
+         "7.5",
+         "5.5",
+         "54"
+        ],
+        "s": "2-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "783.84",
+        "r": [
+         783.05,
+         784.63
+        ]
+       },
+       {
+        "c": "Q3-03",
+        "v": [
+         "11",
+         "33",
+         "134",
+         "38",
+         "10",
+         "5.5",
+         "48"
+        ],
+        "s": "3-Square",
+        "m": "6061-T6 (SS)",
+        "a": "837.46",
+        "r": [
+         836.62,
+         838.3
+        ]
+       },
+       {
+        "c": "Q3-04",
+        "v": [
+         "13",
+         "26",
+         "134",
+         "34",
+         "7.5",
+         "7.5",
+         "54"
+        ],
+        "s": "3-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "765.04",
+        "r": [
+         764.27,
+         765.81
+        ]
+       },
+       {
+        "c": "Q3-05",
+        "v": [
+         "16",
+         "20",
+         "138",
+         "40",
+         "9",
+         "5.5",
+         "50"
+        ],
+        "s": "3-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "934.53",
+        "r": [
+         933.59,
+         935.47
+        ]
+       },
+       {
+        "c": "Q3-06",
+        "v": [
+         "15",
+         "28",
+         "128",
+         "42",
+         "7",
+         "9",
+         "44"
+        ],
+        "s": "4-Square",
+        "m": "6061-T6 (SS)",
+        "a": "944.85",
+        "r": [
+         943.9,
+         945.8
+        ]
+       },
+       {
+        "c": "Q3-07",
+        "v": [
+         "18",
+         "35",
+         "140",
+         "38",
+         "7.5",
+         "6.5",
+         "50"
+        ],
+        "s": "4-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "1143.10",
+        "r": [
+         1141.95,
+         1144.25
+        ]
+       },
+       {
+        "c": "Q3-08",
+        "v": [
+         "15",
+         "21",
+         "126",
+         "36",
+         "10",
+         "8.5",
+         "44"
+        ],
+        "s": "4-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "1047.95",
+        "r": [
+         1046.9,
+         1049.0
+        ]
+       },
+       {
+        "c": "Q3-09",
+        "v": [
+         "18",
+         "33",
+         "130",
+         "32",
+         "10",
+         "5",
+         "56"
+        ],
+        "s": "2-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "858.75",
+        "r": [
+         857.89,
+         859.61
+        ]
+       },
+       {
+        "c": "Q3-10",
+        "v": [
+         "15",
+         "23",
+         "116",
+         "34",
+         "8.5",
+         "5.5",
+         "40"
+        ],
+        "s": "2-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "598.36",
+        "r": [
+         597.76,
+         598.96
+        ]
+       },
+       {
+        "c": "Q3-11",
+        "v": [
+         "18",
+         "21",
+         "128",
+         "32",
+         "8.5",
+         "7",
+         "42"
+        ],
+        "s": "3-Square",
+        "m": "6061-T6 (SS)",
+        "a": "788.50",
+        "r": [
+         787.71,
+         789.29
+        ]
+       },
+       {
+        "c": "Q3-12",
+        "v": [
+         "16",
+         "28",
+         "126",
+         "38",
+         "7.5",
+         "8.5",
+         "42"
+        ],
+        "s": "3-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "751.38",
+        "r": [
+         750.62,
+         752.14
+        ]
+       },
+       {
+        "c": "Q3-13",
+        "v": [
+         "13",
+         "24",
+         "142",
+         "42",
+         "9",
+         "5.5",
+         "50"
+        ],
+        "s": "3-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "923.79",
+        "r": [
+         922.86,
+         924.72
+        ]
+       },
+       {
+        "c": "Q3-14",
+        "v": [
+         "16",
+         "31",
+         "134",
+         "42",
+         "7",
+         "9",
+         "54"
+        ],
+        "s": "4-Square",
+        "m": "6061-T6 (SS)",
+        "a": "1154.41",
+        "r": [
+         1153.25,
+         1155.57
+        ]
+       },
+       {
+        "c": "Q3-15",
+        "v": [
+         "11",
+         "33",
+         "128",
+         "34",
+         "7.5",
+         "8",
+         "44"
+        ],
+        "s": "4-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "819.57",
+        "r": [
+         818.75,
+         820.39
+        ]
+       },
+       {
+        "c": "Q3-16",
+        "v": [
+         "11",
+         "28",
+         "122",
+         "28",
+         "10",
+         "7",
+         "54"
+        ],
+        "s": "4-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "1044.07",
+        "r": [
+         1043.02,
+         1045.12
+        ]
+       },
+       {
+        "c": "Q3-17",
+        "v": [
+         "18",
+         "31",
+         "120",
+         "36",
+         "9",
+         "7",
+         "50"
+        ],
+        "s": "2-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "751.15",
+        "r": [
+         750.39,
+         751.91
+        ]
+       },
+       {
+        "c": "Q3-18",
+        "v": [
+         "17",
+         "20",
+         "134",
+         "42",
+         "9.5",
+         "6.5",
+         "54"
+        ],
+        "s": "2-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "825.55",
+        "r": [
+         824.72,
+         826.38
+        ]
+       },
+       {
+        "c": "Q3-19",
+        "v": [
+         "17",
+         "23",
+         "138",
+         "42",
+         "8.5",
+         "9",
+         "50"
+        ],
+        "s": "3-Square",
+        "m": "6061-T6 (SS)",
+        "a": "945.60",
+        "r": [
+         944.65,
+         946.55
+        ]
+       },
+       {
+        "c": "Q3-20",
+        "v": [
+         "15",
+         "33",
+         "116",
+         "26",
+         "7",
+         "7.5",
+         "40"
+        ],
+        "s": "3-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "664.12",
+        "r": [
+         663.45,
+         664.79
+        ]
+       },
+       {
+        "c": "Q3-21",
+        "v": [
+         "16",
+         "23",
+         "134",
+         "42",
+         "9",
+         "9",
+         "44"
+        ],
+        "s": "3-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "960.21",
+        "r": [
+         959.24,
+         961.18
+        ]
+       },
+       {
+        "c": "Q3-22",
+        "v": [
+         "13",
+         "28",
+         "144",
+         "42",
+         "10",
+         "5.5",
+         "52"
+        ],
+        "s": "4-Square",
+        "m": "6061-T6 (SS)",
+        "a": "1127.37",
+        "r": [
+         1126.24,
+         1128.5
+        ]
+       },
+       {
+        "c": "Q3-23",
+        "v": [
+         "18",
+         "34",
+         "112",
+         "32",
+         "10",
+         "8.5",
+         "40"
+        ],
+        "s": "4-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "984.92",
+        "r": [
+         983.93,
+         985.91
+        ]
+       },
+       {
+        "c": "Q3-24",
+        "v": [
+         "13",
+         "24",
+         "114",
+         "22",
+         "7.5",
+         "5",
+         "50"
+        ],
+        "s": "4-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "822.64",
+        "r": [
+         821.81,
+         823.47
+        ]
+       },
+       {
+        "c": "Q3-25",
+        "v": [
+         "16",
+         "36",
+         "118",
+         "26",
+         "7",
+         "6.5",
+         "56"
+        ],
+        "s": "2-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "718.71",
+        "r": [
+         717.99,
+         719.43
+        ]
+       },
+       {
+        "c": "Q3-26",
+        "v": [
+         "15",
+         "21",
+         "130",
+         "32",
+         "9.5",
+         "5.5",
+         "52"
+        ],
+        "s": "2-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "726.84",
+        "r": [
+         726.11,
+         727.57
+        ]
+       },
+       {
+        "c": "Q3-27",
+        "v": [
+         "16",
+         "26",
+         "112",
+         "24",
+         "10",
+         "7.5",
+         "50"
+        ],
+        "s": "3-Square",
+        "m": "6061-T6 (SS)",
+        "a": "827.50",
+        "r": [
+         826.67,
+         828.33
+        ]
+       },
+       {
+        "c": "Q3-28",
+        "v": [
+         "11",
+         "36",
+         "136",
+         "40",
+         "9",
+         "6.5",
+         "52"
+        ],
+        "s": "3-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "825.26",
+        "r": [
+         824.43,
+         826.09
+        ]
+       },
+       {
+        "c": "Q3-29",
+        "v": [
+         "18",
+         "20",
+         "126",
+         "40",
+         "10",
+         "9",
+         "56"
+        ],
+        "s": "3-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "1097.81",
+        "r": [
+         1096.71,
+         1098.91
+        ]
+       },
+       {
+        "c": "Q3-30",
+        "v": [
+         "18",
+         "28",
+         "126",
+         "34",
+         "10",
+         "5.5",
+         "44"
+        ],
+        "s": "4-Square",
+        "m": "6061-T6 (SS)",
+        "a": "1082.86",
+        "r": [
+         1081.77,
+         1083.95
+        ]
+       },
+       {
+        "c": "Q3-31",
+        "v": [
+         "13",
+         "34",
+         "112",
+         "24",
+         "7.5",
+         "7",
+         "52"
+        ],
+        "s": "4-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "827.54",
+        "r": [
+         826.71,
+         828.37
+        ]
+       },
+       {
+        "c": "Q3-32",
+        "v": [
+         "12",
+         "26",
+         "112",
+         "28",
+         "7",
+         "5",
+         "54"
+        ],
+        "s": "4-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "826.39",
+        "r": [
+         825.56,
+         827.22
+        ]
+       },
+       {
+        "c": "Q3-33",
+        "v": [
+         "17",
+         "22",
+         "122",
+         "36",
+         "10",
+         "7",
+         "54"
+        ],
+        "s": "2-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "693.24",
+        "r": [
+         692.54,
+         693.94
+        ]
+       },
+       {
+        "c": "Q3-34",
+        "v": [
+         "16",
+         "23",
+         "126",
+         "32",
+         "10",
+         "5.5",
+         "42"
+        ],
+        "s": "2-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "706.65",
+        "r": [
+         705.94,
+         707.36
+        ]
+       },
+       {
+        "c": "Q3-35",
+        "v": [
+         "17",
+         "29",
+         "118",
+         "28",
+         "7.5",
+         "9",
+         "56"
+        ],
+        "s": "3-Square",
+        "m": "6061-T6 (SS)",
+        "a": "926.96",
+        "r": [
+         926.03,
+         927.89
+        ]
+       },
+       {
+        "c": "Q3-36",
+        "v": [
+         "16",
+         "23",
+         "116",
+         "26",
+         "9.5",
+         "9",
+         "42"
+        ],
+        "s": "3-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "717.79",
+        "r": [
+         717.07,
+         718.51
+        ]
+       },
+       {
+        "c": "Q3-37",
+        "v": [
+         "12",
+         "26",
+         "134",
+         "36",
+         "9",
+         "8",
+         "44"
+        ],
+        "s": "3-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "862.70",
+        "r": [
+         861.83,
+         863.57
+        ]
+       },
+       {
+        "c": "Q3-38",
+        "v": [
+         "15",
+         "24",
+         "118",
+         "26",
+         "7.5",
+         "8.5",
+         "54"
+        ],
+        "s": "4-Square",
+        "m": "6061-T6 (SS)",
+        "a": "931.62",
+        "r": [
+         930.68,
+         932.56
+        ]
+       },
+       {
+        "c": "Q3-39",
+        "v": [
+         "18",
+         "26",
+         "116",
+         "36",
+         "10",
+         "7.5",
+         "50"
+        ],
+        "s": "4-Hexagon",
+        "m": "6061-T6 (SS)",
+        "a": "1040.21",
+        "r": [
+         1039.16,
+         1041.26
+        ]
+       },
+       {
+        "c": "Q3-40",
+        "v": [
+         "16",
+         "20",
+         "140",
+         "42",
+         "9",
+         "9",
+         "40"
+        ],
+        "s": "4-Triangle",
+        "m": "6061-T6 (SS)",
+        "a": "1077.48",
+        "r": [
+         1076.4,
+         1078.56
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Add draft",
+    "p": [
+     "Change the model to the configuration below, then add draft K as defined on the draft drawing. The part is now a forging, and draft lets it release from the die. The bore and the holes are machined later, so they have no draft. The web is not flat, so its bottom edge is not on one plane. Use one Draft feature with the Parting Line type for the whole part, after the pattern of the ribs and before the bore. Set the direction of pull along the hub axis.",
+     "The drawing is not redrawn for your values. Use the numbers, not the picture."
+    ],
+    "timer": 1,
+    "q": [
+     {
+      "t": "Mass of the part",
+      "u": "g",
+      "fam": "that_one_part",
+      "item": "Q4",
+      "code": "Q4",
+      "cols": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G",
+       "K"
+      ],
+      "shape": 1,
+      "tol": 0.001,
+      "deg": [
+       "K"
+      ],
+      "names": {
+       "A": "hub wall, offset from the bore to the outside",
+       "B": "bore, diameter of the inscribed circle",
+       "C": "hub axis to round end axis",
+       "D": "drop from the web bottom at the hub to the round end bottom",
+       "E": "web thickness",
+       "F": "rib thickness",
+       "G": "hub top above the web bottom at the hub",
+       "K": "draft angle"
+      },
+      "view": "https://me1670.martinjacobson.com/part-viewer/pro-that-one-part/",
+      "chk": "https://me1670.martinjacobson.com/step-check/pro-that-one-part/",
+      "fb": "One Draft feature does every face. Select all the parting lines in it: the bottom edges of the webs and the round ends, the edges where the hub meets the top of the web, and the top edges of every rib. The hub, the round ends and the web edges taper in above their parting lines, so they lose material. The rib faces widen down from the top edges of the rib, so the rib gains material.\nClick an empty area to clear the selection before you open Draft. If Parting Line is missing from the PropertyManager, click Manual at the top. Set Face propagation to None and pick every edge. Right-click a web edge and use Select Tangency to pick the whole side of an arm. Tilt the view to pick the rib edges. From the top, the edge where the rib meets the web is directly below. Each rib also splits a hub edge in two, so pick both halves.\nLook at every rib and every side of the hub before you read the mass. A missed edge leaves a vertical face and gives no error. Draft the ribs after you pattern them, because a pattern can copy a rib without its draft.",
+      "bank": [
+       {
+        "c": "Q4-01",
+        "v": [
+         "18",
+         "29",
+         "120",
+         "28",
+         "9",
+         "8.5",
+         "48",
+         "4.5"
+        ],
+        "s": "2-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "737.92",
+        "r": [
+         737.18,
+         738.66
+        ]
+       },
+       {
+        "c": "Q4-02",
+        "v": [
+         "10",
+         "31",
+         "138",
+         "40",
+         "7",
+         "9",
+         "56",
+         "4.5"
+        ],
+        "s": "2-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "570.16",
+        "r": [
+         569.58,
+         570.74
+        ]
+       },
+       {
+        "c": "Q4-03",
+        "v": [
+         "13",
+         "25",
+         "118",
+         "24",
+         "7.5",
+         "8.5",
+         "48",
+         "3"
+        ],
+        "s": "2-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "599.09",
+        "r": [
+         598.49,
+         599.69
+        ]
+       },
+       {
+        "c": "Q4-04",
+        "v": [
+         "16",
+         "31",
+         "132",
+         "40",
+         "9.5",
+         "7.5",
+         "50",
+         "3"
+        ],
+        "s": "3-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "972.76",
+        "r": [
+         971.78,
+         973.74
+        ]
+       },
+       {
+        "c": "Q4-05",
+        "v": [
+         "13",
+         "26",
+         "118",
+         "32",
+         "7",
+         "7",
+         "50",
+         "5.5"
+        ],
+        "s": "3-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "631.31",
+        "r": [
+         630.67,
+         631.95
+        ]
+       },
+       {
+        "c": "Q4-06",
+        "v": [
+         "16",
+         "21",
+         "114",
+         "32",
+         "8.5",
+         "9",
+         "44",
+         "3"
+        ],
+        "s": "3-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "785.88",
+        "r": [
+         785.09,
+         786.67
+        ]
+       },
+       {
+        "c": "Q4-07",
+        "v": [
+         "18",
+         "26",
+         "130",
+         "42",
+         "8.5",
+         "6.5",
+         "40",
+         "4"
+        ],
+        "s": "4-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "983.52",
+        "r": [
+         982.53,
+         984.51
+        ]
+       },
+       {
+        "c": "Q4-08",
+        "v": [
+         "11",
+         "29",
+         "130",
+         "36",
+         "7",
+         "6.5",
+         "42",
+         "5.5"
+        ],
+        "s": "4-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "728.30",
+        "r": [
+         727.57,
+         729.03
+        ]
+       },
+       {
+        "c": "Q4-09",
+        "v": [
+         "17",
+         "20",
+         "114",
+         "34",
+         "9.5",
+         "7.5",
+         "52",
+         "3.5"
+        ],
+        "s": "4-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "1027.15",
+        "r": [
+         1026.12,
+         1028.18
+        ]
+       },
+       {
+        "c": "Q4-10",
+        "v": [
+         "15",
+         "27",
+         "146",
+         "42",
+         "7",
+         "9",
+         "44",
+         "4.5"
+        ],
+        "s": "2-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "651.77",
+        "r": [
+         651.11,
+         652.43
+        ]
+       },
+       {
+        "c": "Q4-11",
+        "v": [
+         "11",
+         "33",
+         "120",
+         "40",
+         "9",
+         "8.5",
+         "48",
+         "4"
+        ],
+        "s": "2-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "544.87",
+        "r": [
+         544.32,
+         545.42
+        ]
+       },
+       {
+        "c": "Q4-12",
+        "v": [
+         "17",
+         "21",
+         "130",
+         "36",
+         "9",
+         "7",
+         "40",
+         "3.5"
+        ],
+        "s": "2-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "668.02",
+        "r": [
+         667.35,
+         668.69
+        ]
+       },
+       {
+        "c": "Q4-13",
+        "v": [
+         "12",
+         "28",
+         "110",
+         "22",
+         "9.5",
+         "5.5",
+         "56",
+         "5"
+        ],
+        "s": "3-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "691.30",
+        "r": [
+         690.6,
+         692.0
+        ]
+       },
+       {
+        "c": "Q4-14",
+        "v": [
+         "12",
+         "35",
+         "114",
+         "22",
+         "7",
+         "5.5",
+         "40",
+         "3"
+        ],
+        "s": "3-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "560.16",
+        "r": [
+         559.59,
+         560.73
+        ]
+       },
+       {
+        "c": "Q4-15",
+        "v": [
+         "15",
+         "20",
+         "126",
+         "32",
+         "9.5",
+         "9",
+         "56",
+         "4"
+        ],
+        "s": "3-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "941.68",
+        "r": [
+         940.73,
+         942.63
+        ]
+       },
+       {
+        "c": "Q4-16",
+        "v": [
+         "18",
+         "27",
+         "146",
+         "42",
+         "9",
+         "7",
+         "56",
+         "4"
+        ],
+        "s": "4-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "1315.60",
+        "r": [
+         1314.28,
+         1316.92
+        ]
+       },
+       {
+        "c": "Q4-17",
+        "v": [
+         "13",
+         "31",
+         "126",
+         "42",
+         "10",
+         "8",
+         "42",
+         "5"
+        ],
+        "s": "4-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "922.36",
+        "r": [
+         921.43,
+         923.29
+        ]
+       },
+       {
+        "c": "Q4-18",
+        "v": [
+         "18",
+         "20",
+         "116",
+         "24",
+         "9.5",
+         "6.5",
+         "42",
+         "4.5"
+        ],
+        "s": "4-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "928.34",
+        "r": [
+         927.41,
+         929.27
+        ]
+       },
+       {
+        "c": "Q4-19",
+        "v": [
+         "11",
+         "32",
+         "128",
+         "34",
+         "10",
+         "7.5",
+         "50",
+         "4"
+        ],
+        "s": "2-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "628.37",
+        "r": [
+         627.74,
+         629.0
+        ]
+       },
+       {
+        "c": "Q4-20",
+        "v": [
+         "11",
+         "32",
+         "116",
+         "34",
+         "10",
+         "7.5",
+         "52",
+         "3.5"
+        ],
+        "s": "2-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "556.61",
+        "r": [
+         556.05,
+         557.17
+        ]
+       },
+       {
+        "c": "Q4-21",
+        "v": [
+         "15",
+         "23",
+         "134",
+         "40",
+         "7",
+         "8.5",
+         "56",
+         "3.5"
+        ],
+        "s": "2-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "741.40",
+        "r": [
+         740.65,
+         742.15
+        ]
+       },
+       {
+        "c": "Q4-22",
+        "v": [
+         "10",
+         "32",
+         "122",
+         "42",
+         "10",
+         "8.5",
+         "40",
+         "4.5"
+        ],
+        "s": "3-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "706.53",
+        "r": [
+         705.82,
+         707.24
+        ]
+       },
+       {
+        "c": "Q4-23",
+        "v": [
+         "12",
+         "28",
+         "132",
+         "36",
+         "8.5",
+         "8.5",
+         "40",
+         "4.5"
+        ],
+        "s": "3-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "675.61",
+        "r": [
+         674.93,
+         676.29
+        ]
+       },
+       {
+        "c": "Q4-24",
+        "v": [
+         "13",
+         "25",
+         "132",
+         "34",
+         "7.5",
+         "7",
+         "52",
+         "6"
+        ],
+        "s": "3-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "835.02",
+        "r": [
+         834.18,
+         835.86
+        ]
+       },
+       {
+        "c": "Q4-25",
+        "v": [
+         "18",
+         "24",
+         "118",
+         "28",
+         "9",
+         "6.5",
+         "52",
+         "4"
+        ],
+        "s": "4-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "1006.47",
+        "r": [
+         1005.46,
+         1007.48
+        ]
+       },
+       {
+        "c": "Q4-26",
+        "v": [
+         "12",
+         "31",
+         "126",
+         "34",
+         "7.5",
+         "9",
+         "52",
+         "3.5"
+        ],
+        "s": "4-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "900.50",
+        "r": [
+         899.59,
+         901.41
+        ]
+       },
+       {
+        "c": "Q4-27",
+        "v": [
+         "18",
+         "20",
+         "120",
+         "28",
+         "8.5",
+         "9",
+         "54",
+         "6"
+        ],
+        "s": "4-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "1082.01",
+        "r": [
+         1080.92,
+         1083.1
+        ]
+       },
+       {
+        "c": "Q4-28",
+        "v": [
+         "13",
+         "26",
+         "112",
+         "24",
+         "9.5",
+         "8",
+         "50",
+         "6"
+        ],
+        "s": "2-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "553.68",
+        "r": [
+         553.12,
+         554.24
+        ]
+       },
+       {
+        "c": "Q4-29",
+        "v": [
+         "16",
+         "28",
+         "112",
+         "32",
+         "7.5",
+         "5",
+         "40",
+         "3.5"
+        ],
+        "s": "2-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "498.62",
+        "r": [
+         498.12,
+         499.12
+        ]
+       },
+       {
+        "c": "Q4-30",
+        "v": [
+         "18",
+         "20",
+         "138",
+         "42",
+         "7.5",
+         "7",
+         "52",
+         "5.5"
+        ],
+        "s": "2-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "758.97",
+        "r": [
+         758.21,
+         759.73
+        ]
+       },
+       {
+        "c": "Q4-31",
+        "v": [
+         "18",
+         "26",
+         "122",
+         "40",
+         "9",
+         "5",
+         "56",
+         "3.5"
+        ],
+        "s": "3-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "929.92",
+        "r": [
+         928.99,
+         930.85
+        ]
+       },
+       {
+        "c": "Q4-32",
+        "v": [
+         "18",
+         "20",
+         "134",
+         "36",
+         "10",
+         "7",
+         "52",
+         "5.5"
+        ],
+        "s": "3-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "887.72",
+        "r": [
+         886.83,
+         888.61
+        ]
+       },
+       {
+        "c": "Q4-33",
+        "v": [
+         "15",
+         "22",
+         "118",
+         "26",
+         "7.5",
+         "8",
+         "40",
+         "3.5"
+        ],
+        "s": "3-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "702.00",
+        "r": [
+         701.29,
+         702.71
+        ]
+       },
+       {
+        "c": "Q4-34",
+        "v": [
+         "15",
+         "25",
+         "140",
+         "38",
+         "8.5",
+         "5.5",
+         "42",
+         "3"
+        ],
+        "s": "4-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "944.20",
+        "r": [
+         943.25,
+         945.15
+        ]
+       },
+       {
+        "c": "Q4-35",
+        "v": [
+         "12",
+         "32",
+         "140",
+         "42",
+         "9",
+         "8",
+         "42",
+         "6"
+        ],
+        "s": "4-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "942.47",
+        "r": [
+         941.52,
+         943.42
+        ]
+       },
+       {
+        "c": "Q4-36",
+        "v": [
+         "16",
+         "21",
+         "134",
+         "34",
+         "7",
+         "9",
+         "54",
+         "6"
+        ],
+        "s": "4-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "1082.56",
+        "r": [
+         1081.47,
+         1083.65
+        ]
+       },
+       {
+        "c": "Q4-37",
+        "v": [
+         "16",
+         "26",
+         "138",
+         "40",
+         "7",
+         "9",
+         "50",
+         "5"
+        ],
+        "s": "2-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "692.25",
+        "r": [
+         691.55,
+         692.95
+        ]
+       },
+       {
+        "c": "Q4-38",
+        "v": [
+         "16",
+         "27",
+         "132",
+         "42",
+         "8.5",
+         "7",
+         "50",
+         "6"
+        ],
+        "s": "2-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "649.26",
+        "r": [
+         648.61,
+         649.91
+        ]
+       },
+       {
+        "c": "Q4-39",
+        "v": [
+         "16",
+         "23",
+         "134",
+         "42",
+         "9.5",
+         "5",
+         "50",
+         "3"
+        ],
+        "s": "2-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "769.44",
+        "r": [
+         768.67,
+         770.21
+        ]
+       },
+       {
+        "c": "Q4-40",
+        "v": [
+         "11",
+         "34",
+         "144",
+         "42",
+         "9",
+         "7",
+         "54",
+         "4.5"
+        ],
+        "s": "3-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "902.77",
+        "r": [
+         901.86,
+         903.68
+        ]
+       },
+       {
+        "c": "Q4-41",
+        "v": [
+         "18",
+         "20",
+         "128",
+         "38",
+         "7.5",
+         "6.5",
+         "44",
+         "4"
+        ],
+        "s": "3-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "714.91",
+        "r": [
+         714.19,
+         715.63
+        ]
+       },
+       {
+        "c": "Q4-42",
+        "v": [
+         "17",
+         "22",
+         "142",
+         "40",
+         "7",
+         "8",
+         "50",
+         "5"
+        ],
+        "s": "3-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "954.68",
+        "r": [
+         953.72,
+         955.64
+        ]
+       },
+       {
+        "c": "Q4-43",
+        "v": [
+         "10",
+         "34",
+         "136",
+         "42",
+         "10",
+         "7.5",
+         "50",
+         "3.5"
+        ],
+        "s": "4-Square-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "1056.34",
+        "r": [
+         1055.28,
+         1057.4
+        ]
+       },
+       {
+        "c": "Q4-44",
+        "v": [
+         "16",
+         "24",
+         "122",
+         "26",
+         "10",
+         "6.5",
+         "54",
+         "3"
+        ],
+        "s": "4-Hexagon-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "977.84",
+        "r": [
+         976.86,
+         978.82
+        ]
+       },
+       {
+        "c": "Q4-45",
+        "v": [
+         "13",
+         "26",
+         "134",
+         "36",
+         "10",
+         "8",
+         "50",
+         "6"
+        ],
+        "s": "4-Triangle-Draft",
+        "m": "6061-T6 (SS)",
+        "a": "1130.72",
+        "r": [
+         1129.58,
+         1131.86
+        ]
+       }
       ]
      }
     ]
@@ -2015,6 +4511,11 @@
          236.77
         ]
        }
+      ],
+      "deg": [
+       "C",
+       "J",
+       "K"
       ]
      }
     ]
@@ -2674,6 +5175,11 @@
          222.68
         ]
        }
+      ],
+      "deg": [
+       "C",
+       "J",
+       "K"
       ]
      }
     ]
@@ -3362,6 +5868,11 @@
          138.54
         ]
        }
+      ],
+      "deg": [
+       "C",
+       "J",
+       "K"
       ]
      }
     ]
@@ -4138,6 +6649,11 @@
          191.48
         ]
        }
+      ],
+      "deg": [
+       "C",
+       "J",
+       "K"
       ]
      }
     ]

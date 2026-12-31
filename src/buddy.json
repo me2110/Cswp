@@ -436,7 +436,7 @@
   "h": "planes",
   "cmd": "Reference Geometry",
   "shape": "New plane or axis",
-  "ex": "Angled ports, lofts and midplanes",
+  "ex": "Angled ports, midplanes and coordinate systems",
   "s": [
    {
     "h": "plane-offset",
@@ -465,6 +465,13 @@
     "when": "A later feature or mate needs a centerline by name.",
     "set": "Cylindrical/Conical Face",
     "p": 0
+   },
+   {
+    "h": "coordinate-system",
+    "name": "Coordinate system at a corner",
+    "when": "The exam or the drawing measures from a corner, not from your origin.",
+    "set": "One vertex, two edges",
+    "p": 1
    }
   ]
  },
@@ -472,7 +479,7 @@
   "h": "mass",
   "cmd": "Material and Mass",
   "shape": "Material and mass",
-  "ex": "Set the density, then read the mass",
+  "ex": "Mass, center of mass and override",
   "s": [
    {
     "h": "mass-material",
@@ -487,6 +494,20 @@
     "when": "A question or a specification asks for mass, volume or center of mass.",
     "set": "Mass and center of mass",
     "p": 0
+   },
+   {
+    "h": "center-of-mass-corner",
+    "name": "Center of mass from a corner",
+    "when": "The question gives its own coordinate system.",
+    "set": "Coordinate System1",
+    "p": 1
+   },
+   {
+    "h": "mass-override",
+    "name": "Override the mass",
+    "when": "A purchased part is a simple solid in your model, but its real mass is known.",
+    "set": "205 g",
+    "p": 1
    }
   ]
  },

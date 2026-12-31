@@ -184,7 +184,7 @@ for p in sorted(linked - live):
     todo.append(f'{p} is linked here but is not on the tutorials site.')
 for p in sorted(live - used):
     if not any(p.startswith(i) for i in lock['pages_left_out']):
-        todo.append(f'{p} is live on the tutorials site but not on the map. Add it, or list it in pages_left_out.')
+        todo.append(f'{p} is live on the tutorials site but not on the site. Add it, or list it in pages_left_out.')
 
 # 6. The Modeling Buddy's commands and sequences, read from its page
 raw = read('me1670-tutorials', 'modeling-buddy/index.html')
@@ -194,7 +194,7 @@ if raw is not None and sha(raw) != lock.get('buddy'):
             (pathlib.Path(t) / 'index.html').write_bytes(raw)
             subprocess.run(['node', str(HERE / 'buddy.cjs'), f'{t}/index.html'], check=True)
         lock['buddy'] = sha(raw)
-        fixed.append('Modeling Buddy commands and pictures read again. A new command also needs a place in MBS in src/page.html.')
+        fixed.append('Modeling Buddy commands and pictures read again. Run check.cjs: it reports a new command that no lesson offers.')
     else:
         todo.append('The Modeling Buddy page changed.')
 

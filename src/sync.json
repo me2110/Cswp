@@ -246,8 +246,8 @@
    "src": "thumbs/3d-printing.png",
    "sha": "ca7566c26238ebff",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/a1-thumbscrew.webp": {
@@ -255,8 +255,8 @@
    "src": "thumbs/a1-thumbscrew.png",
    "sha": "f04fd8efe508c4b5",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/a1-v-block.webp": {
@@ -264,8 +264,8 @@
    "src": "thumbs/a1-v-block.png",
    "sha": "4346c8c0c85ad596",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/a1-vblock-assembly.webp": {
@@ -273,8 +273,8 @@
    "src": "thumbs/a1-vblock-assembly.png",
    "sha": "8f8b181dc6b0ee61",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/a1-yoke-dfm.webp": {
@@ -282,8 +282,8 @@
    "src": "thumbs/a1-yoke-dfm.png",
    "sha": "99eaeeb7b1f825a8",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/a1-yoke-tolerances.webp": {
@@ -291,8 +291,8 @@
    "src": "thumbs/a1-yoke-tolerances.png",
    "sha": "a00a51cc2b137483",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/a1-yoke.webp": {
@@ -300,8 +300,8 @@
    "src": "thumbs/a1-yoke.png",
    "sha": "ea0689193e0f65d0",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/basic-features.webp": {
@@ -309,8 +309,8 @@
    "src": "thumbs/basic-features.png",
    "sha": "aa0740d1ddb3ca5a",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/best-practices-assemblies.webp": {
@@ -318,8 +318,8 @@
    "src": "thumbs/best-practices-assemblies.png",
    "sha": "6040fc5b3d58d7af",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/best-practices-drawings.webp": {
@@ -327,8 +327,8 @@
    "src": "thumbs/best-practices-drawings.png",
    "sha": "e518c403c06a8947",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/best-practices-part-modeling.webp": {
@@ -336,8 +336,8 @@
    "src": "thumbs/best-practices-part-modeling.png",
    "sha": "ce3406ae15b3f84f",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/booleans.webp": {
@@ -345,8 +345,8 @@
    "src": "thumbs/booleans.png",
    "sha": "dc98e8a1a476092d",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/drawings.webp": {
@@ -354,8 +354,8 @@
    "src": "thumbs/drawings.png",
    "sha": "007225fc44308f03",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/fasteners.webp": {
@@ -363,8 +363,8 @@
    "src": "thumbs/fasteners.png",
    "sha": "adc24491e55ea9cc",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/flowchart.webp": {
@@ -372,8 +372,8 @@
    "src": "thumbs/flowchart.png",
    "sha": "a22944bc9af1a23e",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/gears.webp": {
@@ -381,8 +381,8 @@
    "src": "thumbs/gears.png",
    "sha": "fd85f6cf7506c176",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/hand-drawing-booleans.webp": {
@@ -390,8 +390,8 @@
    "src": "thumbs/hand-drawing-booleans.png",
    "sha": "e4337e8ec469ddce",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/hand-drawing-complex-forms.webp": {
@@ -399,8 +399,8 @@
    "src": "thumbs/hand-drawing-complex-forms.png",
    "sha": "1c19823d5fb88fa2",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/hand-drawing-cubes.webp": {
@@ -408,8 +408,8 @@
    "src": "thumbs/hand-drawing-cubes.png",
    "sha": "1c53ba0cea2d473b",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/hand-drawing-cylinders.webp": {
@@ -417,8 +417,8 @@
    "src": "thumbs/hand-drawing-cylinders.png",
    "sha": "013370ec538f0085",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/hand-drawing-ortho-iso.webp": {
@@ -426,8 +426,8 @@
    "src": "thumbs/hand-drawing-ortho-iso.png",
    "sha": "3757b093fe777fe6",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/mates.webp": {
@@ -435,8 +435,8 @@
    "src": "thumbs/mates.png",
    "sha": "f0859fee936272b0",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/q-bearing-cage.webp": {
@@ -444,8 +444,8 @@
    "src": "Canvas Build/build-figures/Splash_Bearing_Cage.png",
    "sha": "746e76b5fa7e1c03",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-brake-rotor.webp": {
@@ -453,8 +453,8 @@
    "src": "Canvas Build/build-figures/Splash_Brake_Rotor.png",
    "sha": "3e537aeafc3646db",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-crankadillio.webp": {
@@ -462,8 +462,8 @@
    "src": "Canvas Build/build-figures/Splash_Crankadillio.png",
    "sha": "723ce029da0bb3ef",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-daisy-cylinders.webp": {
@@ -471,8 +471,8 @@
    "src": "Canvas Build/build-figures/Splash_Daisy_Cylinders.png",
    "sha": "561e6293e4999ff3",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-equations.webp": {
@@ -480,8 +480,8 @@
    "src": "Canvas Build/build-figures/Splash_Equations_Part.png",
    "sha": "7f237132e4a0eb38",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-gear-train-build.webp": {
@@ -489,8 +489,8 @@
    "src": "Canvas Build/build-figures/Splash_Gear_Train.png",
    "sha": "ef4baa350e7edb1a",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-hex-key.webp": {
@@ -498,8 +498,8 @@
    "src": "Canvas Build/build-figures/Splash_Hex_Key.png",
    "sha": "483d63a2b742bf67",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-linear-rail.webp": {
@@ -507,8 +507,8 @@
    "src": "Canvas Build/build-figures/Splash_Linear_Rail.png",
    "sha": "afef44e9f7f8a168",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-screw-bit.webp": {
@@ -516,8 +516,8 @@
    "src": "Canvas Build/build-figures/Splash_Screw_Bit.png",
    "sha": "1d6311a023b49216",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-tank.webp": {
@@ -525,8 +525,8 @@
    "src": "Canvas Build/build-figures/Splash_Tank.png",
    "sha": "18924af381ceda49",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-troubleshooting.webp": {
@@ -534,8 +534,8 @@
    "src": "Canvas Build/build-figures/Splash_Sketch.png",
    "sha": "beec8c7e67c5425f",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/q-v-block.webp": {
@@ -543,8 +543,8 @@
    "src": "Canvas Build/build-figures/Splash_V-Block.png",
    "sha": "1bbb7cc65942f8ba",
    "max": [
-    400,
-    225
+    960,
+    600
    ]
   },
   "src/pictures/qs-coilover-assembly.webp": {
@@ -552,8 +552,8 @@
    "src": "thumbs/qs-coilover-assembly.png",
    "sha": "9bca52458c9210ec",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/qs-coilover-cylinder.webp": {
@@ -561,8 +561,8 @@
    "src": "thumbs/qs-coilover-cylinder.png",
    "sha": "b13d9b97f217a55d",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/qs-coilover-piston-rod.webp": {
@@ -570,8 +570,8 @@
    "src": "thumbs/qs-coilover-piston-rod.png",
    "sha": "16f6c0da13fd4f2c",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/qs-coilover-preload-nut.webp": {
@@ -579,8 +579,8 @@
    "src": "thumbs/qs-coilover-preload-nut.png",
    "sha": "d32118345df204f9",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/qs-coilover-rod-end.webp": {
@@ -588,8 +588,8 @@
    "src": "thumbs/qs-coilover-rod-end.png",
    "sha": "55bf1a6b4b23a6e3",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/qs-coilover-spring-seat.webp": {
@@ -597,8 +597,8 @@
    "src": "thumbs/qs-coilover-spring-seat.png",
    "sha": "3cb320e5a3cc13c6",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/qs-coilover-spring.webp": {
@@ -606,8 +606,8 @@
    "src": "thumbs/qs-coilover-spring.png",
    "sha": "3b01a1057344f01a",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/selection.webp": {
@@ -615,8 +615,8 @@
    "src": "thumbs/selection.png",
    "sha": "5552c9106a65ce48",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/sketch.webp": {
@@ -624,8 +624,8 @@
    "src": "thumbs/sketch.png",
    "sha": "b9811a13f2daf904",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/variables.webp": {
@@ -633,8 +633,8 @@
    "src": "thumbs/variables.png",
    "sha": "d612db323e73a85c",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "src/pictures/why-parametric.webp": {
@@ -642,8 +642,8 @@
    "src": "thumbs/why-parametric.png",
    "sha": "ec86586efc918848",
    "max": [
-    400,
-    200
+    960,
+    600
    ]
   },
   "quest/files/gp/green-part-sheet1.webp": {

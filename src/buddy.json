@@ -512,6 +512,79 @@
   ]
  },
  {
+  "h": "delete-face",
+  "cmd": "Delete Face",
+  "shape": "Remove a boss, hole or pocket",
+  "ex": "Ports, bosses and holes on supplied parts",
+  "s": [
+   {
+    "h": "delete-face",
+    "name": "Remove a port",
+    "when": "Remove a boss, hole or pocket",
+    "set": "Delete and Patch",
+    "p": 1
+   }
+  ]
+ },
+ {
+  "h": "move-face",
+  "cmd": "Move Face",
+  "shape": "Resize or move a face",
+  "ex": "Bores, walls and hole positions",
+  "s": [
+   {
+    "h": "move-face-offset",
+    "name": "Resize a bore",
+    "when": "A hole or a wall needs a new size, and there is no sketch to edit.",
+    "set": "Offset",
+    "p": 1
+   },
+   {
+    "h": "move-face-translate",
+    "name": "Move a hole",
+    "when": "A hole has the right size in the wrong place.",
+    "set": "Translate",
+    "p": 1
+   }
+  ]
+ },
+ {
+  "h": "split",
+  "cmd": "Split and save bodies",
+  "shape": "Cut one body into two",
+  "ex": "Bearing caps, handles, mold inserts and saved parts",
+  "s": [
+   {
+    "h": "split-plane",
+    "name": "Split with a plane",
+    "when": "The joint between the two parts is flat.",
+    "set": "Trim tool: Top Plane",
+    "p": 1
+   },
+   {
+    "h": "split-surface",
+    "name": "Split with a surface",
+    "when": "The joint follows a curved face.",
+    "set": "Trim tool: Surface-Offset1",
+    "p": 1
+   },
+   {
+    "h": "split-body",
+    "name": "Split with a body",
+    "when": "The joint has the shape of another solid, such as a stepped insert.",
+    "set": "Merge result cleared",
+    "p": 1
+   },
+   {
+    "h": "save-bodies",
+    "name": "Save bodies as parts",
+    "when": "Each body needs its own drawing, material or supplier.",
+    "set": "Two parts and an assembly",
+    "p": 1
+   }
+  ]
+ },
+ {
   "h": "combine",
   "cmd": "Combine",
   "shape": "Join, cut or intersect bodies",

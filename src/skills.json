@@ -412,8 +412,8 @@
    "summary": "Change the faces and bodies of a part without its sketches. Segment 2 leans on these tools.",
    "check": "Import a STEP file, so there is no feature tree to edit. Move one hole, remove one boss, then copy the body 50 mm to the side.",
    "skills": [
-    { "name": "Move Face", "what": "Offsets, translates or rotates faces without editing the sketch.", "exam": "CSWP", "lessons": "DM:V DP:T GP:T", "icon": "features__move_face" },
-    { "name": "Delete Face", "what": "Removes a face and extends the faces around it to close the solid.", "exam": "CSWP", "lessons": "DP:T GP:T", "icon": "surfaces__delete_face" },
+    { "name": "Move Face", "what": "Offsets, translates or rotates faces without editing the sketch.", "exam": "CSWP", "lessons": "DM:V DP:T GP:T", "clicks": "move-face-offset move-face-translate", "icon": "features__move_face" },
+    { "name": "Delete Face", "what": "Removes a face and extends the faces around it to close the solid.", "exam": "CSWP", "lessons": "DP:T GP:T", "clicks": "delete-face", "icon": "surfaces__delete_face" },
     { "name": "Move/Copy Bodies", "what": "Translates, rotates or copies a whole solid body, by distance or by mating its faces.", "exam": "CSWP", "lessons": "BO#insert:V", "icon": "features__move_copy_bodies" },
     { "name": "Delete/Keep Body", "what": "Removes the bodies you select, or keeps them and removes the rest.", "exam": "CSWP", "lessons": "BO#mold:V", "icon": "features__delete_solid_surface" }
    ]

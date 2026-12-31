@@ -204,10 +204,18 @@ def fb():
     o = coil(); o['b'] = (mv(m.boot(133), z=-133), 'ORANGE'); lay = lambda q: rot(rot(q, 'y', 90), 'z', 28); o = {a: (lay(q), c) for a, (q, c) in o.items()}
     z = -min(q.BoundingBox().zmin for q, _ in o.values()); return {a: (mv(q, z=z), c) for a, (q, c) in o.items()}, -75, 28, .92
 
+def cs():
+    """Three keys with the letters the Set Up SOLIDWORKS lesson uses, S, D and E."""
+    o = {}
+    for i, (t, c) in enumerate((('S', 'WHITE'), ('D', 'BLUE'), ('E', 'ORANGE'))):
+        cap = W('XY').rect(18, 18).workplane(offset=9).rect(13.5, 13.5).loft().edges().fillet(1.2); let = W('XY', origin=(0, 0, 8.7)).text(t, 9, .8, combine=False)
+        o[f'k{i}'] = (rot(mv(val(cap), x=20 * (i - 1)), 'z', 18), c); o[f'l{i}'] = (rot(mv(both(*let.vals()), x=20 * (i - 1)), 'z', 18), 'DARK' if c == 'WHITE' else 'WHITE')
+    return o, -90, 42, .88
+
 
 DARK = ('sp', 'oi', 'cu', 'cl', 'hb', 'cf', 'gt')          # white parts, on a blue ground so their edges show
 S = {'why': why, 'flow': flow, 'sel': sel, 'sk': sk, 'bf': bf, 'pr': pr, 'pn': pn, 'cy': cy, 'ss': ss, 're': re, 'sp': sp_, 'as': as_, 'vb': vb, 'pm': pm, 'yk': yk, 'yt': yt, 'yd': yd, 'th': th, 'mt': mt, 'va': va,
-     'ad': ad, 'ge': ge, 'gt': gt, 'fa': fa, 'wv': wv, 'bo': bo, 'hp': hp, 'uj': uj, 'bt': bt, 'fb': fb, 'lg': lg, 'oi': oi, 'cu': cu, 'cl': cl, 'hb': hb, 'cf': cf, 'dr': dr, 'db': db, 'p3': p3}
+     'ad': ad, 'ge': ge, 'gt': gt, 'fa': fa, 'wv': wv, 'bo': bo, 'hp': hp, 'uj': uj, 'bt': bt, 'fb': fb, 'lg': lg, 'oi': oi, 'cu': cu, 'cl': cl, 'hb': hb, 'cf': cf, 'dr': dr, 'db': db, 'p3': p3, 'cs': cs}
 if __name__ == '__main__':
     for n in ONLY or S:
         try:

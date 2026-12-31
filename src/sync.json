@@ -181,19 +181,19 @@
   },
   "quest/files/dc/daisy-case1.webp": {
    "src": "Canvas Build/build-figures/Daisy_Case1.png",
-   "sha": "433a43d099d9b7a7"
+   "sha": "87340732025228f9"
   },
   "quest/files/dc/daisy-case2.webp": {
    "src": "Canvas Build/build-figures/Daisy_Case2.png",
-   "sha": "14ffbde9165493c7"
+   "sha": "2fbbd1226b8673a3"
   },
   "quest/files/dc/daisy-case3.webp": {
    "src": "Canvas Build/build-figures/Daisy_Case3.png",
-   "sha": "4cd32054ffbd0bfd"
+   "sha": "c40509f9553992f5"
   },
   "quest/files/dc/daisy-case4.webp": {
    "src": "Canvas Build/build-figures/Daisy_Case4.png",
-   "sha": "f49b499e819d430b"
+   "sha": "e416f8f9877838a2"
   },
   "quest/files/lr/linearrail-exam-sheet1.webp": {
    "src": "Canvas Build/build-figures/LinearRail_Exam_Sheet1.pdf",
@@ -924,7 +924,9 @@
   "hand-drawing/section-layers/": "shown inside a lesson that is on the map",
   "hand-drawing/think-simple/": "shown inside a lesson that is on the map",
   "hand-drawing/upside-down/": "shown inside a lesson that is on the map",
+  "turntable/": "opening pictures of the course quizzes",
+  "step-check/a2-governor-": "proctored course quiz, stays out until Marty asks for it",
   "part-viewer/": "opened from the quest it belongs to"
  },
- "buddy": "8f6bfb646d9069db"
+ "buddy": "a645c5159a127db0"
 }

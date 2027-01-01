@@ -143,6 +143,15 @@ def bo():
 def hp():
     import remote_mold as m; r = m.mold(); b = up(r['bfinal']); a = rot(up(r['aside']), 'x', 180); a = rest(rot(a, 'z', 0), 0, 62); bb = rest(b, 0, -58)
     c = mv(rest(up(r['cover']), 0, -58), z=62); return {'a': (a, 'STEEL'), 'b': (bb, 'STEEL'), 'c': (c, 'BLUE')}, -64, 38, .92
+def cv():
+    """The cover that Cavity makes, upside down so its posts show, with the side core and the two ejector pins that shape it."""
+    sys.path.insert(0, str(SRC / 'a2_cavity')); import cavity_mold as m; t = m.tools(); low = lambda q: rot(up(q), 'x', 180)
+    return {'c': (rest(low(m.covers()['hot']), 0, 24), 'BLUE'), 's': (rest(up(t['side-core']), -46, -44), 'RED'), 'p': (rest(rot(t['ejector-pin-1'], 'z', 90), 42, -36), 'STEEL'), 'q': (rest(rot(t['ejector-pin-2'], 'z', 90), 42, -52), 'STEEL')}, -72, 42, .9
+def rp():
+    """The gripper of the Replace Components lesson, with the two fingers that hold a tennis ball."""
+    sys.path[:0] = [str(SRC / 'robot_arm'), str(SRC / 'window_tutorials/replace_part')]; import arm, stages; y, s = .552, arm.screw(); f = val(arm.ball_finger())
+    o = {'palm': (val(arm.palm()), 'STEEL'), 'f': (both(mv(f, y=y), mv(rot(f, 'y', 180), y=y)), 'ORANGE'), 's': (both(*[mv(rot(s, 'x', -90), a, .852, b) for a in (1.95, -1.95) for b in (.3, -.3)]), 'DARK'), 'b': (cq.Solid.makeSphere(arm.BALL / 2).translate(V(0, y + 1.315, 0)), 'YELLOW'), 'm': (mv(rot(rot(stages.seam(arm.BALL / 2), 'x', 35), 'z', 20), y=y + 1.315), 'WHITE')}
+    o = {k: (val(q).scale(25.4), c) for k, (q, c) in o.items()}; z = -min(q.BoundingBox().zmin for q, _ in o.values()); return {k: (rot(mv(q, z=z), 'z', 180), c) for k, (q, c) in o.items()}, -62, 30, .9
 def uj():
     import importlib.util as u; s = u.spec_from_file_location('uj', SRC / 'pro_u_joint/model.py'); m = u.module_from_spec(s); s.loader.exec_module(m)
     P, _ = m.pose(35); S = {k: f() for k, f in m.PARTS.items()}; col = {'Frame': 'STEEL', 'End Yoke': 'BLUE', 'Middle Shaft': 'ORANGE', 'Cross': 'DARK'}
@@ -215,7 +224,7 @@ def cs():
 
 DARK = ('sp', 'oi', 'cu', 'cl', 'hb', 'cf', 'gt')          # white parts, on a blue ground so their edges show
 S = {'why': why, 'flow': flow, 'sel': sel, 'sk': sk, 'bf': bf, 'pr': pr, 'pn': pn, 'cy': cy, 'ss': ss, 're': re, 'sp': sp_, 'as': as_, 'vb': vb, 'pm': pm, 'yk': yk, 'yt': yt, 'yd': yd, 'th': th, 'mt': mt, 'va': va,
-     'ad': ad, 'ge': ge, 'gt': gt, 'fa': fa, 'wv': wv, 'bo': bo, 'hp': hp, 'uj': uj, 'bt': bt, 'fb': fb, 'lg': lg, 'oi': oi, 'cu': cu, 'cl': cl, 'hb': hb, 'cf': cf, 'dr': dr, 'db': db, 'p3': p3, 'cs': cs}
+     'ad': ad, 'ge': ge, 'gt': gt, 'fa': fa, 'wv': wv, 'bo': bo, 'hp': hp, 'cv': cv, 'rp': rp, 'uj': uj, 'bt': bt, 'fb': fb, 'lg': lg, 'oi': oi, 'cu': cu, 'cl': cl, 'hb': hb, 'cf': cf, 'dr': dr, 'db': db, 'p3': p3, 'cs': cs}
 if __name__ == '__main__':
     for n in ONLY or S:
         try:

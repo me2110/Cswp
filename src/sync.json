@@ -229,16 +229,16 @@
   },
   "exam/drawings/brake-rotor-1.png": {
    "src": "Canvas Build/build-figures/BrakeRotor_Quiz.pdf",
-   "sha": "1099e6e996c94c86"
+   "sha": "2d8eac8f11cef5a4"
   },
   "exam/drawings/brake-rotor-2.png": {
    "src": "Canvas Build/build-figures/BrakeRotor_Quiz.pdf",
-   "sha": "1099e6e996c94c86",
+   "sha": "2d8eac8f11cef5a4",
    "page": 2
   },
   "exam/drawings/brake-rotor-3.png": {
    "src": "Canvas Build/build-figures/BrakeRotor_Quiz.pdf",
-   "sha": "1099e6e996c94c86",
+   "sha": "2d8eac8f11cef5a4",
    "page": 3
   },
   "src/pictures/3d-printing.webp": {
@@ -828,16 +828,16 @@
   },
   "quest/files/ph/handpiece.pdf": {
    "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
-   "sha": "f43c57793ae7f4e3"
+   "sha": "5751bd6cd3bc2e50"
   },
   "quest/files/ph/handpiece.webp": {
    "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
-   "sha": "f43c57793ae7f4e3"
+   "sha": "5751bd6cd3bc2e50"
   },
   "quest/files/ph/handpiece-loft.webp": {
    "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
    "page": 2,
-   "sha": "f43c57793ae7f4e3"
+   "sha": "5751bd6cd3bc2e50"
   },
   "quest/files/ph/handpiece-steps.webp": {
    "src": "Canvas Build/build-figures/Phone_Steps_Handpiece.png",
@@ -845,7 +845,7 @@
     1500,
     1500
    ],
-   "sha": "1b29be43b72e47b1"
+   "sha": "7908cff131be83e7"
   },
   "quest/files/ph/base.pdf": {
    "src": "Canvas Build/build-figures/Phone_Base.pdf",
@@ -874,7 +874,7 @@
     1500,
     1500
    ],
-   "sha": "0b6972e54dc40c37"
+   "sha": "0adc7bcea9400d3a"
   }
  },
  "watch": {
@@ -940,11 +940,11 @@
   },
   "src/steps/s118_quiz_reference_figures.py": {
    "for": "the quest pictures",
-   "sha": "d7c626d2c3c77ca0"
+   "sha": "e4a6903b072a9282"
   },
   "src/steps/s104_module_plan.py": {
    "for": "the lesson order on the map",
-   "sha": "fe5b9a69d2bb1a81"
+   "sha": "ef8684d915cb3351"
   },
   "src/itembank/families/that_green_part/family.yaml": {
    "sha": "e566ddb763a70581",
@@ -982,7 +982,8 @@
   "step-check/a2-governor-": "proctored course quiz, stays out until Marty asks for it",
   "part-viewer/": "opened from the quest it belongs to",
   "hand-drawing/cubes-solution/": "opened from the lesson it solves",
-  "hand-drawing/cylinders-solution/": "opened from the lesson it solves"
+  "hand-drawing/cylinders-solution/": "opened from the lesson it solves",
+  "step-check/a2-remote-cover/": "opened from the Cavity lesson"
  },
  "buddy": "7914f10eead9f853"
 }

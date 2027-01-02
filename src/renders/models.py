@@ -150,7 +150,7 @@ def cv():
 def rp():
     """The gripper of the Replace Components lesson, with the two fingers that hold a tennis ball."""
     sys.path[:0] = [str(SRC / 'robot_arm'), str(SRC / 'window_tutorials/replace_part')]; import arm, stages; y, s = .552, arm.screw(); f = val(arm.ball_finger())
-    o = {'palm': (val(arm.palm()), 'STEEL'), 'f': (both(mv(f, y=y), mv(rot(f, 'y', 180), y=y)), 'ORANGE'), 's': (both(*[mv(rot(s, 'x', -90), a, .852, b) for a in (1.95, -1.95) for b in (.3, -.3)]), 'DARK'), 'b': (cq.Solid.makeSphere(arm.BALL / 2).translate(V(0, y + 1.315, 0)), 'YELLOW'), 'm': (mv(rot(rot(stages.seam(arm.BALL / 2), 'x', 35), 'z', 20), y=y + 1.315), 'WHITE')}
+    o = {'palm': (val(arm.palm()), 'STEEL'), 'f': (both(mv(f, y=y), mv(rot(f, 'y', 180), y=y)), 'ORANGE'), 's': (both(*[mv(rot(s, 'x', -90), a, .852, b) for a in (1.95, -1.95) for b in (.3, -.3)]), 'DARK'), 'b': (cq.Solid.makeSphere(arm.BALL / 2, V(0, 0, 0), V(0, 0, 1), -90, 90, 360).translate(V(0, y + 1.315, 0)), 'TENNIS'), 'm': (mv(rot(rot(stages.seam(arm.BALL / 2), 'x', 35), 'z', 20), y=y + 1.315), 'WHITE')}
     o = {k: (val(q).scale(25.4), c) for k, (q, c) in o.items()}; z = -min(q.BoundingBox().zmin for q, _ in o.values()); return {k: (rot(mv(q, z=z), 'z', 180), c) for k, (q, c) in o.items()}, -62, 30, .9
 def sheet(lesson, size, block):
     """The finished sheet of a drawing lesson without its title block, which has the Georgia Tech logo. Sizes are fractions of the picture."""

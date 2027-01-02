@@ -6,7 +6,7 @@ A = [a for a in sys.argv[1:] if a[:2] != '--']; DRAFT = '--draft' in sys.argv; W
 ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../me1670-assets'); W, H = (320, 200) if DRAFT else (900, 562) if '--large' in sys.argv else (448, 280)
 # base color, metallic, roughness
 F = {'STEEL': ((.42, .45, .49), .85, .27), 'DARK': ((.075, .08, .095), .6, .3), 'BLUE': ((.075, .17, .30), .3, .26), 'ORANGE': ((.62, .13, .012), .1, .32), 'BRASS': ((.55, .34, .09), .9, .24), 'WHITE': ((.80, .80, .78), 0, .36), 'RED': ((.42, .03, .02), .3, .28),
-     'LAV': ((.33, .42, .60), 0, .5), 'INK': ((.02, .09, .35), 0, .35), 'GLOW': ((.80, .13, .0), 0, .9), 'YELLOW': ((.80, .42, .02), 0, .3), 'WOOD': ((.66, .43, .22), 0, .6)}
+     'LAV': ((.33, .42, .60), 0, .5), 'INK': ((.02, .09, .35), 0, .35), 'GLOW': ((.80, .13, .0), 0, .9), 'YELLOW': ((.80, .42, .02), 0, .3), 'TENNIS': ((.52, .66, .045), 0, .6), 'WOOD': ((.66, .43, .22), 0, .6)}
 bpy.context.preferences.view.show_splash = False
 
 

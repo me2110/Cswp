@@ -29,11 +29,11 @@
   },
   "quest/files/vq/thumbscrew-multiview.webp": {
    "src": "Canvas Build/build-figures/Thumbscrew_Multiview.pdf",
-   "sha": "f9d2a48e76a69318"
+   "sha": "10f453ff3213d54c"
   },
   "quest/files/vq/thumbscrew-multiview.pdf": {
    "src": "Canvas Build/build-figures/Thumbscrew_Multiview.pdf",
-   "sha": "f9d2a48e76a69318"
+   "sha": "10f453ff3213d54c"
   },
   "quest/files/vq/yoke-reva-multiview.webp": {
    "src": "Canvas Build/build-figures/Yoke_RevA_Multiview.pdf",
@@ -197,11 +197,11 @@
   },
   "quest/files/lr/linearrail-exam-sheet1.webp": {
    "src": "Canvas Build/build-figures/LinearRail_Exam_Sheet1.pdf",
-   "sha": "b2154d35b6b37253"
+   "sha": "78e300bac01815c3"
   },
   "quest/files/lr/linearrail-exam-sheet1.pdf": {
    "src": "Canvas Build/build-figures/LinearRail_Exam_Sheet1.pdf",
-   "sha": "b2154d35b6b37253"
+   "sha": "78e300bac01815c3"
   },
   "quest/files/lr/linearrail-exam-sheet2.webp": {
    "src": "Canvas Build/build-figures/LinearRail_Exam_Sheet2.pdf",
@@ -213,11 +213,11 @@
   },
   "exam/drawings/tank.png": {
    "src": "Canvas Build/build-figures/Tank_Exam_Q1Q2.pdf",
-   "sha": "382af2d1559713c6"
+   "sha": "6323aea1ab70c721"
   },
   "exam/drawings/tank-fittings.png": {
    "src": "Canvas Build/build-figures/Tank_Exam_Q3.pdf",
-   "sha": "26ddf827bc31930f"
+   "sha": "e1d5696862a75758"
   },
   "exam/drawings/bearing-cage.png": {
    "src": "Canvas Build/build-figures/BearingCage_Exam.pdf",
@@ -828,16 +828,11 @@
   },
   "quest/files/ph/handpiece.pdf": {
    "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
-   "sha": "07db964fc90da03e"
+   "sha": "fa3688a1bb06e65b"
   },
   "quest/files/ph/handpiece.webp": {
    "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
-   "sha": "07db964fc90da03e"
-  },
-  "quest/files/ph/handpiece-loft.webp": {
-   "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
-   "page": 2,
-   "sha": "07db964fc90da03e"
+   "sha": "fa3688a1bb06e65b"
   },
   "quest/files/ph/handpiece-steps.webp": {
    "src": "Canvas Build/build-figures/Phone_Steps_Handpiece.png",
@@ -875,6 +870,102 @@
     1500
    ],
    "sha": "08f3217e0a2b85af"
+  },
+  "quest/files/pe/sheet-1.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet1.pdf",
+   "sha": "68fa8f8262e5e957"
+  },
+  "quest/files/pe/sheet-1.pdf": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet1.pdf",
+   "sha": "68fa8f8262e5e957"
+  },
+  "quest/files/pe/molding-1.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Explainer1.png",
+   "sha": "7b5c4fe16e74913e",
+   "max": [
+    1400,
+    1400
+   ]
+  },
+  "quest/files/pe/molding-2.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Explainer2.png",
+   "sha": "a70fa151afbe7246",
+   "max": [
+    1400,
+    1400
+   ]
+  },
+  "quest/files/pe/sheet-2.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet2.pdf",
+   "sha": "dd2c3287308f7ae3"
+  },
+  "quest/files/pe/sheet-2.pdf": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet2.pdf",
+   "sha": "dd2c3287308f7ae3"
+  },
+  "quest/files/pe/sheet-3.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet3.pdf",
+   "sha": "ef5268d90fde6bec"
+  },
+  "quest/files/pe/sheet-3.pdf": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet3.pdf",
+   "sha": "ef5268d90fde6bec"
+  },
+  "quest/files/pe/molding-5.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Explainer5.png",
+   "sha": "e24870c18ac7a889",
+   "max": [
+    1400,
+    1400
+   ]
+  },
+  "quest/files/pe/molding-3.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Explainer3.png",
+   "sha": "557696e080bf61b0",
+   "max": [
+    1400,
+    1400
+   ]
+  },
+  "quest/files/pe/molding-4.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Explainer4.png",
+   "sha": "2fadfa5a48e11c9e",
+   "max": [
+    1400,
+    1400
+   ]
+  },
+  "quest/files/pe/sheet-4.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet4.pdf",
+   "sha": "7da9c0767cf20fb4"
+  },
+  "quest/files/pe/sheet-4.pdf": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet4.pdf",
+   "sha": "7da9c0767cf20fb4"
+  },
+  "quest/files/pe/sheet-5.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet5.pdf",
+   "sha": "f13114693278e706"
+  },
+  "quest/files/pe/sheet-5.pdf": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet5.pdf",
+   "sha": "f13114693278e706"
+  },
+  "quest/files/pe/sheet-6.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet6.pdf",
+   "sha": "076e1a2d33d6f7c4"
+  },
+  "quest/files/pe/sheet-6.pdf": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet6.pdf",
+   "sha": "076e1a2d33d6f7c4"
+  },
+  "quest/files/pe/sheet-7.webp": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet7.pdf",
+   "sha": "8cef52e3a373c64f"
+  },
+  "quest/files/pe/sheet-7.pdf": {
+   "src": "Canvas Build/build-figures/HeadlightHousing_Sheet7.pdf",
+   "sha": "8cef52e3a373c64f"
   }
  },
  "watch": {
@@ -964,7 +1055,15 @@
   },
   "src/steps/s129_a2_phone.py": {
    "for": "quest Phone",
-   "sha": "40d3285349a2b756"
+   "sha": "9250c180fbf46757"
+  },
+  "src/steps/s140_pro_parting_line_enclosure.py": {
+   "for": "quest Bike Headlight Housing",
+   "sha": "df76e29da69fd361"
+  },
+  "src/parting_line_enclosure/answers.json": {
+   "for": "quest Bike Headlight Housing",
+   "sha": "98129fa0dbcfb80b"
   }
  },
  "pages_left_out": {
@@ -983,7 +1082,9 @@
   "part-viewer/": "opened from the quest it belongs to",
   "hand-drawing/cubes-solution/": "opened from the lesson it solves",
   "hand-drawing/cylinders-solution/": "opened from the lesson it solves",
-  "step-check/a2-remote-cover/": "opened from the Cavity lesson"
+  "step-check/a2-remote-cover/": "opened from the Cavity lesson",
+  "a2/chain-assembly/": "waits for its side quest, which uses parts of a Dassault sample exam",
+  "step-check/a2-chain-assembly/": "waits for its side quest, which uses parts of a Dassault sample exam"
  },
  "buddy": "7914f10eead9f853"
 }

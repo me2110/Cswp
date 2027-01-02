@@ -57,6 +57,7 @@
   "RP": { "name": "Replacing Parts", "module": "Pro" },
   "LB": { "name": "Layout Sketches and Blocks", "module": "Pro" },
   "TD": { "name": "Top-Down Assemblies", "module": "Pro" },
+  "PE": { "name": "Parting Line Enclosure", "module": "Pro" },
   "OP": { "name": "That One Part", "module": "Pro" },
   "WF": { "name": "Weird Flex, But OK", "module": "Pro" },
   "DP": { "name": "Direct Modeling", "module": "Pro" },
@@ -96,7 +97,7 @@
    "summary": "Every exam problem starts from a drawing.",
    "check": "Take any ME1670 part drawing. Name the feature that makes each edge, then point to its size and its location before you open SOLIDWORKS.",
    "skills": [
-    { "name": "Read a multiview drawing", "what": "Match each feature across the front, top and side views, then plan the base feature.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R YD:R EQ:T TK:T CD:T DC:T LC:T BR:T PH:T RM:T OP:T LR:T" },
+    { "name": "Read a multiview drawing", "what": "Match each feature across the front, top and side views, then plan the base feature.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R YD:R EQ:T TK:T CD:T DC:T LC:T BR:T PH:T RM:T OP:T LR:T PE:T" },
     { "name": "Read callouts (thread, chamfer, hole, 2X)", "what": "A callout gives the size, depth and count of a feature in one note.", "exam": "CSWA", "lessons": "PR:F PN:R CY:R SP:R YK:R TH:R YD:R", "icon": "annotation__hole_callout" }
    ]
   },
@@ -137,7 +138,7 @@
     { "name": "From the sketch to a model edge or the origin", "what": "Locates a profile from existing geometry.", "exam": "CSWA", "lessons": "RE:F SP:R VB:R YK:R", "icon": "relations_and_menus__smart_dimension" },
     { "name": "Diameter shown as a radius", "what": "Changes how the dimension displays, so it matches an R callout on the drawing.", "exam": "CSWA", "lessons": "YK:F TH:R" },
     { "name": "Arc condition (Min to the near edge)", "what": "Measures to the near side, center or far side of a circle or arc.", "exam": "CSWA", "lessons": "SP:F" },
-    { "name": "Link a dimension to a global variable", "what": "Type an equals sign and the variable name in quotation marks. Drawings with A, B and C values use this.", "exam": "both", "lessons": "YK:F EQ:T LC:T WV:V", "icon": "tools__equations" }
+    { "name": "Link a dimension to a global variable", "what": "Type an equals sign and the variable name in quotation marks. Drawings with A, B and C values use this.", "exam": "both", "lessons": "YK:F EQ:T LC:T WV:V PE:T", "icon": "tools__equations" }
    ]
   },
   {
@@ -191,8 +192,8 @@
    "summary": "Add or remove material along a straight line.",
    "check": "Model the V-Block from its drawing without the tutorial. Compare your mass to the tutorial mass.",
    "skills": [
-    { "name": "Extruded Boss/Base", "what": "Adds material by extending a closed sketch.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R VB:R YK:R TH:R EQ:T TK:T CD:T DC:T BR:T PH:T BF#extrude:V OP:T WF:T LR:T", "clicks": "extrude", "icon": "features__extruded_boss_base" },
-    { "name": "Extruded Cut", "what": "Removes material by extending a closed sketch.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R VB:R YK:R TH:R EQ:T CD:T DC:T BR:T LR:T", "clicks": "cut", "icon": "features__extruded_cut" },
+    { "name": "Extruded Boss/Base", "what": "Adds material by extending a closed sketch.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R VB:R YK:R TH:R EQ:T TK:T CD:T DC:T BR:T PH:T BF#extrude:V OP:T WF:T LR:T PE:T", "clicks": "extrude", "icon": "features__extruded_boss_base" },
+    { "name": "Extruded Cut", "what": "Removes material by extending a closed sketch.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R VB:R YK:R TH:R EQ:T CD:T DC:T BR:T LR:T PE:T", "clicks": "cut", "icon": "features__extruded_cut" },
     { "name": "Blind and Reverse Direction", "what": "Extrudes to a depth you enter, on either side of the sketch plane.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R", "clicks": "extrude-blind extrude-up-to-surface", "icon": "features__extruded_boss_base" },
     { "name": "Through All and Through All - Both", "what": "Cuts through the whole part, so the cut stays complete when the thickness changes.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R VB:R YK:R TH:R", "clicks": "cut-through-all cut-through-both", "icon": "features__extruded_cut" },
     { "name": "Mid Plane", "what": "Extrudes equally to both sides. The depth is the total.", "exam": "both", "lessons": "VB:F YK:R TH:R", "clicks": "extrude-mid-plane", "icon": "features__extruded_boss_base" },
@@ -231,9 +232,9 @@
    "check": "Add an M8 counterbored hole, a 3 mm fillet and a 1 mm chamfer to a block. Then shell the block to 2 mm with one face open.",
    "skills": [
     { "name": "Hole Wizard", "what": "Creates counterbored, countersunk and tapped holes to a standard. Set the type first, then the positions.", "exam": "both", "lessons": "SS:F YK:R EQ:T CD:T OP:T LR:T", "clicks": "hole", "icon": "features__hole_wizard" },
-    { "name": "Fillet", "what": "Rounds an edge to a radius. Add fillets late in the tree.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R YK:R YD:R TK:T CD:T BR:T PH:T BF#fillet:V OP:T GP:T", "clicks": "fillet", "icon": "features__fillet" },
-    { "name": "Chamfer", "what": "Cuts a flat bevel by distance and angle, or by two distances.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R TH:R YD:R CD:T PH:T BF#chamfer:V", "clicks": "chamfer", "icon": "features__chamfer" },
-    { "name": "Shell", "what": "Hollows a part to a wall thickness and removes the faces you select.", "exam": "both", "lessons": "TK:T BF#shell:V", "clicks": "shell", "icon": "features__shell" }
+    { "name": "Fillet", "what": "Rounds an edge to a radius. Add fillets late in the tree.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R YK:R YD:R TK:T CD:T BR:T PH:T BF#fillet:V OP:T GP:T PE:T", "clicks": "fillet", "icon": "features__fillet" },
+    { "name": "Chamfer", "what": "Cuts a flat bevel by distance and angle, or by two distances.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R TH:R YD:R CD:T PH:T BF#chamfer:V PE:T", "clicks": "chamfer", "icon": "features__chamfer" },
+    { "name": "Shell", "what": "Hollows a part to a wall thickness and removes the faces you select.", "exam": "both", "lessons": "TK:T BF#shell:V PE:T", "clicks": "shell", "icon": "features__shell" }
    ]
   },
   {
@@ -247,9 +248,9 @@
    "summary": "Most exam answers are a mass or a measured value.",
    "check": "Set the material and units from a drawing, then report the mass in grams to two decimal places and the center of mass in millimeters.",
    "skills": [
-    { "name": "Edit Material", "what": "Sets the density. A wrong material gives a wrong mass, even when the geometry is right.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R EQ:T TK:T CD:T DC:T LC:T BR:T PH:T OP:T GP:T LR:T", "clicks": "mass-material", "icon": "standard__edit_material" },
-    { "name": "Mass Properties", "what": "Reports mass, volume, surface area and center of mass. Check the units first.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R YD:R VA:R EQ:T TK:T CD:T CH:T DC:T LC:T BR:T PH:T OP:T DP:T GP:T LR:T", "clicks": "mass-properties", "icon": "tools__mass_properties" },
-    { "name": "Measure", "what": "Reads the distance, angle or size of the faces, edges and points you select.", "exam": "both", "lessons": "PN:R SS:F RE:R SP:R TH:R YD:R VA:R TS:T CD:T DC:T RM:T", "icon": "tools__measure" }
+    { "name": "Edit Material", "what": "Sets the density. A wrong material gives a wrong mass, even when the geometry is right.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R EQ:T TK:T CD:T DC:T LC:T BR:T PH:T OP:T GP:T LR:T PE:T", "clicks": "mass-material", "icon": "standard__edit_material" },
+    { "name": "Mass Properties", "what": "Reports mass, volume, surface area and center of mass. Check the units first.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R YD:R VA:R EQ:T TK:T CD:T CH:T DC:T LC:T BR:T PH:T OP:T DP:T GP:T LR:T PE:T", "clicks": "mass-properties", "icon": "tools__mass_properties" },
+    { "name": "Measure", "what": "Reads the distance, angle or size of the faces, edges and points you select.", "exam": "both", "lessons": "PN:R SS:F RE:R SP:R TH:R YD:R VA:R TS:T CD:T DC:T RM:T PE:T", "icon": "tools__measure" }
    ]
   },
   {
@@ -362,8 +363,8 @@
    "summary": "Relate dimensions so one value drives the rest.",
    "check": "Set up A, B and C as global variables. Make a wall thickness equal to B divided by 10, then change B. The part rebuilds with no errors.",
    "skills": [
-    { "name": "Global variables", "what": "A named value in the Equations window that any dimension can use.", "exam": "CSWP", "lessons": "YK:F WV:V EQ:T", "icon": "tools__equations" },
-    { "name": "Write an equation between dimensions", "what": "Calculates one dimension from others.", "exam": "CSWP", "lessons": "WV:V EQ:T LR:T", "clicks": "fillet-equation", "icon": "tools__equations" },
+    { "name": "Global variables", "what": "A named value in the Equations window that any dimension can use.", "exam": "CSWP", "lessons": "YK:F WV:V EQ:T PE:T", "icon": "tools__equations" },
+    { "name": "Write an equation between dimensions", "what": "Calculates one dimension from others.", "exam": "CSWP", "lessons": "WV:V EQ:T LR:T PE:T", "clicks": "fillet-equation", "icon": "tools__equations" },
     { "name": "Drive a pattern count with an equation", "what": "Calculates the number of instances from the length to fill.", "exam": "CSWP", "lessons": "LR:T", "icon": "tools__equations" }
    ]
   },
@@ -377,9 +378,9 @@
    "summary": "Segment 1 changes the same part several times.",
    "check": "Open your Tank or Linear Rail. Change three dimensions at once, rebuild, and report the new mass with no errors in the tree.",
    "skills": [
-    { "name": "Change a value and rebuild without errors", "what": "Tests your design intent. Sketches that are fully defined survive the change.", "exam": "CSWP", "lessons": "YK:F YD:R WV:V TK:T OP:T LR:T" },
+    { "name": "Change a value and rebuild without errors", "what": "Tests your design intent. Sketches that are fully defined survive the change.", "exam": "CSWP", "lessons": "YK:F YD:R WV:V TK:T OP:T LR:T PE:T" },
     { "name": "Edit a sketch or feature already in the tree", "what": "Changes the original feature instead of adding a correction after it.", "exam": "CSWP", "lessons": "YD:F OP:T GP:T" },
-    { "name": "Add features to a finished part", "what": "Adds the new geometry from the next drawing and keeps everything else.", "exam": "CSWP", "lessons": "YD:F BR:T OP:T GP:T" }
+    { "name": "Add features to a finished part", "what": "Adds the new geometry from the next drawing and keeps everything else.", "exam": "CSWP", "lessons": "YD:F BR:T OP:T GP:T PE:T" }
    ]
   },
   {
@@ -395,8 +396,8 @@
    "summary": "Features of molded and cast parts.",
    "check": "Shell a drafted box to 2 mm, add a rib across the inside, then draft both halves from a parting line.",
    "skills": [
-    { "name": "Rib", "what": "Extends an open sketch to the walls around it as a thin support.", "exam": "CSWP", "lessons": "OP:T", "icon": "features__rib" },
-    { "name": "Draft from a parting line", "what": "Tapers the faces on each side of the line where two mold halves meet.", "exam": "CSWP", "lessons": "OP:T", "icon": "features__draft" }
+    { "name": "Rib", "what": "Extends an open sketch to the walls around it as a thin support.", "exam": "CSWP", "lessons": "OP:T PE:T", "icon": "features__rib" },
+    { "name": "Draft from a parting line", "what": "Tapers the faces on each side of the line where two mold halves meet.", "exam": "CSWP", "lessons": "OP:T PE:T", "icon": "features__draft" }
    ]
   },
   {
@@ -448,8 +449,8 @@
    "summary": "More than one solid body in a part.",
    "check": "Make two bodies that overlap, then use Combine three times to find the volume of Add, Subtract and Common.",
    "skills": [
-    { "name": "Combine (Add, Subtract, Common)", "what": "Joins bodies, cuts one with another, or keeps only the overlap.", "exam": "CSWP", "lessons": "BO:V TK:T MP:V", "clicks": "combine", "icon": "features__combine" },
-    { "name": "Feature scope", "what": "Sets which bodies a feature affects.", "exam": "CSWP", "lessons": "" }
+    { "name": "Combine (Add, Subtract, Common)", "what": "Joins bodies, cuts one with another, or keeps only the overlap.", "exam": "CSWP", "lessons": "BO:V TK:T MP:V PE:T", "clicks": "combine", "icon": "features__combine" },
+    { "name": "Feature scope", "what": "Sets which bodies a feature affects.", "exam": "CSWP", "lessons": "PE:T" }
    ]
   },
   {

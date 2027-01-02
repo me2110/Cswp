@@ -1149,24 +1149,16 @@
    {
     "h": "Model the handpiece",
     "p": [
-     "Use 6061-T6 aluminum. Sheet 2 holds only the loft sketches. The picture shows the order to make them in, with each new sketch in orange.",
+     "Use 6061-T6 aluminum. For each loft profile, find its plane, its location and its size on the drawing. The picture shows the order to make them in, with each new sketch in orange.",
      "Keep the part symmetric. Run the Symmetry Check tool before you add the cord stub and the Domes.",
      "Measure the mass before you add the two Domes. Then add both Domes and save. You need the finished part for the Base."
     ],
     "dw": [
      {
-      "n": "Handpiece, finished part",
+      "n": "Handpiece",
       "img": "files/ph/handpiece.webp",
       "pdf": "files/ph/handpiece.pdf",
-      "alt": "Sheet 1, the finished handpiece: front and right views and a shaded view, with the overall sizes, the fillets, the cord stub and the two Domes. Every dimension is in the PDF.",
-      "w": 2200,
-      "h": 1700
-     },
-     {
-      "n": "Handpiece, loft geometry",
-      "img": "files/ph/handpiece-loft.webp",
-      "pdf": "files/ph/handpiece.pdf",
-      "alt": "Sheet 2, the loft sketches of the handpiece: the two guides on the center plane, a true view of the end rectangle, the angled rectangle and the two circles, and a picture of all sketches on their planes. Every dimension is in the PDF.",
+      "alt": "The handpiece drawing: a front view, View A-A square to the plane of the left cup, a right view, a shaded view and notes. It gives the plane, location and size of every loft profile, then the fillets, the cord stub and the two Domes. Every dimension is in the PDF.",
       "w": 2200,
       "h": 1700
      }
@@ -4153,6 +4145,300 @@
         ]
        }
       ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pe",
+  "name": "Bike Headlight Housing",
+  "units": "MMGS",
+  "intro": "Model a two-part injection molded housing for a bike headlight. It holds a bulb module, a battery and a USB-C charging board. Two halves snap together along an S-shaped parting line. When the port moves, the parting line, both halves and the joint must follow it.",
+  "s": [
+   {
+    "h": "One body with a parting line",
+    "p": [
+     "Put the origin on the lens axis, at the front of the housing. Create a global variable named Drop = 10. It is the height difference between the lens axis and the USB-C port. Use it for every dimension that has to follow the port.",
+     "Assign ABS PC from the Plastics group of the SOLIDWORKS library. Model both halves in one part file. For the mass of one half, open Mass Properties, clear the selection and select only that solid body.",
+     "Sheet 1 defines one solid body. Extrude the trapezoid with vertical walls and cut the sloped roof. Sketch the parting line on the plane of symmetry and extrude it as a surface. Use that surface to add a split line to the walls, then draft the walls from that line.",
+     "Draw the curve as a cubic Bezier Style Spline with four control points, tangent to both lines. Sheet 1 dimensions the two inner points.",
+     "In Draft, click Manual and choose Parting line. Set 12°, select Direction 2 and Symmetrical Draft, then pick the eight edges of the split line. One feature drafts all eight walls.",
+     "Molding concept, parting line: The mold has to split where the outline is widest. Below that line, the upper steel would reach under the part and trap it. Look at each opening along the direction of pull and find its widest point.",
+     "Molding concept, draft: Plastic shrinks onto the mold, and a straight wall rubs over its full depth. With 12° of draft, 1 mm of opening leaves a gap of 0.2 mm, about two sheets of printer paper. Draft starts at the parting line, so that line comes first."
+    ],
+    "links": [
+     [
+      "Watch the build order",
+      "https://me1670.martinjacobson.com/pro/headlight-build/"
+     ],
+     [
+      "Click-through solution",
+      "https://me1670.martinjacobson.com/pro/headlight-solution/"
+     ]
+    ],
+    "dw": [
+     {
+      "n": "Sheet 1 of 7",
+      "img": "files/pe/sheet-1.webp",
+      "pdf": "files/pe/sheet-1.pdf",
+      "alt": "Engineering drawing of the housing body, one solid, with a top view, a front view, a right side view and a shaded view. The front of the part is at the left of the side view. Top view: a symmetric trapezoid, 46 wide at the front and 34 wide at the rear, at the parting line. Side view: overall length 116. Overall height 34, with the lens axis 17 below the top. The roof is flat for 25 from the front, then slopes in a straight line to a point 10 above the lens axis at the rear end. The bottom is flat. The parting line starts at the front on the lens axis, runs straight for 30, follows a cubic curve that is 46 long, then runs straight to the rear at 10 below the lens axis. The two inner control points of the curve are 15 from its ends, the first level with the front line and the second level with the rear line. All eight walls, front, rear and both sides above and below the parting line, lean in 12 degrees from the direction of pull, starting at the parting line. Note 2: the parting line is straight, cubic curve, straight. The curve is tangent to both lines. Circles mark its control points. Note 3: centerlines mark the lens axis and the plane of symmetry. Title block: ME1670 Pro, B size, sheet 1 of 7, scale 1.5 to 1, third angle projection, dimensions in millimeters. Tolerances unless otherwise specified: linear plus or minus 0.1, angular plus or minus 0.5 degrees. Note 1: interpret per ASME Y14.5-2018.",
+      "w": 2200,
+      "h": 1424
+     }
+    ],
+    "img": [
+     [
+      "files/pe/molding-1.webp",
+      "Two front views of the housing with its round lens opening. Avoid: the parting line is below the center, and the steel in the opening is wider above it than at the line, so it is trapped. Preferred: the parting line is at the widest point.",
+      1400,
+      525
+     ],
+     [
+      "files/pe/molding-2.webp",
+      "Two sections of a wall leaving the upper mold half. Avoid: a vertical wall touches the steel over its full depth and is scratched. Preferred: a wall with 12 degrees of draft separates from the steel.",
+      1400,
+      525
+     ]
+    ],
+    "q": [
+     {
+      "t": "Mass of the body",
+      "u": "g",
+      "a": "137.50",
+      "r": [
+       136.8,
+       138.19
+      ],
+      "fb": "Verify the material first (ABS PC). Then confirm that all eight walls lean inward from the parting line: the body is widest at the line, and the outline at the line is still 46 by 34 by 116. Check the ends of the curve, 30 from the front and 40 from the rear. Model the edges sharp. The fillets and chamfers belong to stage 2."
+     }
+    ]
+   },
+   {
+    "h": "Split, shell, joint and rail",
+    "p": [
+     "Sheets 2 and 3 define the two halves. Round the corners, chamfer the top and bottom edges, then split the body with the same surface. Shell each half and add the joint. The rail goes on the lower half after the shell.",
+     "In Lip/Groove, clear Maintain existing wall faces. With it selected, the lip follows the 12° wall and the mass does not match.",
+     "The top of the lip touches the upper half. The gap is at the outside only.",
+     "Draft the two ends of the rail from the bottom of the housing, then add the 0.8 fillets. Cut the pocket last, from the inside.",
+     "Molding concept, the gap at the joint: Two molded halves never match exactly. If the outside edges touch, every small error shows as a step or an uneven line. A planned gap of 0.5 mm, about five sheets of paper, hides the error and looks deliberate. The lip behind it aligns the walls, blocks the view inside and stops the halves.",
+     "Molding concept, even walls: Cooling time grows with the square of the wall thickness. A solid rail is 5.5 mm thick on a 2 mm wall, so its center takes more than 7 times as long to cool. It shrinks last and pulls the surface in, which leaves a sink mark. Ribs follow the same rule: 1 mm on a 2 mm wall.",
+     "Molding concept, undercuts and side actions: An undercut blocks a mold half from leaving in a straight line. The dovetail has one on each flank, so two slides have to move sideways first. One slide adds about $2,000 to $6,000 to a mold. Undercuts inside a housing, such as snap hooks, need lifters."
+    ],
+    "dw": [
+     {
+      "n": "Sheet 2 of 7",
+      "img": "files/pe/sheet-2.webp",
+      "pdf": "files/pe/sheet-2.pdf",
+      "alt": "Engineering drawing of both halves after the split, the shell and the joint, with a top view, section A-A along the plane of symmetry, section B-B across the front, detail C and a shaded view. Four vertical corners have a radius of 9. The top edge has a chamfer of 6 down the wall by 6 across the roof, and the bottom edge a chamfer of 4 by 4. In section B-B each leg is measured along its own face. The wall is 2 thick everywhere. Detail C, scale 10 to 1, shows the joint: the lip on the lower half is at the inside of the wall, 0.9 wide and 2 high. The groove in the upper half has 0.1 of clearance at the outer side of the lip. The outer side of the lip and of the groove has 3 degrees of draft. The top of the lip touches the upper half, and the outer walls have a gap of 0.5. Reference dimensions: overall length 116, width 45.1, height 34. Note 2: wall thickness 2 everywhere. Note 3: the joint runs all the way around, and the lip top touches the upper half. Note 4: sizes of the body are on sheet 1. Title block: ME1670 Pro, B size, sheet 2 of 7, scale 1.5 to 1, third angle projection, dimensions in millimeters. Tolerances unless otherwise specified: linear plus or minus 0.1, angular plus or minus 0.5 degrees. Note 1: interpret per ASME Y14.5-2018.",
+      "w": 2200,
+      "h": 1424
+     },
+     {
+      "n": "Sheet 3 of 7",
+      "img": "files/pe/sheet-3.webp",
+      "pdf": "files/pe/sheet-3.pdf",
+      "alt": "Engineering drawing of the lower half with its dovetail rail, with a top view, section A-A along the plane of symmetry, section B-B, detail C and a shaded view from below. The rail starts 30 behind the front and is 66 long, measured where it meets the bottom of the housing. Both ends have 3 degrees of draft. It is 3.5 high and 16 wide where it meets the bottom, and its flanks widen downward at 60 degrees from the bottom face. The two lower edges have a radius of 0.8. A pocket from the inside is 12 wide, 62 long and starts 32 behind the front. It leaves 2 of plastic below it. Reference dimensions: overall length 116, width 45.1, height 22.5. Note 2: sizes of the body are on sheet 1, the lip on sheet 2. Note 3: centerlines mark the plane of symmetry. Title block: ME1670 Pro, B size, sheet 3 of 7, scale 1.5 to 1, third angle projection, dimensions in millimeters. Tolerances unless otherwise specified: linear plus or minus 0.1, angular plus or minus 0.5 degrees. Note 1: interpret per ASME Y14.5-2018.",
+      "w": 2200,
+      "h": 1424
+     }
+    ],
+    "img": [
+     [
+      "files/pe/molding-5.webp",
+      "Two sections of the joint. Avoid: the outside edges touch, and a small offset shows as a step. Preferred: a 0.5 millimeter gap outside, with the lip inside as the stop.",
+      1400,
+      525
+     ],
+     [
+      "files/pe/molding-3.webp",
+      "Two sections of the dovetail rail. Avoid: a solid rail is thicker than the wall, cools last and has sink marks. Preferred: a pocket leaves about one wall thickness everywhere.",
+      1400,
+      525
+     ],
+     [
+      "files/pe/molding-4.webp",
+      "Two sections of the dovetail rail in the mold. Avoid: one block of steel under both flanks cannot move down. Preferred: two slides move sideways first, then the mold opens down.",
+      1400,
+      525
+     ]
+    ],
+    "q": [
+     {
+      "t": "Mass of the lower half",
+      "u": "g",
+      "a": "15.51",
+      "r": [
+       15.43,
+       15.6
+      ],
+      "fb": "Verify the material (ABS PC) and that only one solid body is selected. Check the lip with Measure: 0.9 wide, 2 high, 3° of draft on its outer side. Then check the rail: 16 wide at the housing, 3.5 high, 66 long, with a pocket 12 wide that leaves 2 of plastic."
+     },
+     {
+      "t": "Mass of the upper half",
+      "u": "g",
+      "a": "15.64",
+      "r": [
+       15.55,
+       15.72
+      ],
+      "fb": "Verify the material (ABS PC) and that only one solid body is selected. The upper half has the groove, not the lip. Its outer wall ends 0.5 above the lower half. Check that the chamfer on the top edge is 6 by 6 and that the wall is 2 everywhere."
+     }
+    ]
+   },
+   {
+    "h": "Ribs, bulkheads and bosses",
+    "p": [
+     "Sheets 4 and 5 define the inside. Three ribs hold the battery. A bulkhead in each half presses the bulb module against its seat. Two pins align the halves before the hooks engage.",
+     "A rib is 1 thick on a 2 wall, for the same reason as the pocket in the rail. Thick ribs leave sink marks outside.",
+     "The ribs end level with the rear part of the parting line, so drive their height with Drop.",
+     "In Mounting Boss, choose Pin Boss. Set 2° of draft and zero fins. The clearance is 0 for the lower half and 0.2 for the upper half.",
+     "The bosses and the bulkhead of the upper half end 0.2 above the lens axis, so the lip stays the only stop."
+    ],
+    "dw": [
+     {
+      "n": "Sheet 4 of 7",
+      "img": "files/pe/sheet-4.webp",
+      "pdf": "files/pe/sheet-4.pdf",
+      "alt": "Engineering drawing of the inside of the lower half, with a top view, section A-A along the plane of symmetry, sections B-B and C-C across it, detail D and a shaded view. A bulkhead and three ribs are 1 thick. The front face of the bulkhead is 7.1 behind the front of the housing. It has a round cutout with a radius of 10.9 on the lens axis. The ribs are centered 38, 60 and 84 behind the front. Their tops are 10 below the lens axis, and a battery cradle with a radius of 9.5 is cut in all three, with its center 3.5 below the lens axis. Two bosses are 14 behind the front and 26 apart, symmetric. Each is 5 in diameter at the top with 2 degrees of draft, and has a blind hole 2.7 in diameter and 5.5 deep. Reference dimensions: overall length 116, width 45.1, height 22.5. Note 2: sizes of the body are on sheets 1 to 3. Note 3: the bosses and the bulkhead end at the lens axis. Note 4: centerlines mark the lens axis and the plane of symmetry. Title block: ME1670 Pro, B size, sheet 4 of 7, scale 1.5 to 1, third angle projection, dimensions in millimeters. Tolerances unless otherwise specified: linear plus or minus 0.1, angular plus or minus 0.5 degrees. Note 1: interpret per ASME Y14.5-2018.",
+      "w": 2200,
+      "h": 1424
+     },
+     {
+      "n": "Sheet 5 of 7",
+      "img": "files/pe/sheet-5.webp",
+      "pdf": "files/pe/sheet-5.pdf",
+      "alt": "Engineering drawing of the inside of the upper half, with section A-A along the plane of symmetry, a bottom view, section C-C through the bosses, detail D and a shaded view from below. A bulkhead is 1 thick, and its front face is 7.1 behind the front of the housing. It has a round cutout with a radius of 10.9 on the lens axis. The bulkhead ends level with the bosses over a width of 39. Outside that width it steps up to 2 above the lens axis and clears the lip. Two bosses are 14 behind the front and 26 apart. Each is 5 in diameter at the lower end with 2 degrees of draft, and ends 0.2 above the lens axis. A pin 2.5 in diameter continues to 5 below the lens axis. Reference dimensions: overall length 115.8, width 44.8, height 26.5. Note 2: sizes of the body are on sheets 1 and 2. Note 3: the bulkhead ends level with the bosses, and the step at each end clears the lip. Title block: ME1670 Pro, B size, sheet 5 of 7, scale 1.5 to 1, third angle projection, dimensions in millimeters. Tolerances unless otherwise specified: linear plus or minus 0.1, angular plus or minus 0.5 degrees. Note 1: interpret per ASME Y14.5-2018.",
+      "w": 2200,
+      "h": 1424
+     }
+    ],
+    "q": [
+     {
+      "t": "Mass of the lower half",
+      "u": "g",
+      "a": "17.10",
+      "r": [
+       17.01,
+       17.19
+      ],
+      "fb": "Verify the material (ABS PC) and that only one solid body is selected. Check three ribs and one bulkhead, all 1 thick. The ribs reach the walls and the bottom of the rail pocket, and the battery cradle is cut in all three. The holes in the bosses are 2.7 in diameter and 5.5 deep."
+     },
+     {
+      "t": "Mass of the upper half",
+      "u": "g",
+      "a": "16.68",
+      "r": [
+       16.59,
+       16.77
+      ],
+      "fb": "Verify the material (ABS PC) and that only one solid body is selected. Check that the bulkhead and both bosses end 0.2 above the lens axis and that the pins end 5 below it. Over a width of 39 the bulkhead ends level with the bosses. Outside that width it steps up to 2 above the lens axis, which clears the lip."
+     }
+    ]
+   },
+   {
+    "h": "Snap hooks, lens seat and port",
+    "p": [
+     "Sheets 6 and 7 finish the housing. Four hooks on the lower half engage pockets in the upper half. The lens seals against a flat seat behind a cone. Both openings are centered on the parting line, so neither one needs a side action.",
+     "In Snap Hook, set 3° of draft. Keep the hooks parallel to the plane of symmetry, and keep the On Plane relation between the position point and the floor.",
+     "Cut the pockets with one sloped sketch for each pair. Set the Feature Scope to the upper half, or the cut removes the noses of the hooks.",
+     "Dimension the rear pocket from the rear part of the parting line, never from the lens axis. The reason comes up in stage 5.",
+     "Extrude one lens pad for each half and set the Feature Scope to that half. A pad that touches both halves joins them into one body. Stop the sketch of the lower pad 11 below the lens axis, where the sloped front wall already covers the rest. A taller sketch with Up To Surface loses about 90 mm³ of the pad and shows no error.",
+     "Remove the lip at both openings, 23 wide at the lens and 10 wide at the port.",
+     "Verify each half before you enter its mass. Hide the other half, export STEP AP214 and drop the file on its STEP Check."
+    ],
+    "links": [
+     [
+      "Lower half STEP Check",
+      "https://me1670.martinjacobson.com/step-check/pro-headlight-lower/"
+     ],
+     [
+      "Upper half STEP Check",
+      "https://me1670.martinjacobson.com/step-check/pro-headlight-upper/"
+     ]
+    ],
+    "dw": [
+     {
+      "n": "Sheet 6 of 7",
+      "img": "files/pe/sheet-6.webp",
+      "pdf": "files/pe/sheet-6.pdf",
+      "alt": "Engineering drawing of the four snap hooks on the lower half and their pockets in the upper half, with section A-A, half sections B-B and C-C, detail D and a shaded view of the lower half. The front pair is centered 25 behind the front of the housing and the rear pair 67 behind the front pair. Each hook is 6 wide at its top and 1.2 thick there. The sides have 3 degrees of draft. Each pocket is 7 wide, centered on its hook. The catch of each hook is 6 above the parting line beside it. From the plane of symmetry, the outer face of the front hooks is at 15 and the nose tip at 19. For the rear hooks the outer face is at 13.6 and the tip at 15.5. Detail D, scale 10 to 1: the nose slopes at 50 degrees from the catch. The pocket has 0.2 of clearance below the catch and 0.1 beyond the tip. Its outer side is 1 high, and its slope is parallel to the nose. Reference dimensions: overall length 116, height 37.5. Note 2: detail D is the same at all four hooks, and the pocket slope is parallel to the hook. Note 3: hooks and pockets are parallel to the plane of symmetry. Overall width 45.1. Title block: ME1670 Pro, B size, sheet 6 of 7, scale 2 to 1, third angle projection, dimensions in millimeters. Tolerances unless otherwise specified: linear plus or minus 0.1, angular plus or minus 0.5 degrees. Note 1: interpret per ASME Y14.5-2018.",
+      "w": 2200,
+      "h": 1424
+     },
+     {
+      "n": "Sheet 7 of 7",
+      "img": "files/pe/sheet-7.webp",
+      "pdf": "files/pe/sheet-7.pdf",
+      "alt": "Engineering drawing of the lens seat and the USB-C port in the closed housing, with a top view of the lower half, a front view, section A-A along the plane of symmetry, a rear view, detail B and a shaded view. The lens opening is on the lens axis, 18 in diameter at a flat seat. The seat is 4.4 behind the front of the housing. From the seat a cone opens toward the front at 30 degrees from the lens axis. A pad behind the front wall carries the seat and is 23 wide. The port is a slot 10 wide and 4 high with full round ends, through the rear wall, centered on the parting line 10 below the lens axis. Reference dimensions: overall length 116, width 45.1, height 37.5. Note 2: the lip stops at both openings, 23 wide at the lens and 10 at the port. Note 3: the lens pad runs from the floor to the lens axis in the lower half and from the roof to the boss level of sheet 5 in the upper half. Note 4: centerlines mark the lens axis, the port and the plane of symmetry. Title block: ME1670 Pro, B size, sheet 7 of 7, scale 1.5 to 1, third angle projection, dimensions in millimeters. Tolerances unless otherwise specified: linear plus or minus 0.1, angular plus or minus 0.5 degrees. Note 1: interpret per ASME Y14.5-2018.",
+      "w": 2200,
+      "h": 1424
+     }
+    ],
+    "q": [
+     {
+      "t": "Mass of the lower half",
+      "u": "g",
+      "a": "17.58",
+      "r": [
+       17.49,
+       17.68
+      ],
+      "fb": "Export this half to its STEP Check first. Each hook is 1.2 thick and stands on the floor, and its catch is 6 above the parting line beside it. The lens pad runs from the floor to the lens axis. Then verify the material."
+     },
+     {
+      "t": "Mass of the upper half",
+      "u": "g",
+      "a": "16.42",
+      "r": [
+       16.34,
+       16.51
+      ],
+      "fb": "Export this half to its STEP Check first. Each pocket is 7 wide and 1 high at its outer side, with 0.2 of clearance below the catch. The lens pad ends level with the bosses. Then verify the material."
+     }
+    ]
+   },
+   {
+    "h": "The port moves",
+    "p": [
+     "The supplier of the charging board changes the connector. The USB-C port is now 6 below the lens axis. Set Drop to 6 and rebuild. Change no other dimension. Then confirm that the design intent held.",
+     "The rear part of the parting line, the joint and the port are 6 below the lens axis. The lens opening has not moved.",
+     "The ribs end level with the rear part of the parting line.",
+     "The catches of the rear hooks are 6 above the parting line, and each pocket still has 0.2 of clearance below its catch.",
+     "Interference between the halves is zero. To check, save a copy, Combine the two solid bodies with Common and confirm that SOLIDWORKS finds no shared volume.",
+     "A rebuild without an error does not prove that the design is correct. A dimension measured from the lens axis can change sign when the port moves, and the feature then lands on the wrong side.",
+     "A rib higher than three times the wall is hard to fill and to eject. After the revision, the ribs stand 9 above the floor, which is 4.5 times the wall. Keep the floor and the 2 wall."
+    ],
+    "q": [
+     {
+      "t": "Mass of the lower half",
+      "u": "g",
+      "a": "18.85",
+      "r": [
+       18.75,
+       18.95
+      ],
+      "fb": "Compare each feature with the list above. A feature that did not move is dimensioned from the lens axis or has a typed height. Relate it to the parting line or to Drop. In this half, check the lip, the ribs and the height of the rear hooks."
+     },
+     {
+      "t": "Mass of the upper half",
+      "u": "g",
+      "a": "15.47",
+      "r": [
+       15.38,
+       15.55
+      ],
+      "fb": "Compare each feature with the list above. A feature that did not move is dimensioned from the lens axis or has a typed height. Relate it to the parting line or to Drop. In this half, check the groove and the rear pockets."
+     },
+     {
+      "t": "To meet the limit, distance from the lens axis down to the top of the ribs",
+      "u": "mm",
+      "a": "9",
+      "r": [
+       8.95,
+       9.05
+      ],
+      "fb": "The limit is three times 2, measured up from the inside face of the floor. The bottom of the housing is 17 below the lens axis and the floor is 2 thick. Find the floor first, then add the height of the rib."
      }
     ]
    }

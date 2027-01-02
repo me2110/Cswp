@@ -5,4 +5,4 @@
 - `pack.py` saves the results as `/roadmap/<lesson id>.webp`.
 - `coilover_mesh.py` packs the parts of the intro coilover. `src/coilover.js` draws it, and `build.py` joins the two into `/coilover.js`.
 
-New lesson: add a function to `models.py` with the lesson id, then run `models.py work <id>`, `render.py work out <id>` and `pack.py out`. `build.py` stops if a lesson has no picture. White parts go in `DARK` so they stand on a blue ground.
+New lesson: add a function to `models.py` with the lesson id, then run `models.py work <id>`, `render.py work out <id>` and `pack.py out`. `build.py` stops if a lesson has no picture. White parts go in `DARK` so they stand on a blue ground. `cq.Solid.makeSphere(r)` makes only the upper half, so give it the full range: `makeSphere(r, V(0, 0, 0), V(0, 0, 1), -90, 90, 360)`.

@@ -1,6 +1,6 @@
 # Working in this repo
 
-- The site's address is `https://cswp.martinjacobson.com/` (`CNAME`, Marty, Dec 30, 2026), on GitHub Pages from `main`. Progress is stored in the browser for that address, so never change it after launch. A move to another host keeps the address. `me1670.martinjacobson.com` is a different site.
+- The site's address is `https://freecswp.com/` (`CNAME`, Marty, Jan 2, 2027, who bought the domain before launch), on GitHub Pages from `main`. Progress is stored in the browser for that address, so never change it after launch. A move to another host keeps the address. `me1670.martinjacobson.com` is a different site.
 - Public repository. No student work, names, feedback or graded material, and no Georgia Tech branding.
 - `index.html`, `exam/index.html` and `quest/index.html` are built. Edit `src/page.html` (page, lessons, order, creative builds), `src/skills.json` or `src/pictures/`, then run `python3 build.py` and `node check.cjs`.
 - The skills of a lesson come from `src/skills.json` by lesson code, such as `PR`. That file is a copy of `src/cert_matrix/skills.json` in `me2110/me1670`. Change it there first, then copy it here.

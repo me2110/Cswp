@@ -152,6 +152,23 @@ def rp():
     sys.path[:0] = [str(SRC / 'robot_arm'), str(SRC / 'window_tutorials/replace_part')]; import arm, stages; y, s = .552, arm.screw(); f = val(arm.ball_finger())
     o = {'palm': (val(arm.palm()), 'STEEL'), 'f': (both(mv(f, y=y), mv(rot(f, 'y', 180), y=y)), 'ORANGE'), 's': (both(*[mv(rot(s, 'x', -90), a, .852, b) for a in (1.95, -1.95) for b in (.3, -.3)]), 'DARK'), 'b': (cq.Solid.makeSphere(arm.BALL / 2).translate(V(0, y + 1.315, 0)), 'YELLOW'), 'm': (mv(rot(rot(stages.seam(arm.BALL / 2), 'x', 35), 'z', 20), y=y + 1.315), 'WHITE')}
     o = {k: (val(q).scale(25.4), c) for k, (q, c) in o.items()}; z = -min(q.BoundingBox().zmin for q, _ in o.values()); return {k: (rot(mv(q, z=z), 'z', 180), c) for k, (q, c) in o.items()}, -62, 30, .9
+def sheet(lesson, size, block):
+    """The finished sheet of a drawing lesson without its title block, which has the Georgia Tech logo. Sizes are fractions of the picture."""
+    from PIL import Image, ImageDraw
+    im = Image.open(ASSETS / f'Canvas Build/player-figures/a2/{lesson}/plan.png').convert('RGB'); w, h = im.size; x0, y0, x1, y1 = block
+    ImageDraw.Draw(im).rectangle((x0 * w, y0 * h, x1 * w, y1 * h), fill='white'); im = im.crop((0, 0, w, int(size * h))); f = OUT / f'{lesson}.png'; im.save(f); return str(f)
+def arm_(boom=False):
+    """The robot arm of me1670 src/robot_arm, without its can. boom: the 12 explode steps of the lesson."""
+    sys.path.insert(0, str(SRC / 'robot_arm')); import arm; arm.build(); P, f = arm.place(); P = arm.explode(P, f) if boom else P; g = {}
+    col = lambda n, i: 'DARK' if n == 'Screw' else 'ORANGE' if 'Cap' in n or n == 'Finger' else 'BLUE' if n in ('Upper Arm', 'Forearm') else 'STEEL'
+    for n, i, L in P:
+        if n[:3] != 'Can': g.setdefault(col(n, i), []).append(arm.PARTS[n][0].moved(L))
+    o = {k.lower(): (both(*v).scale(25.4), k) for k, v in g.items()}; z = -min(q.BoundingBox().zmin for q, _ in o.values()); return {k: (mv(q, z=z), c) for k, (q, c) in o.items()}
+def ex(): return arm_(True), -52, 22, .86
+def ay():
+    o = {k: (q.scale(.5), c) for k, (q, c) in arm_().items()}; return o, -60, 30, .66, {'img': sheet('assembly-drawing', .491, (.022, .429, .655, .473)), 'w': 620, 'at': [20, 30], 'a': 6}
+def pd():
+    sys.path.insert(0, str(SRC / 'robot_arm')); import arm; return {'w': (rest(rot(val(arm.wrist()).scale(25.4), 'z', 215)), 'ORANGE')}, -72, 40, .62, {'img': sheet('part-drawing', 1, (.021, .873, .655, .964)), 'w': 330, 'at': [10, -10], 'a': 6}
 def uj():
     import importlib.util as u; s = u.spec_from_file_location('uj', SRC / 'pro_u_joint/model.py'); m = u.module_from_spec(s); s.loader.exec_module(m)
     P, _ = m.pose(35); S = {k: f() for k, f in m.PARTS.items()}; col = {'Frame': 'STEEL', 'End Yoke': 'BLUE', 'Middle Shaft': 'ORANGE', 'Cross': 'DARK'}
@@ -224,7 +241,7 @@ def cs():
 
 DARK = ('sp', 'oi', 'cu', 'cl', 'hb', 'cf', 'gt')          # white parts, on a blue ground so their edges show
 S = {'why': why, 'flow': flow, 'sel': sel, 'sk': sk, 'bf': bf, 'pr': pr, 'pn': pn, 'cy': cy, 'ss': ss, 're': re, 'sp': sp_, 'as': as_, 'vb': vb, 'pm': pm, 'yk': yk, 'yt': yt, 'yd': yd, 'th': th, 'mt': mt, 'va': va,
-     'ad': ad, 'ge': ge, 'gt': gt, 'fa': fa, 'wv': wv, 'bo': bo, 'hp': hp, 'cv': cv, 'rp': rp, 'uj': uj, 'bt': bt, 'fb': fb, 'lg': lg, 'oi': oi, 'cu': cu, 'cl': cl, 'hb': hb, 'cf': cf, 'dr': dr, 'db': db, 'p3': p3, 'cs': cs}
+     'ad': ad, 'ge': ge, 'gt': gt, 'fa': fa, 'wv': wv, 'bo': bo, 'hp': hp, 'cv': cv, 'rp': rp, 'ex': ex, 'ay': ay, 'pd': pd, 'uj': uj, 'bt': bt, 'fb': fb, 'lg': lg, 'oi': oi, 'cu': cu, 'cl': cl, 'hb': hb, 'cf': cf, 'dr': dr, 'db': db, 'p3': p3, 'cs': cs}
 if __name__ == '__main__':
     for n in ONLY or S:
         try:

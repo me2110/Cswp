@@ -1205,14 +1205,15 @@
    {
     "h": "Model the Base",
     "p": [
-     "Use ABS. The Cavity is the last feature. Insert the Base and the handpiece in an assembly with their origins and planes aligned. Then edit the Base in the assembly and cut the Cavity with the handpiece, at 0% scaling."
+     "Use ABS. The Cavity is the last feature. Insert the Base and the handpiece in an assembly with their origins and planes aligned. Then edit the Base in the assembly and cut the Cavity with the handpiece, at 0% scaling.",
+     "Sheet 2 holds only the loft sketches and the curved side. The picture shows the order to make them in, with each new sketch in orange."
     ],
     "dw": [
      {
       "n": "Base, finished part",
       "img": "files/ph/base.webp",
       "pdf": "files/ph/base.pdf",
-      "alt": "Sheet 1, the finished Base: left and top views, Section A-A and a shaded view, with the posts, the ledges, the foot, the cord boss and the fillets. Every dimension is in the PDF.",
+      "alt": "Sheet 1, the finished Base: left and top views, Section A-A through the cradle and a shaded view, with the two hooks, the gap between them, the setback fillets, the front edges and the cord boss. Every dimension is in the PDF.",
       "w": 2200,
       "h": 1700
      },
@@ -1220,7 +1221,7 @@
       "n": "Base, loft geometry",
       "img": "files/ph/base-loft.webp",
       "pdf": "files/ph/base.pdf",
-      "alt": "Sheet 2, the loft sketches of the Base: the front and back guides on the center plane, true views of the upper and lower profiles, and a picture of all four sketches on their planes. Every dimension is in the PDF.",
+      "alt": "Sheet 2, the loft sketches of the Base: the middle and the outer profile of the body, the middle and the outer profile of the setback, the curved side seen from the front, and two pictures of the sketches on their planes. Every dimension is in the PDF.",
       "w": 2200,
       "h": 1700
      }
@@ -1228,8 +1229,8 @@
     "img": [
      [
       "files/ph/base-steps.webp",
-      "The Base loft in six steps. 1: the upper profile, a rectangle on a plane .25 below the Top Plane. 2: the lower profile, a rectangle on a plane 2.25 below the Top Plane. 3: the front guide, a three-point Style Spline on the Right Plane that pierces the two front edges. 4: the back guide, a line in its own sketch that pierces the two back edges. 5: loft the two rectangles with both guides. 6: extrude, cut and fillet the loft to finish the Base.",
-      1125,
+      "The Base in eight steps. 1: the middle body profile on the Right Plane, four lines and one arc, then an R.90 fillet on the nose. 2: the outer body profile, the same shape with a lower top and a lower nose, on a plane 3.00 to the right. 3: the third profile on a plane 3.00 to the left, made with Convert Entities. 4: loft the body through the three profiles. 5: cut one curved side from the Front Plane and mirror the cut. 6: three setback profiles on the same three planes, the third one with Convert Entities. 7: cut the setback with Lofted Cut. 8: four fillets, then the cradle, the gap and the cord boss.",
+      838,
       1500
      ]
     ],
@@ -1243,12 +1244,12 @@
      {
       "t": "Mass of the Base after the Cavity",
       "u": "lb",
-      "a": "4.274",
+      "a": "4.166",
       "r": [
-       4.231,
-       4.317
+       4.124,
+       4.208
       ],
-      "fb": "Check that the loft uses both guide curves, that the front guide is a curve and not a straight line, and that the ledges and the slope behind the posts are cut."
+      "fb": "Check that each loft goes through three profiles, that both curved sides are cut, and that the gap between the hooks stops .15 below the origin."
      }
     ]
    },

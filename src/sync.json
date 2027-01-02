@@ -828,16 +828,16 @@
   },
   "quest/files/ph/handpiece.pdf": {
    "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
-   "sha": "5751bd6cd3bc2e50"
+   "sha": "07db964fc90da03e"
   },
   "quest/files/ph/handpiece.webp": {
    "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
-   "sha": "5751bd6cd3bc2e50"
+   "sha": "07db964fc90da03e"
   },
   "quest/files/ph/handpiece-loft.webp": {
    "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
    "page": 2,
-   "sha": "5751bd6cd3bc2e50"
+   "sha": "07db964fc90da03e"
   },
   "quest/files/ph/handpiece-steps.webp": {
    "src": "Canvas Build/build-figures/Phone_Steps_Handpiece.png",
@@ -845,20 +845,20 @@
     1500,
     1500
    ],
-   "sha": "7908cff131be83e7"
+   "sha": "cf2e233728f15acb"
   },
   "quest/files/ph/base.pdf": {
    "src": "Canvas Build/build-figures/Phone_Base.pdf",
-   "sha": "a20ecfdf203ec8dd"
+   "sha": "45d32f59605c0e06"
   },
   "quest/files/ph/base.webp": {
    "src": "Canvas Build/build-figures/Phone_Base.pdf",
-   "sha": "a20ecfdf203ec8dd"
+   "sha": "45d32f59605c0e06"
   },
   "quest/files/ph/base-loft.webp": {
    "src": "Canvas Build/build-figures/Phone_Base.pdf",
    "page": 2,
-   "sha": "a20ecfdf203ec8dd"
+   "sha": "45d32f59605c0e06"
   },
   "quest/files/ph/base-steps.webp": {
    "src": "Canvas Build/build-figures/Phone_Steps_Base.png",
@@ -866,7 +866,7 @@
     1500,
     1500
    ],
-   "sha": "d8e88f4081f3cc65"
+   "sha": "c53879105d9a7f75"
   },
   "quest/files/ph/cord.webp": {
    "src": "Canvas Build/build-figures/Phone_Cord.png",
@@ -874,7 +874,7 @@
     1500,
     1500
    ],
-   "sha": "0adc7bcea9400d3a"
+   "sha": "08f3217e0a2b85af"
   }
  },
  "watch": {
@@ -964,7 +964,7 @@
   },
   "src/steps/s129_a2_phone.py": {
    "for": "quest Phone",
-   "sha": "677013d5afd57606"
+   "sha": "40d3285349a2b756"
   }
  },
  "pages_left_out": {

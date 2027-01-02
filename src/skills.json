@@ -1,0 +1,573 @@
+{
+ "exams": {
+  "CSWA": {
+   "name": "Certified SOLIDWORKS Associate",
+   "points": "The academic exam has 14 questions worth 240 points: 15 for drawings, 105 for parts and 120 for assemblies.",
+   "points_url": "https://www.solidworks.com/sw/support/cswa-academic.htm",
+   "facts": "3 hours, hands-on. 70% to pass. You build parts and assemblies from drawings and answer with masses, distances and other values.",
+   "source": {
+    "text": "CSWA exam topics, SOLIDWORKS Design Associate page, checked Dec 11, 2026",
+    "url": "https://www.solidworks.com/certifications/cswa-design-associate"
+   }
+  },
+  "CSWP": {
+   "name": "Certified SOLIDWORKS Professional",
+   "facts": "Three segments, in any order. Once you pass a segment, you keep it. If you fail one, you retake only that one.",
+   "source": {
+    "text": "CSWP exam topics, SOLIDWORKS Design Professional page, checked Dec 23, 2026",
+    "url": "https://www.solidworks.com/certifications/solidworks-design-professional"
+   },
+   "segments": [
+    { "n": 1, "name": "Part modeling", "time": "70 minutes", "pass": "75 of 105 points", "text": "Create a part from a drawing, link its dimensions with equations, then change it several times and report the mass. For more practice, model Model Mania 2009 from the archive on the SOLIDWORKS blog." },
+    { "n": 2, "name": "Changing parts", "time": "50 minutes", "pass": "77 of 104 points", "text": "Change a part someone else built, mostly with direct modeling tools such as Move Face and Delete Face. Decide where in the feature order each change belongs. Create and change configurations, then report the mass of each. For more practice, model Model Mania 2010 from the archive on the SOLIDWORKS blog." },
+    { "n": 3, "name": "Assembly modeling", "time": "80 minutes", "pass": "77 of 109 points", "text": "Create an assembly, insert rigid and flexible subassemblies, replace parts, add gear and path mates, find where the parts interfere, and report the center of mass from a coordinate system." }
+   ]
+  }
+ },
+ "lessons": {
+  "PR": { "name": "Coilover Piston Rod", "module": "Quick Start", "url": "qs-coilover/piston-rod/" },
+  "PN": { "name": "Coilover Preload Nut", "module": "Quick Start", "url": "qs-coilover/preload-nut/" },
+  "CY": { "name": "Coilover Cylinder", "module": "Quick Start", "url": "qs-coilover/cylinder/" },
+  "SS": { "name": "Coilover Spring Seat", "module": "Quick Start", "url": "qs-coilover/spring-seat/" },
+  "RE": { "name": "Coilover Rod End", "module": "Quick Start", "url": "qs-coilover/rod-end/" },
+  "SP": { "name": "Coilover Spring", "module": "Quick Start", "url": "qs-coilover/spring/" },
+  "AS": { "name": "Coilover Assembly", "module": "Quick Start", "url": "qs-coilover/assembly/" },
+  "VB": { "name": "V-Block", "module": "A1", "url": "a1/v-block/" },
+  "YK": { "name": "Yoke", "module": "A1", "url": "a1/yoke/" },
+  "TH": { "name": "Thumbscrew", "module": "A1", "url": "a1/thumbscrew/" },
+  "YD": { "name": "Yoke DFM", "module": "A1", "url": "a1/yoke-dfm/" },
+  "VA": { "name": "V-Block Assembly", "module": "A1", "url": "a1/vblock-assembly/" },
+  "TS": { "name": "Troubleshooting Sketches", "module": "A1" },
+  "EQ": { "name": "Equations", "module": "A2" },
+  "TK": { "name": "Tank", "module": "A1" },
+  "CD": { "name": "Crankadillio", "module": "A1" },
+  "LS": { "name": "Loft and Sweep", "module": "A2" },
+  "CH": { "name": "Chain Assembly", "module": "A2" },
+  "DC": { "name": "Daisy Cylinders", "module": "Pro" },
+  "LC": { "name": "Lid and Cap", "module": "A2" },
+  "BR": { "name": "Brake Rotor", "module": "Pro" },
+  "PH": { "name": "Loft and Sweep: Phone", "module": "A2", "url": "a2/phone/" },
+  "PF": { "name": "Pattern Features", "module": "Pro" },
+  "RM": { "name": "Refining a Mechanical Design", "module": "Pro" },
+  "DT": { "name": "Drawing Tools Sample Exams", "module": "Pro-Adv" },
+  "WV": { "name": "Working with Variables", "module": "A1", "url": "variables/" },
+  "BO": { "name": "Boolean Operations", "module": "A1", "url": "booleans/" },
+  "DM": { "name": "Move and Delete Face", "module": "Pro" },
+  "MP": { "name": "Multi-Part Files", "module": "Pro" },
+  "RP": { "name": "Replacing Parts", "module": "Pro" },
+  "LB": { "name": "Layout Sketches and Blocks", "module": "Pro" },
+  "TD": { "name": "Top-Down Assemblies", "module": "Pro" },
+  "OP": { "name": "That One Part", "module": "Pro" },
+  "WF": { "name": "Weird Flex, But OK", "module": "Pro" },
+  "DP": { "name": "Direct Modeling", "module": "Pro" },
+  "GP": { "name": "That Green Part", "module": "Pro" },
+  "LR": { "name": "Linear Rail", "module": "Pro" },
+  "CP": { "name": "Chains in Assembly", "module": "Pro" },
+  "GT": { "name": "Gear Train walkthrough", "module": "A1", "url": "a1/gear-train/" },
+  "GQ": { "name": "Gear Train", "module": "A1" },
+  "PM": { "name": "Part Modeling Dos and Don'ts", "module": "Reference", "url": "best-practices/part-modeling/" },
+  "UJ": { "name": "Double U-Joint", "module": "Pro", "url": "pro/u-joint/" },
+  "FB": { "name": "Flexible Boot", "module": "Pro", "url": "pro/flexible-boot/" },
+  "BC": { "name": "Bottle Cap Retainer", "module": "Pro", "url": "pro/bottle-retainer/" },
+  "AD": { "name": "Assembly Dos and Don'ts", "module": "Reference", "url": "best-practices/assemblies/" },
+  "SK": { "name": "Sketching in SOLIDWORKS", "module": "Explainer", "url": "sketch/" },
+  "MT": { "name": "Mates", "module": "Explainer", "url": "mates/" },
+  "BF": { "name": "Seven Basic Features", "module": "Explainer", "url": "basic-features/" }
+ },
+ "groups": [
+  {"id": "drawings", "name": "Drawings", "exam": "CSWA", "color": "#4A5568", "tint": "#EDF0F4", "needs": [], "can": "Read a multiview drawing without help, and make one that someone else can build from.", "topics": ["read", "drawing"]},
+  {"id": "sketching", "name": "Sketching", "exam": "CSWA", "color": "#1F5FBF", "tint": "#E8F0FB", "needs": ["drawings"], "can": "Draw a profile, fully define it, and change it without breaking it.", "topics": ["sketch", "dims", "relations", "tools"]},
+  {"id": "solid", "name": "Solid modeling", "exam": "CSWA", "color": "#8A5700", "tint": "#FBF1DD", "needs": ["sketching"], "can": "Choose the right feature for each shape, and build a part that survives a change in dimensions.", "topics": ["extrude", "refgeo", "holes", "patterns", "revolve", "sweep"]},
+  {"id": "assemblies", "name": "Assembly", "exam": "CSWA", "color": "#0B6B70", "tint": "#E2F3F3", "needs": ["solid"], "can": "Mate parts so each joint moves the way the real one does.", "topics": ["assembly", "mates"]},
+  {"id": "evaluation", "name": "Evaluation", "exam": "CSWA", "color": "#A1306B", "tint": "#FAEAF2", "needs": ["solid"], "can": "Set the material, then measure the model and report its mass.", "topics": ["mass"]},
+  {"id": "parametric", "name": "Parametric design", "exam": "CSWP", "color": "#1F5FBF", "tint": "#E8F0FB", "needs": ["drawings", "sketching"], "can": "Drive a part with equations and configurations, so one value updates everything that depends on it.", "topics": ["equations", "modify", "configs"]},
+  {"id": "dfm", "name": "Design for manufacturing", "exam": "CSWP", "color": "#8A5700", "tint": "#FBF1DD", "needs": ["solid"], "can": "Add the ribs and draft that a molded part needs.", "topics": ["molded"]},
+  {"id": "directedit", "name": "Direct modeling and editing", "exam": "CSWP", "color": "#A8431A", "tint": "#FBEBE3", "needs": ["solid"], "can": "Change a part that someone else built, with or without its feature tree.", "topics": ["direct", "editpart", "multibody"]},
+  {"id": "advassembly", "name": "Advanced assembly", "exam": "CSWP", "color": "#0B6B70", "tint": "#E2F3F3", "needs": ["assemblies"], "can": "Work with subassemblies, replace parts, and add mates that limit or drive motion.", "topics": ["components", "other", "advmates"]},
+  {"id": "advevaluation", "name": "Advanced evaluation", "exam": "CSWP", "color": "#A1306B", "tint": "#FAEAF2", "needs": ["evaluation"], "can": "Find where parts interfere, and report the center of mass from any coordinate system.", "topics": ["motion", "csys"]}
+ ],
+ "topics": [
+  {
+   "id": "read",
+   "name": "Read the drawing",
+   "exam": "CSWA",
+   "needs": [],
+   "icon": "annotation__hole_callout",
+   "summary": "Every exam problem starts from a drawing.",
+   "check": "Take any ME1670 part drawing. Name the feature that makes each edge, then point to its size and its location before you open SOLIDWORKS.",
+   "skills": [
+    { "name": "Read a multiview drawing", "what": "Match each feature across the front, top and side views, then plan the base feature.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R YD:R EQ:T TK:T CD:T DC:T LC:T BR:T PH:T RM:T OP:T LR:T" },
+    { "name": "Read callouts (thread, chamfer, hole, 2X)", "what": "A callout gives the size, depth and count of a feature in one note.", "exam": "CSWA", "lessons": "PR:F PN:R CY:R SP:R YK:R TH:R YD:R", "icon": "annotation__hole_callout" }
+   ]
+  },
+  {
+   "id": "sketch",
+   "name": "Sketch entities",
+   "exam": "CSWA",
+   "needs": [],
+   "icon": "sketch__line",
+   "summary": "The lines and curves that make up a profile.",
+   "check": "Sketch a closed profile that uses lines, a circle and an ellipse, with a centerline through the origin.",
+   "skills": [
+    { "name": "Line", "what": "Draws connected segments from point to point.", "exam": "CSWA", "lessons": "CY:F RE:R SP:R VB:R TH:R SK#wonky:V", "icon": "sketch__line" },
+    { "name": "Corner Rectangle", "what": "Draws a rectangle from one corner to the opposite corner.", "exam": "CSWA", "lessons": "CY:F SS:R RE:R VB:R YK:R EQ:T", "icon": "sketch__corner_rectangle" },
+    { "name": "Center Rectangle", "what": "Draws a rectangle from its center, so it stays symmetric about that point.", "exam": "CSWA", "lessons": "PN:F VB:R YK:R", "icon": "sketch__center_rectangle" },
+    { "name": "Circle", "what": "Draws a circle from its center. Dimension the diameter.", "exam": "CSWA", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R YK:R TH:R VA:R EQ:T", "icon": "sketch__circle" },
+    { "name": "Centerline", "what": "A construction line for symmetry, mirrors and axes of revolution.", "exam": "CSWA", "lessons": "CY:F SP:R VB:R YK:R", "icon": "sketch__centerline" },
+    { "name": "Point", "what": "Marks a location, such as the center of a Hole Wizard hole.", "exam": "CSWA", "lessons": "YK:F EQ:T", "icon": "sketch__point" },
+    { "name": "Construction geometry", "what": "Reference geometry in a sketch. It locates other entities and never becomes a solid edge.", "exam": "CSWA", "lessons": "CY:F TH:R", "icon": "sketch__construction_geometry" },
+    { "name": "Arc", "what": "Centerpoint, Tangent and 3 Point arcs. Pick the one that matches the dimensions you are given.", "exam": "CSWA", "lessons": "", "icon": "sketch__centerpoint_arc" },
+    { "name": "Ellipse", "what": "Defined by a major axis and a minor axis. Dimension both.", "exam": "CSWA", "lessons": "TH:F", "icon": "sketch__ellipse" }
+   ]
+  },
+  {
+   "id": "dims",
+   "name": "Dimensions",
+   "exam": "CSWA",
+   "needs": [
+    "read",
+    "sketch"
+   ],
+   "icon": "relations_and_menus__smart_dimension",
+   "summary": "Set the size and location of every entity.",
+   "check": "Dimension a sketch exactly the way its drawing does, with no calculated values, until every line is black.",
+   "skills": [
+    { "name": "Smart Dimension: length and diameter", "what": "One tool for length, distance and diameter. The selection sets the type.", "exam": "CSWA", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R YD:R VA:R TS:T", "icon": "relations_and_menus__smart_dimension" },
+    { "name": "Angle", "what": "Select two lines that are not parallel to dimension the angle between them.", "exam": "CSWA", "lessons": "RE:F VB:R", "icon": "relations_and_menus__smart_dimension" },
+    { "name": "From the sketch to a model edge or the origin", "what": "Locates a profile from existing geometry.", "exam": "CSWA", "lessons": "RE:F SP:R VB:R YK:R", "icon": "relations_and_menus__smart_dimension" },
+    { "name": "Diameter shown as a radius", "what": "Changes how the dimension displays, so it matches an R callout on the drawing.", "exam": "CSWA", "lessons": "YK:F TH:R" },
+    { "name": "Arc condition (Min to the near edge)", "what": "Measures to the near side, center or far side of a circle or arc.", "exam": "CSWA", "lessons": "SP:F" },
+    { "name": "Link a dimension to a global variable", "what": "Type an equals sign and the variable name in quotation marks. Drawings with A, B and C values use this.", "exam": "both", "lessons": "YK:F EQ:T LC:T WV:V", "icon": "tools__equations" }
+   ]
+  },
+  {
+   "id": "relations",
+   "name": "Sketch relations",
+   "exam": "CSWA",
+   "needs": [
+    "sketch"
+   ],
+   "icon": "relations__tangent",
+   "summary": "Rules that hold the shape when a dimension changes.",
+   "check": "Draw a wonky outline, add relations until it has the correct shape, then add dimensions. Drag a corner. Nothing moves.",
+   "skills": [
+    { "name": "Relations added as you draw (coincident, horizontal, vertical)", "what": "The yellow icon at the cursor shows the relation SOLIDWORKS is about to add.", "exam": "CSWA", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R SK#wonky:V", "icon": "relations__coincident" },
+    { "name": "Midpoint", "what": "Holds a point at the midpoint of a line.", "exam": "CSWA", "lessons": "SS:F VB:R YK:R", "icon": "relations__midpoint" },
+    { "name": "Vertical", "what": "Makes a line vertical, or aligns two points vertically.", "exam": "CSWA", "lessons": "SP:R VB:F YK:R TH:R SK#relations:V", "icon": "relations__vertical" },
+    { "name": "Equal", "what": "Gives lines the same length, or circles and arcs the same radius.", "exam": "CSWA", "lessons": "VB:F YK:R SK#relations:V", "icon": "relations__equal" },
+    { "name": "Symmetric", "what": "Holds two entities at equal distances from a centerline.", "exam": "CSWA", "lessons": "VB:F", "icon": "relations__symmetric" },
+    { "name": "Concentric", "what": "Gives circles and arcs the same center.", "exam": "CSWA", "lessons": "CY:F RE:R", "icon": "relations__concentric" },
+    { "name": "Tangent", "what": "Joins a line and an arc, or two arcs, with no corner.", "exam": "CSWA", "lessons": "YK:F TH:R VA:R SK#relations:V", "icon": "relations__tangent" },
+    { "name": "Fully defined sketches (black, blue, red)", "what": "Black is fully defined. Blue can still move. Red has conflicting relations or dimensions.", "exam": "CSWA", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R YD:R TS:T EQ:T", "icon": "relations__coincident" }
+   ]
+  },
+  {
+   "id": "tools",
+   "name": "Sketch tools",
+   "exam": "CSWA",
+   "needs": [
+    "sketch"
+   ],
+   "icon": "sketch__trim_entities",
+   "summary": "Reuse and clean up geometry you already have.",
+   "check": "Convert the edge of a face, offset it by 3 mm, then trim it into one closed region.",
+   "skills": [
+    { "name": "Offset Entities", "what": "Copies a profile at a set distance and keeps that distance as a dimension.", "exam": "CSWA", "lessons": "SS:F EQ:T", "icon": "sketch__offset_entities" },
+    { "name": "Convert Entities", "what": "Projects model edges into the sketch. The sketch updates when the edge moves.", "exam": "CSWA", "lessons": "PN:F CY:R SP:R", "icon": "sketch__convert_entities" },
+    { "name": "Trim Entities", "what": "Removes the segments you do not need, up to the nearest intersection.", "exam": "CSWA", "lessons": "RE:F VB:R TH:R SK#trim:V", "icon": "sketch__trim_entities" },
+    { "name": "Mirror Entities", "what": "Copies sketch entities across a centerline with a symmetric relation.", "exam": "CSWA", "lessons": "CY:F", "icon": "sketch__mirror_entities" }
+   ]
+  },
+  {
+   "id": "extrude",
+   "name": "Extrude and cut",
+   "exam": "CSWA",
+   "needs": [
+    "dims",
+    "relations",
+    "tools"
+   ],
+   "icon": "features__extruded_boss_base",
+   "summary": "Add or remove material along a straight line.",
+   "check": "Model the V-Block from its drawing without the tutorial. Compare your mass to the tutorial mass.",
+   "skills": [
+    { "name": "Extruded Boss/Base", "what": "Adds material by extending a closed sketch.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R VB:R YK:R TH:R EQ:T TK:T CD:T DC:T BR:T PH:T BF#extrude:V OP:T WF:T LR:T", "clicks": "extrude", "icon": "features__extruded_boss_base" },
+    { "name": "Extruded Cut", "what": "Removes material by extending a closed sketch.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R VB:R YK:R TH:R EQ:T CD:T DC:T BR:T LR:T", "clicks": "cut", "icon": "features__extruded_cut" },
+    { "name": "Blind and Reverse Direction", "what": "Extrudes to a depth you enter, on either side of the sketch plane.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R", "clicks": "extrude-blind extrude-up-to-surface", "icon": "features__extruded_boss_base" },
+    { "name": "Through All and Through All - Both", "what": "Cuts through the whole part, so the cut stays complete when the thickness changes.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R VB:R YK:R TH:R", "clicks": "cut-through-all cut-through-both", "icon": "features__extruded_cut" },
+    { "name": "Mid Plane", "what": "Extrudes equally to both sides. The depth is the total.", "exam": "both", "lessons": "VB:F YK:R TH:R", "clicks": "extrude-mid-plane", "icon": "features__extruded_boss_base" },
+    { "name": "Start from an offset", "what": "Starts the feature at a distance from the sketch plane, with no extra plane.", "exam": "both", "lessons": "CY:F RE:R", "clicks": "extrude-offset", "icon": "features__extruded_boss_base" },
+    { "name": "Flip side to cut", "what": "Keeps the material inside the profile and removes the material outside it.", "exam": "CSWA", "lessons": "SS:F", "clicks": "cut-flip-side", "icon": "features__extruded_cut" },
+    { "name": "Extrude with draft", "what": "Tapers the walls by an angle as the feature extrudes.", "exam": "both", "lessons": "CY:F TK:T BR:T PH:T OP:T", "clicks": "extrude-draft", "icon": "features__draft" }
+   ]
+  },
+  {
+   "id": "refgeo",
+   "name": "Reference geometry",
+   "exam": "CSWA",
+   "needs": [
+    "relations"
+   ],
+   "icon": "reference_geometry__plane",
+   "summary": "Planes and axes to sketch on, mirror about and mate to.",
+   "check": "Create a plane at 45° to the Top Plane, sketch a circle on it, then extrude the circle into the part.",
+   "skills": [
+    { "name": "Default planes (sketch, mirror, mate)", "what": "Front, Top and Right. Center the part on them and later features have a stable reference.", "exam": "CSWA", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R AS:R VB:R YK:R TH:R VA:R CD:T DC:T", "icon": "reference_geometry__plane" },
+    { "name": "Temporary axes", "what": "Shows the axis that every cylinder and cone already has.", "exam": "CSWA", "lessons": "AS:F PH:T", "icon": "view__view_temporary_axes" },
+    { "name": "New reference plane", "what": "Offset from a face, at an angle through an edge, or midway between two faces.", "exam": "CSWA", "lessons": "", "clicks": "plane-offset plane-angle plane-midway", "icon": "reference_geometry__plane" },
+    { "name": "New reference axis", "what": "From two planes, two points, an edge or a cylindrical face.", "exam": "CSWA", "lessons": "", "clicks": "axis", "icon": "reference_geometry__axis" },
+    { "name": "Mate references", "what": "Stores the faces a part mates with, so it snaps into place in an assembly.", "exam": "CSWA", "lessons": "", "icon": "reference_geometry__mate_reference" }
+   ]
+  },
+  {
+   "id": "holes",
+   "name": "Holes, fillets and shells",
+   "exam": "CSWA",
+   "needs": [
+    "extrude"
+   ],
+   "icon": "features__fillet",
+   "summary": "The features that finish a part.",
+   "check": "Add an M8 counterbored hole, a 3 mm fillet and a 1 mm chamfer to a block. Then shell the block to 2 mm with one face open.",
+   "skills": [
+    { "name": "Hole Wizard", "what": "Creates counterbored, countersunk and tapped holes to a standard. Set the type first, then the positions.", "exam": "both", "lessons": "SS:F YK:R EQ:T CD:T OP:T LR:T", "clicks": "hole", "icon": "features__hole_wizard" },
+    { "name": "Fillet", "what": "Rounds an edge to a radius. Add fillets late in the tree.", "exam": "both", "lessons": "PN:F CY:R SS:R RE:R YK:R YD:R TK:T CD:T BR:T PH:T BF#fillet:V OP:T GP:T", "clicks": "fillet", "icon": "features__fillet" },
+    { "name": "Chamfer", "what": "Cuts a flat bevel by distance and angle, or by two distances.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R TH:R YD:R CD:T PH:T BF#chamfer:V", "clicks": "chamfer", "icon": "features__chamfer" },
+    { "name": "Shell", "what": "Hollows a part to a wall thickness and removes the faces you select.", "exam": "both", "lessons": "TK:T BF#shell:V", "clicks": "shell", "icon": "features__shell" }
+   ]
+  },
+  {
+   "id": "mass",
+   "name": "Material and mass",
+   "exam": "CSWA",
+   "needs": [
+    "extrude"
+   ],
+   "icon": "tools__mass_properties",
+   "summary": "Most exam answers are a mass or a measured value.",
+   "check": "Set the material and units from a drawing, then report the mass in grams to two decimal places and the center of mass in millimeters.",
+   "skills": [
+    { "name": "Edit Material", "what": "Sets the density. A wrong material gives a wrong mass, even when the geometry is right.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R TH:R EQ:T TK:T CD:T DC:T LC:T BR:T PH:T OP:T GP:T LR:T", "clicks": "mass-material", "icon": "standard__edit_material" },
+    { "name": "Mass Properties", "what": "Reports mass, volume, surface area and center of mass. Check the units first.", "exam": "both", "lessons": "PR:F PN:R CY:R SS:R RE:R SP:R VB:R YK:R YD:R VA:R EQ:T TK:T CD:T CH:T DC:T LC:T BR:T PH:T OP:T DP:T GP:T LR:T", "clicks": "mass-properties", "icon": "tools__mass_properties" },
+    { "name": "Measure", "what": "Reads the distance, angle or size of the faces, edges and points you select.", "exam": "both", "lessons": "PN:R SS:F RE:R SP:R TH:R YD:R VA:R TS:T CD:T DC:T RM:T", "icon": "tools__measure" }
+   ]
+  },
+  {
+   "id": "patterns",
+   "name": "Patterns and mirror",
+   "exam": "CSWA",
+   "needs": [
+    "extrude",
+    "refgeo"
+   ],
+   "icon": "features__circular_pattern",
+   "summary": "Model one feature, then repeat it.",
+   "check": "Cut one slot in a disk and pattern it six times. Change the count to eight. The spacing updates.",
+   "skills": [
+    { "name": "Circular Pattern", "what": "Repeats a feature about an axis, with an instance count and spacing.", "exam": "both", "lessons": "PN:F BR:T PF:V WF:T", "clicks": "circular-bolt-circle", "icon": "features__circular_pattern" },
+    { "name": "Linear Pattern", "what": "Repeats a feature along one or two directions.", "exam": "both", "lessons": "PF:V LR:T", "clicks": "linear-one-direction linear-two-directions", "icon": "features__linear_pattern" },
+    { "name": "Fill Pattern", "what": "Fills a boundary with copies of a feature, such as a vent grille.", "exam": "both", "lessons": "", "icon": "features__fill_patterns" },
+    { "name": "Mirror (feature)", "what": "Copies a feature across a plane. Use it instead of mirroring the sketch.", "exam": "both", "lessons": "CY:F RE:R VB:R YK:R TH:R", "clicks": "mirror-feature", "icon": "features__mirror_feature" }
+   ]
+  },
+  {
+   "id": "revolve",
+   "name": "Revolve",
+   "exam": "CSWA",
+   "needs": [
+    "extrude"
+   ],
+   "icon": "features__revolved_boss_base",
+   "summary": "Add or remove material about an axis.",
+   "check": "Model a stepped shaft with one revolve, then cut an O-ring groove with a second one.",
+   "skills": [
+    { "name": "Revolved Boss/Base", "what": "Turns half of a cross-section about a centerline.", "exam": "both", "lessons": "RE:F SP:R DC:T BF#revolve:V", "clicks": "revolve", "icon": "features__revolved_boss_base" },
+    { "name": "Revolved Cut", "what": "Removes material about an axis. Use it for grooves and undercuts.", "exam": "CSWA", "lessons": "", "clicks": "revolve-cut", "icon": "features__revolved_cut" }
+   ]
+  },
+  {
+   "id": "sweep",
+   "name": "Sweep and loft",
+   "exam": "CSWA",
+   "needs": [
+    "extrude",
+    "refgeo"
+   ],
+   "icon": "features__sweep",
+   "summary": "Shapes that follow a path or change section.",
+   "check": "Sweep a 6 mm circle along a bent path. Then loft a square into a circle on a plane 30 mm away.",
+   "skills": [
+    { "name": "Swept Boss/Base", "what": "Moves a profile along a path.", "exam": "both", "lessons": "SP:F LS:V PH:T BF#sweep:V WF:T", "clicks": "sweep", "icon": "features__sweep" },
+    { "name": "Lofted Boss/Base", "what": "Blends between profiles on different planes.", "exam": "both", "lessons": "LS:V PH:T BF#loft:V", "clicks": "loft", "icon": "features__loft" }
+   ]
+  },
+  {
+   "id": "drawing",
+   "name": "Drawing views and notes",
+   "exam": "CSWA",
+   "needs": [
+    "read",
+    "holes"
+   ],
+   "icon": "drawing__model_view",
+   "summary": "Create the drawing instead of reading it.",
+   "check": "Place a front, top and right view of the V-Block at one scale, then add a section view and a hole callout.",
+   "skills": [
+    { "name": "Make drawing views", "what": "Places standard, section, detail and projected views of a model.", "exam": "CSWA", "lessons": "DT:T", "icon": "drawing__model_view" },
+    { "name": "Add annotations to a drawing", "what": "Adds dimensions, hole callouts, centerlines and notes to the views.", "exam": "CSWA", "lessons": "DT:T", "icon": "annotation__note" }
+   ]
+  },
+  {
+   "id": "assembly",
+   "name": "Build an assembly",
+   "exam": "CSWA",
+   "needs": ["refgeo"],
+   "icon": "assembly__insert_components",
+   "summary": "Bring parts into one file.",
+   "check": "Start a new assembly, place the base part on the origin, then insert the other parts.",
+   "skills": [
+    { "name": "New assembly, first part on the origin", "what": "Aligns the planes of the base part with the assembly planes.", "exam": "both", "lessons": "AS:F VA:R CD:T CH:T DC:T RM:T LR:T", "icon": "assembly__new_assembly" },
+    { "name": "Insert Components", "what": "Adds parts to the assembly. Each new part can move until you mate it.", "exam": "both", "lessons": "AS:F VA:R CD:T CH:T DC:T RM:T LR:T", "icon": "assembly__insert_components" }
+   ]
+  },
+  {
+   "id": "mates",
+   "name": "Standard mates",
+   "exam": "CSWA",
+   "needs": [
+    "assembly"
+   ],
+   "icon": "mates__concentric",
+   "summary": "Remove the freedom each joint should not have.",
+   "check": "Assemble the V-Block, yoke and thumbscrew. Drag each part and confirm that only the intended motion is left.",
+   "skills": [
+    { "name": "Coincident", "what": "Holds two faces, planes or points on each other.", "exam": "both", "lessons": "AS:F VA:R CD:T CH:T DC:T RM:T MT#coincident:V LR:T", "icon": "mates__coincident" },
+    { "name": "Concentric", "what": "Aligns two cylinders on one axis.", "exam": "both", "lessons": "AS:F VA:R CD:T CH:T DC:T RM:T MT#concentric:V LR:T", "icon": "mates__concentric" },
+    { "name": "Distance", "what": "Holds two faces a set distance apart. Exam questions often change this value.", "exam": "both", "lessons": "AS:F VA:R MT#distance:V", "icon": "mates__distance" },
+    { "name": "Tangent", "what": "Holds a cylinder in contact with a face.", "exam": "both", "lessons": "AS:F MT#tangent:V", "icon": "mates__tangent" },
+    { "name": "Parallel", "what": "Holds two faces parallel and leaves the distance between them free.", "exam": "CSWA", "lessons": "MT#parallel:V", "icon": "mates__parallel" },
+    { "name": "Perpendicular", "what": "Holds two faces at 90°.", "exam": "both", "lessons": "RM:T MT#perpendicular:V", "icon": "mates__perpendicular" },
+    { "name": "Angle", "what": "Holds two faces or planes at a set angle. Exam questions often change this value.", "exam": "both", "lessons": "CD:T CH:T RM:T MT#angle:V", "icon": "mates__angle" }
+   ]
+  },
+  {
+   "id": "equations",
+   "name": "Equations and variables",
+   "exam": "CSWP",
+   "segment": 1,
+   "needs": [
+    "dims"
+   ],
+   "icon": "tools__equations",
+   "summary": "Relate dimensions so one value drives the rest.",
+   "check": "Set up A, B and C as global variables. Make a wall thickness equal to B divided by 10, then change B. The part rebuilds with no errors.",
+   "skills": [
+    { "name": "Global variables", "what": "A named value in the Equations window that any dimension can use.", "exam": "CSWP", "lessons": "YK:F WV:V EQ:T", "icon": "tools__equations" },
+    { "name": "Write an equation between dimensions", "what": "Calculates one dimension from others.", "exam": "CSWP", "lessons": "WV:V EQ:T LR:T", "clicks": "fillet-equation", "icon": "tools__equations" },
+    { "name": "Drive a pattern count with an equation", "what": "Calculates the number of instances from the length to fill.", "exam": "CSWP", "lessons": "LR:T", "icon": "tools__equations" }
+   ]
+  },
+  {
+   "id": "modify",
+   "name": "Modify the part",
+   "exam": "CSWP",
+   "segment": 1,
+   "needs": ["equations"],
+   "icon": "features__extruded_cut",
+   "summary": "Segment 1 changes the same part several times.",
+   "check": "Open your Tank or Linear Rail. Change three dimensions at once, rebuild, and report the new mass with no errors in the tree.",
+   "skills": [
+    { "name": "Change a value and rebuild without errors", "what": "Tests your design intent. Sketches that are fully defined survive the change.", "exam": "CSWP", "lessons": "YK:F YD:R WV:V TK:T OP:T LR:T" },
+    { "name": "Edit a sketch or feature already in the tree", "what": "Changes the original feature instead of adding a correction after it.", "exam": "CSWP", "lessons": "YD:F OP:T GP:T" },
+    { "name": "Add features to a finished part", "what": "Adds the new geometry from the next drawing and keeps everything else.", "exam": "CSWP", "lessons": "YD:F BR:T OP:T GP:T" }
+   ]
+  },
+  {
+   "id": "molded",
+   "name": "Rib and parting line draft",
+   "exam": "CSWP",
+   "segment": 1,
+   "needs": [
+    "extrude",
+    "holes"
+   ],
+   "icon": "features__rib",
+   "summary": "Features of molded and cast parts.",
+   "check": "Shell a drafted box to 2 mm, add a rib across the inside, then draft both halves from a parting line.",
+   "skills": [
+    { "name": "Rib", "what": "Extends an open sketch to the walls around it as a thin support.", "exam": "CSWP", "lessons": "OP:T", "icon": "features__rib" },
+    { "name": "Draft from a parting line", "what": "Tapers the faces on each side of the line where two mold halves meet.", "exam": "CSWP", "lessons": "OP:T", "icon": "features__draft" }
+   ]
+  },
+  {
+   "id": "direct",
+   "name": "Direct modeling",
+   "exam": "CSWP",
+   "segment": 2,
+   "needs": [
+    "extrude",
+    "holes"
+   ],
+   "icon": "features__move_face",
+   "summary": "Change the faces and bodies of a part without its sketches. Segment 2 leans on these tools.",
+   "check": "Import a STEP file, so there is no feature tree to edit. Move one hole, remove one boss, then copy the body 50 mm to the side.",
+   "skills": [
+    { "name": "Move Face", "what": "Offsets, translates or rotates faces without editing the sketch.", "exam": "CSWP", "lessons": "DM:V DP:T GP:T", "clicks": "move-face-offset move-face-translate", "icon": "features__move_face" },
+    { "name": "Delete Face", "what": "Removes a face and extends the faces around it to close the solid.", "exam": "CSWP", "lessons": "DP:T GP:T", "clicks": "delete-face", "icon": "surfaces__delete_face" },
+    { "name": "Move/Copy Bodies", "what": "Translates, rotates or copies a whole solid body, by distance or by mating its faces.", "exam": "CSWP", "lessons": "BO#insert:V", "icon": "features__move_copy_bodies" },
+    { "name": "Delete/Keep Body", "what": "Removes the bodies you select, or keeps them and removes the rest.", "exam": "CSWP", "lessons": "BO#mold:V", "icon": "features__delete_solid_surface" }
+   ]
+  },
+  {
+   "id": "editpart",
+   "name": "Change an existing part",
+   "exam": "CSWP",
+   "segment": 2,
+   "needs": [
+    "extrude",
+    "holes"
+   ],
+   "icon": "features__suppress",
+   "summary": "Work in the feature tree of a part someone else built.",
+   "check": "Open a part you did not model. Name the feature that makes each face, then move one feature earlier in the tree with no rebuild errors.",
+   "skills": [
+    { "name": "Read the feature tree of an unfamiliar part", "what": "Roll back through the tree to find which feature makes which face.", "exam": "CSWP", "lessons": "DP:T GP:T" },
+    { "name": "Insert a feature earlier in the tree", "what": "Drag the rollback bar up, add the feature, then roll forward. A small change to an early feature can change the whole part.", "exam": "CSWP", "lessons": "PM:V" },
+    { "name": "Reorder features in the tree", "what": "Drag a feature earlier or later. The result can change, and a child cannot move above its parent.", "exam": "CSWP", "lessons": "" }
+   ]
+  },
+  {
+   "id": "multibody",
+   "name": "Multibody parts",
+   "exam": "CSWP",
+   "segment": 2,
+   "needs": [
+    "extrude"
+   ],
+   "icon": "features__combine",
+   "summary": "More than one solid body in a part.",
+   "check": "Make two bodies that overlap, then use Combine three times to find the volume of Add, Subtract and Common.",
+   "skills": [
+    { "name": "Combine (Add, Subtract, Common)", "what": "Joins bodies, cuts one with another, or keeps only the overlap.", "exam": "CSWP", "lessons": "BO:V TK:T MP:V", "clicks": "combine", "icon": "features__combine" },
+    { "name": "Feature scope", "what": "Sets which bodies a feature affects.", "exam": "CSWP", "lessons": "" }
+   ]
+  },
+  {
+   "id": "configs",
+   "name": "Configurations",
+   "exam": "CSWP",
+   "segment": 2,
+   "needs": [
+    "extrude",
+    "dims"
+   ],
+   "icon": "tools__design_table",
+   "summary": "Several versions of a part in one file.",
+   "check": "Make three sizes of one part. Suppress a feature in the smallest, then report the mass of each.",
+   "skills": [
+    { "name": "Switch between configurations", "what": "Double-click a name in the ConfigurationManager.", "exam": "CSWP", "lessons": "SP:F AS:R FB#fold:R EQ:T BR:T OP:T" },
+    { "name": "Add a configuration to an existing part", "what": "Creates a new version from the active one.", "exam": "CSWP", "lessons": "SP:F EQ:T BR:T OP:T" },
+    { "name": "Set a dimension for one configuration", "what": "Choose This Configuration or All Configurations before you accept the value.", "exam": "CSWP", "lessons": "SP:F WV:V EQ:T BR:T OP:T" },
+    { "name": "Suppress a feature in one configuration", "what": "Turns a feature off in one version and leaves it on in the others.", "exam": "CSWP", "lessons": "BR:T", "icon": "features__suppress" },
+    { "name": "Design Table (Excel)", "what": "A spreadsheet with one row for each configuration and one column for each parameter.", "exam": "CSWP", "lessons": "", "icon": "tools__design_table" },
+    { "name": "Mass of each configuration", "what": "Activate the configuration, rebuild, then read Mass Properties.", "exam": "CSWP", "lessons": "EQ:T BR:T", "icon": "tools__mass_properties" }
+   ]
+  },
+  {
+   "id": "components",
+   "name": "Manage components",
+   "exam": "CSWP",
+   "segment": 3,
+   "needs": [
+    "assembly"
+   ],
+   "icon": "assembly__new_assembly",
+   "summary": "Replace parts and work with subassemblies.",
+   "check": "Replace one part with a revised version and repair any mates that lost a reference. Then insert a subassembly that moves and drag it, first rigid and then flexible.",
+   "skills": [
+    { "name": "Insert a subassembly", "what": "Inserts an assembly as one component, so its parts and mates come in together.", "exam": "CSWP", "lessons": "UJ#place:F" },
+    { "name": "Rigid and flexible subassemblies", "what": "A rigid subassembly moves as one solid component. Set it to Flexible when its own parts must move in the main assembly.", "exam": "CSWP", "lessons": "UJ#flex:F AD:V", "icon": "assembly__flexible_or_rigid" },
+    { "name": "Replace a component", "what": "Swaps a part for another file and keeps its mates where the references match.", "exam": "CSWP", "lessons": "RP:V LR:T", "icon": "assembly__replace_components" },
+    { "name": "Choose a component configuration", "what": "Sets which version of a part the assembly shows.", "exam": "CSWP", "lessons": "AS:F" },
+    { "name": "Pack and Go", "what": "Copies an assembly with every file it references.", "exam": "CSWP", "lessons": "AS:F VA:R CD:T" }
+   ]
+  },
+  {
+   "id": "advmates",
+   "name": "Advanced and mechanical mates",
+   "exam": "CSWP",
+   "segment": 3,
+   "needs": [
+    "mates"
+   ],
+   "icon": "mates__width",
+   "summary": "Mates that center, limit or drive motion.",
+   "check": "Center a tab in a slot with Width, set a gear mate to a 2:1 ratio, then move a pin along a curved groove with a path mate.",
+   "skills": [
+    { "name": "Width", "what": "Centers a tab between two faces.", "exam": "CSWP", "lessons": "VA:F RM:T MT#width:V", "icon": "mates__width" },
+    { "name": "Slot, set by percent along the slot", "what": "Holds a pin in a slot, free or at a set position.", "exam": "CSWP", "lessons": "CD:T RM:T", "icon": "mates__slot" },
+    { "name": "Gear", "what": "Links the rotation of two gears by a ratio. Select the pitch circles, not the tips of the teeth.", "exam": "CSWP", "lessons": "GT#mate:F MT#gear:V GQ:T", "icon": "mates__gear" },
+    { "name": "Path mate", "what": "Holds a point on a part to a curve, so the part travels along it.", "exam": "CSWP", "lessons": "", "icon": "mates__path_mate" },
+    { "name": "Screw", "what": "Links rotation to travel by the pitch.", "exam": "CSWP", "lessons": "AS:F BC#screw:F MT#screw:V", "icon": "mates__screw" },
+    { "name": "Limit distance and limit angle", "what": "Allows motion between a minimum and a maximum value.", "exam": "CSWP", "lessons": "", "icon": "mates__limit_distance" },
+    { "name": "Change a mate to move the assembly to a new position", "what": "Edit the distance or angle value, rebuild, then measure again.", "exam": "CSWP", "lessons": "VA:F CD:T CH:T RM:T", "icon": "mates__angle" }
+   ]
+  },
+  {
+   "id": "motion",
+   "name": "Motion and fit",
+   "exam": "CSWP",
+   "segment": 3,
+   "needs": [
+    "mates"
+   ],
+   "icon": "assembly__interference_detection",
+   "summary": "Find where the parts interfere.",
+   "check": "Drag an arm until it stops against another part, then measure the angle at contact.",
+   "skills": [
+    { "name": "Drag a part to test its remaining freedom", "what": "Shows a missing mate or an extra one before you measure.", "exam": "CSWP", "lessons": "AS:F CD:T", "clicks": "skeleton-test" },
+    { "name": "Collision Detection", "what": "In Move Component. Turn on Stop at collision to find the limit of travel.", "exam": "CSWP", "lessons": "RM:T", "icon": "assembly__move_component" },
+    { "name": "Interference Detection", "what": "Calculates the volume where parts overlap in the current position.", "exam": "CSWP", "lessons": "RM:T", "icon": "assembly__interference_detection" }
+   ]
+  },
+  {
+   "id": "csys",
+   "name": "Coordinate system and center of mass",
+   "exam": "CSWP",
+   "segment": 3,
+   "needs": [
+    "mass",
+    "mates"
+   ],
+   "icon": "reference_geometry__coordinate_system",
+   "summary": "Report the center of mass from the origin the exam names.",
+   "check": "Create a coordinate system on a corner of an assembly, then report the center of mass from it.",
+   "skills": [
+    { "name": "Center of mass of an assembly", "what": "Read X, Y and Z in Mass Properties after every part has its material.", "exam": "CSWP", "lessons": "VA:R CD:T CH:T LR:T", "icon": "tools__mass_properties" },
+    { "name": "Override the mass and center of mass of a part", "what": "Enter the values the exam gives with Override Mass Properties, for a part you do not model in full.", "exam": "CSWP", "lessons": "", "icon": "tools__mass_properties", "clicks": "mass-override" },
+    { "name": "Create a coordinate system", "what": "Set the origin at a vertex, then set two axes from edges.", "exam": "CSWP", "lessons": "", "icon": "reference_geometry__coordinate_system", "clicks": "coordinate-system" },
+    { "name": "Center of mass from a coordinate system", "what": "Choose it in Mass Properties under Report coordinate values relative to.", "exam": "CSWP", "lessons": "", "icon": "tools__mass_properties", "clicks": "center-of-mass-corner" }
+   ]
+  },
+  {
+   "id": "other",
+   "name": "In-context design and assembly tools",
+   "exam": "CSWP",
+   "segment": 4,
+   "needs": [
+    "components"
+   ],
+   "icon": "assembly__linear_component_pattern",
+   "summary": "On the exam list, outside the three main problem types.",
+   "check": "Pattern a bolt around a hole circle in an assembly, then design a cover that references the edges of the part below it.",
+   "skills": [
+    { "name": "Layout sketches and blocks in an assembly", "what": "A sketch in the assembly that sets where parts go.", "exam": "CSWP", "lessons": "LB:V LR:T", "clicks": "skeleton-mates" },
+    { "name": "Top-down assembly design", "what": "Models a part inside the assembly from the geometry around it.", "exam": "CSWP", "lessons": "FB#newpart:F BC#newpart:F TD:V", "clicks": "skeleton-tube" },
+    { "name": "Make Part Flexible", "what": "Lets one part change shape in an assembly, such as a boot that follows a shock, while its own file stays the same. An extra, not named in the exam topics.", "exam": "CSWP", "lessons": "FB#flexible:F", "icon": "assembly__flexible_or_rigid" },
+    { "name": "Component patterns", "what": "Repeats a component in a line, in a circle or along a chain.", "exam": "CSWP", "lessons": "CP:T", "icon": "assembly__linear_component_pattern" },
+    { "name": "External references: list and break", "what": "Finds which parts depend on others, and cuts the link when you need to.", "exam": "CSWP", "lessons": "" },
+    { "name": "Assembly features", "what": "A cut or hole made in the assembly. The part files do not change.", "exam": "CSWP", "lessons": "" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Side quests, SolidWorks for Everybody</title>
+<meta name="claude:search" content="Optional SOLIDWORKS practice projects. Pick a side quest, read its drawings, download the files, build it step by step and check each answer. Also called practice problems or modeling challenges.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,300..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1E2329;--ink2:#545D69;--rule:#D9DDE3;--acc:#3F5F7F;--teal:#0B4F49;--tealf:#DDF1EF;--good:#107C41;--goodf:#E4F4EA;--bad:#B3261E}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 "Roboto Flex",system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid #2F6FD6;outline-offset:2px}h1:focus{outline:0}
+.in{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{padding:10px 0 24px;border-bottom:1px solid var(--rule)}.top a{display:inline-flex;align-items:center;min-height:44px;color:#3F5F7F;font-weight:650;text-decoration:none}.top a:hover{text-decoration:underline}.top p{max-width:680px;margin-top:8px}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;font-weight:760;font-stretch:86%}
+h2{font-size:23px;line-height:1.15;font-weight:730;font-stretch:90%}h3{font-size:16px;font-weight:700;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:8px;border:1.5px solid var(--teal);background:#fff;color:var(--teal);font-weight:650;text-decoration:none}
+.btn.main{background:var(--teal);color:#fff}.btn.done{background:var(--goodf);border-color:var(--good);color:var(--good)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.step{padding:30px 0;border-bottom:1px solid var(--rule)}.step>p{max-width:720px;margin-top:8px}
+figure{margin:14px 0 0}figure a{display:block}figure img{display:block;max-width:100%;height:auto;margin:auto}
+.dw{border:1.5px solid var(--rule);border-radius:10px;overflow:hidden}.dw figcaption{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:8px 14px;border-bottom:1px solid var(--rule);font-weight:650}.dw figcaption .btn{padding:6px 14px}
+.dw a.pic{padding:8px}.dw img{max-height:86vh;width:auto}
+.im{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:14px;align-items:start}.im a{display:block;border:1px solid var(--rule);border-radius:10px;overflow:hidden}.im img{display:block;width:100%;height:300px;object-fit:contain}
+.q{background:var(--tealf);border-radius:10px;padding:14px 16px;margin-top:12px;max-width:720px}.q.y{background:var(--goodf)}
+.q label,.q legend{font-weight:650;padding:0}.q form{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}.q fieldset{border:0;padding:0;margin:0;width:100%}
+input[type=text]{width:150px;min-height:44px;font:inherit;font-size:18px;border:1.5px solid #6F7A87;border-radius:8px;padding:6px 10px;background:#fff;color:inherit}
+.opt{display:flex;gap:10px;align-items:center;min-height:40px;font-weight:450!important;cursor:pointer}.opt input{width:20px;height:20px;accent-color:var(--teal);flex:none}
+.msg{font-size:15px;margin-top:6px;white-space:pre-line}.msg.n{color:var(--bad)}.msg.g{color:#0B5F31;font-weight:650}
+.link{border:0;background:none;padding:0 6px;min-height:44px;text-decoration:underline;color:var(--teal)}
+.tm{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:14px}.tm b{font-size:26px;font-variant-numeric:tabular-nums;min-width:92px}.tm span{color:var(--ink2);font-size:15px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;padding-block:28px}.card{display:block;text-align:left;border:1.5px solid #4E9C94;border-radius:10px;background:#fff;padding:14px 16px}.card:hover{background:var(--tealf)}.card b{display:block;font-size:18px}.card span{display:block;font-size:15px;color:var(--ink2)}.card .ok{color:#0B5F31;font-weight:650}
+.end{padding:28px 0 20px}footer{font-size:14px;color:var(--ink2);padding:12px 0 36px}
+.im a.tall img{height:auto;max-height:none;width:min(100%,640px);margin:auto}
+@media(max-width:560px){.in{padding-inline:16px}.im img{height:auto;max-height:60vh}}
+.vals{border-collapse:collapse;width:100%;max-width:420px;font-variant-numeric:tabular-nums}.vals th,.vals td{text-align:left;padding:6px 4px;border-top:1px solid #00000018}.vals td{text-align:right;font-weight:650;white-space:nowrap}.vals small{display:block;font-weight:450;font-size:14px;line-height:1.3;color:var(--ink2)}.ref{font-size:15px;margin-top:8px}.vals~form{margin-top:12px}
+</style></head><body><div id="app"></div>
+<script>
+{
+/*DATA*/
+const app=document.getElementById('app'),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const KEY='cswp-quests-1',SITE='cswp-draft-1';
+// ok: answers found, key quest.step.question. tm: best time in ms and running start, key quest.step
+// pk: for a question with an item bank, the version in use and whether it is answered
+let D={ok:{},tm:{},run:{},pk:{}};try{D=Object.assign(D,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+const site=()=>{try{return JSON.parse(localStorage.getItem(SITE)||'{}')}catch(e){return{}}},isDone=id=>!!(site().done||{})[id];
+const mark=(id,on)=>{const s=site();s.done=s.done||{};if(on)s.done[id]=1;else delete s.done[id];try{localStorage.setItem(SITE,JSON.stringify(s))}catch(e){}};
+const hms=ms=>{let s=Math.floor(ms/1e3);const h=Math.floor(s/3600),m=Math.floor(s%3600/60);return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s%60).padStart(2,'0')};
+// "3,505" can mean 3.505 or 3505, so read both ways
+const read=t=>{t=t.trim().replace(/−/g,'-').replace(/\s*[a-z°%][a-z²³°%]*\.?$/i,'').replace(/\s/g,'');const o=[];if(/^-?(\d+\.?\d*|\.\d+)$/.test(t))o.push(+t);if(/^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(t))o.push(+t.replace(/,/g,''));if(/^-?\d*,\d+$/.test(t))o.push(+t.replace(',','.'));return o};
+let cur=null,timer=0;const keys=o=>o.s.flatMap((s,i)=>(s.q||[]).map((_,j)=>o.id+'.'+i+'.'+j));
+const found=o=>keys(o).filter(k=>D.ok[k]).length;
+function list(){cur=null;clearInterval(timer);document.title='Side quests, SolidWorks for Everybody';app.innerHTML='<div class="top"><div class="in"><a href="../index.html#roadmap">Back to the roadmap</a><h1 tabindex="-1">Side quests</h1><p>Optional practice with skills from the core lessons. Read the drawings, build the parts and check each answer.</p></div></div><main class="in"><div class="list">'+QUESTS.map(o=>{const n=keys(o).length;return'<button class="card" data-quest="'+o.id+'"><b>'+o.name+'</b><span>'+o.intro+'</span><span class="'+(isDone(o.id)?'ok':'')+'">'+(isDone(o.id)?'Done':n?found(o)+' of '+n+' answers found':'Timed practice')+'</span></button>'}).join('')+'</div></main>';scrollTo(0,0)}
+const deal=(q,k)=>{const n=q.bank.length,o=D.pk[k];let i=Math.floor(Math.random()*n);if(o&&n>1&&i===o.i)i=(i+1)%n;D.pk[k]={i};save()};
+// a bank question with the values of the version in use
+const live=(q,k)=>{if(!q.bank)return q;if(!D.pk[k]||!q.bank[D.pk[k].i])deal(q,k);return Object.assign({},q,q.bank[D.pk[k].i])};
+const deg=(q,c)=>(q.deg||[]).includes(c)?'°':' mm';
+// a question whose versions differ in shape shows only the drawings of the version in use
+const fig=d=>'<figure class="dw"><figcaption><span>'+d.n+'</span><a class="btn" href="'+F+(d.pdf||d.img).slice(6)+'" target="_blank" rel="noopener">'+(d.pdf?'Open the PDF':'Open full size')+'</a></figcaption><a class="pic" href="'+F+d.img.slice(6)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+F+d.img.slice(6)+'" width="'+d.w+'" height="'+d.h+'" alt="'+esc(d.alt)+'"></a></figure>';
+const plans=q=>q.shape?[q.s.replace('-Draft',''),...(/Draft/.test(q.s)?[q.s]:[])].map(n=>fig(cur.sheets[n])).join(''):'';
+const vals=(q,k)=>q.bank?'<table class="vals"><tbody>'+(q.shape?'<tr><th scope="row">Arms</th><td>'+q.s[0]+'</td></tr><tr><th scope="row">Bore</th><td>'+q.s.split('-')[1].toLowerCase()+'</td></tr>':'')+q.cols.map((c,i)=>'<tr><th scope="row">'+c+(q.names?'<small>'+q.names[c]+'</small>':'')+'</th><td>'+q.v[i]+deg(q,c)+'</td></tr>').join('')+'<tr><th scope="row">Material</th><td>'+q.m+'</td></tr></tbody></table>'+(q.x?'<p class="ref">Overall size, for reference: X = '+q.x[0]+' mm, Y = '+q.x[1]+' mm, Z = '+q.x[2]+' mm.</p>':'')+(q.shape?'<p class="ref"><a href="'+q.view+'?q='+(q.c==='Q1'?'Q1':q.s)+'" target="_blank" rel="noopener">Rotate and section the part in 3D</a></p>':'')+'<p class="ref"><a href="'+q.chk+'?c='+q.c+'" target="_blank" rel="noopener">STEP Check for '+q.c+'</a> compares your exported part with the reference part.'+(q.bank.length>1?' <button type="button" class="link" data-deal>Get new values</button>':'')+'</p>':'';
+const ans=(q0,k)=>{const q=live(q0,k),y=q0.bank?D.pk[k].ok:D.ok[k];return '<div data-live>'+plans(q)+'<div class="q'+(y?' y':'')+'" data-k="'+k+'">'+vals(q,k)+'<form>'+(q.o?'<fieldset><legend>'+q.t+'</legend>'+q.o.map((x,i)=>'<label class="opt"><input type="radio" name="'+k+'" value="'+i+'"'+(y&&i===q.c?' checked':'')+'>'+x+'</label>').join('')+'</fieldset>':'<label for="'+k+'" style="width:100%">'+q.t+'</label><input type="text" inputmode="text" autocomplete="off" id="'+k+'" value="'+(y?esc(q.a):'')+'"><span>'+q.u+'</span>')+'<button class="btn">Check</button><button type="button" class="link" data-show>Show the answer</button></form><p class="msg'+(y?' g':'')+'" role="status">'+(y?'Correct.':'')+'</p></div></div>'};
+const F='files/';
+function open(id){const o=QUESTS.find(x=>x.id===id);cur=o;clearInterval(timer);document.title=o.name+', side quest';
+ app.innerHTML='<div class="top"><div class="in"><a href="#" data-list>All side quests</a><h1 tabindex="-1">'+o.name+'</h1><p>'+o.intro+' Units: '+o.units+'.</p></div></div><main class="in">'+o.s.map((s,i)=>'<section class="step"><h2>'+(i+1)+'. '+s.h+'</h2>'+s.p.map(p=>'<p>'+p+'</p>').join('')
+ +(s.files||s.links?'<div class="row">'+(s.files||[]).map(f=>'<a class="btn main" href="'+F+encodeURI(f[1].slice(6))+'" download>Download '+f[0]+'</a>').join('')+(s.links||[]).map(l=>'<a class="btn" href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>').join('')+'</div>':'')
+ +(s.timer?'<div class="tm" data-tm="'+o.id+'.'+i+'"></div>':'')
+ +(s.dw||[]).map(fig).join('')
+ +(s.img?'<div class="im">'+s.img.map(m=>'<a'+(m[3]>1400?' class="tall"':'')+' href="'+F+m[0].slice(6)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+F+m[0].slice(6)+'" width="'+m[2]+'" height="'+m[3]+'" alt="'+esc(m[1])+'"></a>').join('')+'</div>':'')
+ +(s.q?'<h3>'+(s.q[0].shape?'Your drawing and values':s.q[0].bank?'Your values':'Check your work')+'</h3>'+s.q.map((q,j)=>ans(q,o.id+'.'+i+'.'+j)).join(''):'')+'</section>').join('')+'<div class="end"><p id="sum" role="status"></p><div class="row"><button class="btn" id="done"></button><a class="btn" href="../index.html#roadmap">Back to the roadmap</a></div></div><footer>Independent course by Marty Jacobson. Not affiliated with or endorsed by Dassault Systèmes. SOLIDWORKS, CSWA and CSWP belong to Dassault Systèmes.</footer></main>';
+ scrollTo(0,0);sum();clock();timer=setInterval(clock,500)}
+function sum(){const o=cur,n=keys(o).length,f=found(o),d=isDone(o.id),b=document.getElementById('done');document.getElementById('sum').textContent=n?f+' of '+n+' answers found.'+(f===n?' This quest is complete.':''):'';b.textContent=d?'Done':'Mark as done';b.className='btn'+(d?' done':'');b.setAttribute('aria-pressed',d)}
+function clock(){document.querySelectorAll('[data-tm]').forEach(e=>{const k=e.dataset.tm,r=D.run[k],b=D.tm[k],st=r?'run':'stop'+(b||'');if(e.dataset.st!==st){e.dataset.st=st;e.innerHTML='<b></b><button class="btn'+(r?' main':'')+'" data-go="'+k+'">'+(r?'Stop the clock':'Start the clock')+'</button><span>'+(b?'Best time '+hms(b):'')+'</span>'}e.querySelector('b').textContent=hms(r?Date.now()-r:0)})}
+const right=(k,q,box)=>{D.ok[k]=1;if(D.pk[k])D.pk[k].ok=1;save();box.classList.add('y');if(found(cur)===keys(cur).length)mark(cur.id,1);sum()};
+document.addEventListener('submit',e=>{e.preventDefault();const box=e.target.closest('.q'),k=box.dataset.k,[,i,j]=k.split('.'),q=live(cur.s[i].q[j],k),m=box.querySelector('.msg');let ok;
+ if(q.o){const c=box.querySelector('input:checked');if(!c){m.className='msg n';m.textContent='Select an answer first.';return}ok=+c.value===q.c}
+ else{const v=read(box.querySelector('input').value);if(!v.length){m.className='msg n';m.textContent='Enter a number, such as 12.34.';return}ok=v.some(x=>x>=q.r[0]-1e-9&&x<=q.r[1]+1e-9)}
+ if(ok){m.className='msg g';m.textContent='Correct.';right(k,q,box)}else{m.className='msg n';m.textContent='Not correct yet. '+(q.fb||(q.o?'':'Check the units, the material and every dimension on the drawing.'))}});
+document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let t;
+ if(t=q('[data-quest]')){location.hash=t.dataset.quest}
+ else if(q('[data-list]')){e.preventDefault();history.replaceState(null,'','#all');list()}
+ else if(t=q('[data-show]')){const b=t.closest('.q'),[,i,j]=b.dataset.k.split('.'),x=live(cur.s[i].q[j],b.dataset.k),m=b.querySelector('.msg');m.className='msg';m.textContent='Answer: '+(x.o?x.o[x.c]:x.a+' '+x.u).trim()+'. '+(x.fb||'')}
+ else if(t=q('[data-deal]')){const b=t.closest('.q'),k=b.dataset.k,[,i,j]=k.split('.');deal(cur.s[i].q[j],k);b.parentNode.outerHTML=ans(cur.s[i].q[j],k);document.querySelector('[data-k="'+k+'"] [data-deal]').focus()}
+ else if(t=q('[data-go]')){const k=t.dataset.go;if(D.run[k]){const v=Date.now()-D.run[k];delete D.run[k];if(!D.tm[k]||v<D.tm[k])D.tm[k]=v}else D.run[k]=Date.now();save();clock();document.querySelector('[data-go="'+k+'"]').focus()}
+ else if(q('#done')){mark(cur.id,!isDone(cur.id));sum()}});
+const go=()=>{const id=location.hash.slice(1);QUESTS.some(o=>o.id===id)?open(id):list();const h=document.querySelector('h1');h&&h.focus({preventScroll:true})};
+addEventListener('hashchange',go);go();
+}
+</script></body></html>

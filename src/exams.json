@@ -1,0 +1,2082 @@
+{
+ "alt": {
+  "tank": "Engineering drawing of an ABS plastic tank, ANSI C sheet at scale 1.5 to 1, dimensions in millimeters, third angle projection. The tank is a round body made of two drafted halves that meet at a sharp parting line of diameter 75. Two round ports of diameter 15 stick out sideways on opposite sides: the inlet on the left, 15 below the top face, and the outlet on the right, 15 above the bottom face. Both port axes lie in one plane through the tank axis. The main view is full section A-A through that plane. It shows the hollow tank with wall thickness A, open at both port ends. Variable letters: A is the wall thickness, shown across the top wall and held throughout. B is the top draft angle, measured at the parting line from a vertical reference line to the upper side wall. The lower side wall has a fixed 7 degree draft, also measured at the parting line. C is the length of each port, measured from the tank axis to the port end face. D is the height of the top face above the parting line, and E is the depth of the bottom face below it. The top and bottom edges have 2X R10 fillets, and the two port junctions have 2X R3 fillets. The top view shows the 75 diameter circle, both ports, and the cutting plane A-A through the port axes. An isometric view shows the shaded tank. Notes: interpret per ASME Y14.5-2018. Material ABS. The vertical centerline is the tank axis. Wall thickness A throughout, both port ends open. Values of A to E are given in each question. Views are drawn at the base values, proportions change with the values, do not scale the drawing. Title block: Tank, ME1670 A1, drawn by M. Jacobson, December 2026, scale 1.5 to 1, tolerances unless otherwise specified linear plus or minus 0.1 millimeter and angular plus or minus 0.5 degree.",
+  "tank-fittings": "Engineering drawing of an ABS plastic tank, ANSI C sheet at scale 1.5 to 1, dimensions in millimeters, third angle projection. The tank is a round body made of two drafted halves that meet at a sharp parting line of diameter 75. Two round ports of diameter 15 stick out sideways on opposite sides: the inlet on the left, 15 below the top face, and the outlet on the right, 15 above the bottom face. Both port axes lie in one plane through the tank axis. The main view is full section A-A through that plane. It shows the hollow tank with wall thickness A, open at both port ends. Variable letters: A is the wall thickness, shown across the top wall and held throughout. B is the top draft angle, measured at the parting line from a vertical reference line to the upper side wall. The lower side wall has a fixed 7 degree draft, also measured at the parting line. C is the length of each port, measured from the tank axis to the port end face. D is the height of the top face above the parting line, and E is the depth of the bottom face below it. The top and bottom edges have 2X R10 fillets, and the two port junctions have 2X R3 fillets. The top view shows the 75 diameter circle, both ports, and the cutting plane A-A through the port axes, with the fittings removed. An isometric view shows the shaded tank with the fittings. A McMaster-Carr 5350K32 barbed hose fitting is threaded into each port with its hex seated on the port end, called out as 2X 1/4-18 NPT. The section shows each fitting with gold hatching at the opposite angle, with its threads cut into the port wall, and the isometric shows the fittings in brass. The fittings are shown for reference only and are not part of the tank. Notes: interpret per ASME Y14.5-2018. Material ABS. The vertical centerline is the tank axis. Wall thickness A throughout, both port ends open. Values of A to E are given in each question. Views are drawn at the base values, proportions change with the values, do not scale the drawing. Title block: Tank with fittings, ME1670 A1, drawn by M. Jacobson, December 2026, scale 1.5 to 1, tolerances unless otherwise specified linear plus or minus 0.1 millimeter and angular plus or minus 0.5 degree.",
+  "bearing-cage": "Engineering drawing of a stainless steel bearing cage, ANSI B sheet at scale 3 to 1, dimensions in millimeters, third angle projection. The cage is a thin flat ring, the band, with C ball pockets spaced evenly around it. Each pocket is a spherical shell, trimmed to the width of the band, so it looks like a short curved ring standing up on both faces of the band. The front view looks along the axis and shows the band as two concentric circles with nine pockets drawn at the base values, one on the vertical centerline. A centerline circle through the pocket centers carries the callout C X EQUALLY SPACED ON diameter B plus 2. A vertical cutting plane through the axis and the top pocket is labeled D. Section D-D, to the right, shows the cage on edge: the top pocket cut through its center and the band cut at the bottom, with the inside diameter B and the outside diameter B plus 4 dimensioned between the band edges, and the band thickness 1 at the bottom. Detail E, at scale 6 to 1, enlarges the cut pocket: two curved wall pieces on either side of the band plane, with spherical diameter A on the inside and spherical diameter A plus 2 on the outside, both centered on the pocket center on the band midplane. Thin dashed arcs carry the two spheres on above the band. An isometric view shows the shaded cage. Notes: interpret per ASME Y14.5-2018. Material chrome stainless steel. All pockets are identical, centered on the band midplane, and trimmed to the band, diameter B to diameter B plus 4. Values of A to C are given in each question. Views are drawn at the base values, proportions change with the values, do not scale the drawing. Title block: Bearing Cage, ME1670 A2, drawn by M. Jacobson, December 2026, scale 3 to 1, dimensions in millimeters, tolerances unless otherwise specified linear plus or minus 0.1 and angular plus or minus 0.5 degree.",
+  "hex-key": "Engineering drawing of a stainless steel hex key, ANSI B sheet at scale 3 to 1, dimensions in inches, third angle projection. The key is an L shape bent from hexagonal bar: a long vertical leg, a 90 degree bend, and a short leg running to the right from the top. Variable letters: B runs from the bottom end of the long leg up to the top, outside face of the short leg, so it is the overall height. C runs from the right end of the short leg to the left, outside face of the long leg, so it is the overall width. The inside bend radius, R A, equals the hex size A and is marked on the inside arc. A flat of the hexagon faces the inside of the bend and another faces the outside, so the front view shows three lines along each leg: the two flats and the corner edge between them. The right view shows the end of the short leg as a hexagon with corners pointing left and right and flats on top and bottom, circled as Detail D. Detail D, at scale 10 to 1, shows the regular hexagon with A measured vertically across the flats, and the long leg running down below it. An isometric view shows the shaded key. Notes: interpret per ASME Y14.5-2018. Material stainless steel (ferritic). The cross section is a regular hexagon, A across the flats, constant through the bend. Values of A to C are given in each question. Views are drawn at the base values, proportions change with the values, do not scale the drawing. Title block: Hex Key, ME1670 A1, drawn by M. Jacobson, December 2026, scale 3 to 1, dimensions in inches, tolerances unless otherwise specified linear plus or minus .005 inch and angular plus or minus 0.5 degree.",
+  "brake-rotor-1": "Sheet 1 of 3. Engineering drawing of a vented brake rotor in gray cast iron, ANSI D, scale 1 to 1, millimeters, third angle projection. Front view of the outboard face: 5X diameter 12.6 lug holes on a diameter 114.3 bolt circle, 5X 72 degrees apart, one on the vertical centerline. Six straight grooves are centered on a diameter 240 circle, 6X 60 degrees apart, the left one centered on the horizontal centerline and turned 45 degrees from it. Section E-E on the vertical centerline: friction plates 2X T thick, vent gap 9, overall height 47, mounting face 8 thick, diameters 64.1 bore, 156 hat at the outboard plate, 138 hollow at the underside of the outboard plate, 172 inside the inboard plate, and D outside. Cutting plane F-F runs through the middle of the vent gap and is shown on sheet 2. Detail G, 2 to 1: a groove 42 long and 2 wide with full radius ends, 12X. Section H-H, 3 to 1: the grooves are 1.5 deep and lie directly opposite each other on the two faces. Detail J, 2 to 1: the outside and inside hat walls each have 5 degrees of draft. Configuration table: A, D 282, T 7, N 18, no drilled holes. B, D 293, T 8, N 20, no drilled holes. C, D 282, T 7, N 12, drilled holes. Notes: interpret per ASME Y14.5-2018, material gray cast iron, views show configuration C with its drilled holes on sheet 3 only. Tolerances unless otherwise specified: linear plus or minus 0.1, angular plus or minus 0.5 degree. Drawn by M. Jacobson, December 2026.",
+  "brake-rotor-2": "Sheet 2 of 3, the vanes. Section F-F, cut through the middle of the vent gap and seen from the outboard side, shows N long and N short radial vanes standing on the inboard plate, one long vane on the vertical centerline. Long vanes repeat N X 360 degrees over N, and a short vane is 180 degrees over N from a long vane. Vane end radius centers lie on three dimensioned circles: diameter 182 for the inner end of a long vane, diameter 224 for the inner end of a short vane, and diameter D minus 10 for the outer ends of both. The ends are full radii, 4N X R. Section K-K, 4 to 1, cuts across a long vane: 2N X 5 wide, with R1 fillets where it meets the inboard plate and none at the outboard plate. A shaded cutaway shows the vanes between the plates.",
+  "brake-rotor-3": "Sheet 3 of 3, the drilled holes, configuration C only. Front view: 24X diameter 6 holes that alternate between a diameter 236 circle and a diameter 264 circle, 24X 15 degrees apart. The first hole, on the 236 circle, is 7.5 degrees below the horizontal centerline on the left. Offset Section L-L, 3 to 1, passes through one hole on each circle and shows both going through both plates, with a vane between them. A shaded view shows configuration C.",
+  "screw-bit": "Drawing of a stainless steel hex screw bit in millimeters. Overall length 17.00. The shank is a regular hexagon 6.00 across the flats. The tip is a regular hexagon 4.00 across the flats and 4.00 long. The R4.50 profile and the 2X R1.00 radii start 4.00 from the tip end and blend the tip into the shank. The tip end has a 45 degree by 0.50 chamfer and the shank end a 45 degree by 1.00 chamfer, both measured from the corners of the hexagon. A shaded isometric view shows the part."
+ },
+ "exams": [
+  {
+   "id": "screw-bit",
+   "name": "Screw Bit",
+   "pic": "q-screw-bit",
+   "minutes": 20,
+   "units": "MMGS",
+   "intro": "Model a hex bit with revolved cuts at both ends, then change its length.",
+   "check": [
+    [
+     "Screw Bit solution, step by step",
+     "a1/screw-bit/"
+    ]
+   ],
+   "letters": [
+    "Overall length (mm)"
+   ],
+   "q": [
+    {
+     "t": "Model the screw bit from the drawing. Report the mass.",
+     "d": [
+      "screw-bit"
+     ],
+     "pts": 4,
+     "tol": 0.0025,
+     "abs": 0.01,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "17"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.334
+      }
+     ],
+     "fb": "Check that 6.00 and 4.00 are measured across the flats. The chamfers, the R4.50 profile and the R1.00 radii all remove material, so a mass that is too high points to one of them."
+    },
+    {
+     "t": "Change the overall length. Every other dimension stays the same. Report the mass.",
+     "d": [
+      "screw-bit"
+     ],
+     "pts": 6,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "22"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 4.546
+      },
+      {
+       "v": [
+        "25"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 5.275
+      },
+      {
+       "v": [
+        "28"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 6.005
+      },
+      {
+       "v": [
+        "31"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 6.735
+      },
+      {
+       "v": [
+        "34"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 7.464
+      },
+      {
+       "v": [
+        "37"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 8.194
+      },
+      {
+       "v": [
+        "40"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 8.923
+      },
+      {
+       "v": [
+        "43"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 9.653
+      },
+      {
+       "v": [
+        "46"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 10.382
+      }
+     ],
+     "fb": "Only the 6.00 hexagon gets longer. If the tip or the R4.50 profile moved, the length is measured from the wrong end."
+    }
+   ]
+  },
+  {
+   "id": "hex-key",
+   "name": "Hex Key",
+   "pic": "q-hex-key",
+   "minutes": 30,
+   "units": "IPS for dimensions, grams for mass",
+   "intro": "Model a bent hexagonal bar, then change its size, legs and material.",
+   "check": [
+    [
+     "Hex Key solution, step by step",
+     "a1/hex-key/"
+    ]
+   ],
+   "letters": [
+    "A, hexagon across the flats (in)",
+    "B, overall height (in)",
+    "C, overall width (in)"
+   ],
+   "q": [
+    {
+     "t": "Model the hex key with the values below. Report the mass in grams.",
+     "d": [
+      "hex-key"
+     ],
+     "pts": 2,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "0.125",
+        "2.00",
+        "0.750"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 4.401
+      }
+     ],
+     "fb": "Check the material and its density, and that A is measured across the flats. Compare your hexagon with Detail D: a flat faces the inside of the bend. B and C run to the outside faces, and the inside bend radius is A."
+    },
+    {
+     "t": "Start from your question 1 model. Change the values and rebuild. Report the mass in grams.",
+     "d": [
+      "hex-key"
+     ],
+     "pts": 4,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "0.100",
+        "2.50",
+        "0.625"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.2772
+      },
+      {
+       "v": [
+        "0.145",
+        "2.00",
+        "0.500"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 5.2637
+      },
+      {
+       "v": [
+        "0.100",
+        "2.50",
+        "0.750"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.4156
+      },
+      {
+       "v": [
+        "0.115",
+        "2.00",
+        "0.750"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.7491
+      },
+      {
+       "v": [
+        "0.105",
+        "2.25",
+        "0.625"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.298
+      },
+      {
+       "v": [
+        "0.110",
+        "2.25",
+        "0.750"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.776
+      },
+      {
+       "v": [
+        "0.165",
+        "1.50",
+        "1.000"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 6.7168
+      },
+      {
+       "v": [
+        "0.170",
+        "1.50",
+        "0.625"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 5.9041
+      },
+      {
+       "v": [
+        "0.155",
+        "1.50",
+        "0.750"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 5.3061
+      },
+      {
+       "v": [
+        "0.175",
+        "3.00",
+        "0.625"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 11.3136
+      },
+      {
+       "v": [
+        "0.090",
+        "2.00",
+        "1.000"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 2.5572
+      },
+      {
+       "v": [
+        "0.130",
+        "2.75",
+        "0.500"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 5.6801
+      },
+      {
+       "v": [
+        "0.105",
+        "3.00",
+        "1.000"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 4.671
+      },
+      {
+       "v": [
+        "0.175",
+        "2.75",
+        "0.875"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 11.3136
+      },
+      {
+       "v": [
+        "0.130",
+        "1.50",
+        "0.750"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.8094
+      },
+      {
+       "v": [
+        "0.115",
+        "2.25",
+        "0.875"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 4.2981
+      },
+      {
+       "v": [
+        "0.170",
+        "2.50",
+        "0.750"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 9.503
+      },
+      {
+       "v": [
+        "0.105",
+        "2.00",
+        "0.500"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 2.8404
+      },
+      {
+       "v": [
+        "0.115",
+        "2.25",
+        "0.500"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.7491
+      },
+      {
+       "v": [
+        "0.140",
+        "2.50",
+        "0.500"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 6.0095
+      },
+      {
+       "v": [
+        "0.095",
+        "2.75",
+        "0.875"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 3.4654
+      },
+      {
+       "v": [
+        "0.170",
+        "2.00",
+        "0.750"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 7.9035
+      },
+      {
+       "v": [
+        "0.145",
+        "2.75",
+        "1.000"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 8.1728
+      },
+      {
+       "v": [
+        "0.160",
+        "2.75",
+        "0.875"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 9.5271
+      },
+      {
+       "v": [
+        "0.190",
+        "3.00",
+        "1.000"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 14.7362
+      },
+      {
+       "v": [
+        "0.145",
+        "3.00",
+        "0.500"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 7.591
+      },
+      {
+       "v": [
+        "0.160",
+        "1.50",
+        "0.875"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 5.9849
+      },
+      {
+       "v": [
+        "0.120",
+        "3.00",
+        "0.625"
+       ],
+       "m": "Stainless Steel (ferritic)",
+       "a": 5.4638
+      }
+     ],
+     "fb": "Check that the inside bend radius changed with A, and that a flat of the hexagon still faces the inside of the bend (Detail D)."
+    },
+    {
+     "t": "Change the values and the material, then rebuild. Report the mass in grams.",
+     "d": [
+      "hex-key"
+     ],
+     "pts": 4,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "0.145",
+        "2.75",
+        "0.875"
+       ],
+       "m": "AISI 304",
+       "a": 8.084
+      },
+      {
+       "v": [
+        "0.165",
+        "2.75",
+        "0.500"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 9.0346
+      },
+      {
+       "v": [
+        "0.145",
+        "2.50",
+        "0.500"
+       ],
+       "m": "AISI 304",
+       "a": 6.5921
+      },
+      {
+       "v": [
+        "0.160",
+        "1.50",
+        "0.625"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 5.3103
+      },
+      {
+       "v": [
+        "0.175",
+        "1.50",
+        "0.500"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 5.8421
+      },
+      {
+       "v": [
+        "0.190",
+        "1.50",
+        "0.625"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 7.29
+      },
+      {
+       "v": [
+        "0.140",
+        "2.50",
+        "0.750"
+       ],
+       "m": "Alloy Steel",
+       "a": 6.4679
+      },
+      {
+       "v": [
+        "0.180",
+        "2.00",
+        "1.000"
+       ],
+       "m": "AISI 304",
+       "a": 9.947
+      },
+      {
+       "v": [
+        "0.155",
+        "1.50",
+        "0.625"
+       ],
+       "m": "Alloy Steel",
+       "a": 4.9099
+      },
+      {
+       "v": [
+        "0.160",
+        "3.00",
+        "1.000"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 10.6577
+      },
+      {
+       "v": [
+        "0.105",
+        "1.50",
+        "0.625"
+       ],
+       "m": "AISI 304",
+       "a": 2.4438
+      },
+      {
+       "v": [
+        "0.145",
+        "2.00",
+        "0.750"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 5.883
+      },
+      {
+       "v": [
+        "0.140",
+        "1.75",
+        "1.000"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 5.5022
+      },
+      {
+       "v": [
+        "0.090",
+        "2.75",
+        "0.500"
+       ],
+       "m": "AISI 304",
+       "a": 2.8527
+      },
+      {
+       "v": [
+        "0.120",
+        "1.75",
+        "0.625"
+       ],
+       "m": "Alloy Steel",
+       "a": 3.4268
+      },
+      {
+       "v": [
+        "0.130",
+        "2.75",
+        "0.500"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 5.7165
+      },
+      {
+       "v": [
+        "0.110",
+        "2.25",
+        "0.500"
+       ],
+       "m": "AISI 304",
+       "a": 3.5294
+      },
+      {
+       "v": [
+        "0.170",
+        "2.75",
+        "0.750"
+       ],
+       "m": "Alloy Steel",
+       "a": 10.1707
+      },
+      {
+       "v": [
+        "0.160",
+        "1.50",
+        "0.750"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 5.6668
+      },
+      {
+       "v": [
+        "0.175",
+        "2.50",
+        "0.500"
+       ],
+       "m": "AISI 304",
+       "a": 9.4306
+      },
+      {
+       "v": [
+        "0.185",
+        "3.00",
+        "0.875"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 13.6151
+      },
+      {
+       "v": [
+        "0.095",
+        "2.00",
+        "0.750"
+       ],
+       "m": "Alloy Steel",
+       "a": 2.5581
+      },
+      {
+       "v": [
+        "0.100",
+        "3.00",
+        "0.625"
+       ],
+       "m": "AISI 304",
+       "a": 3.9289
+      },
+      {
+       "v": [
+        "0.170",
+        "2.75",
+        "0.625"
+       ],
+       "m": "Alloy Steel",
+       "a": 9.7759
+      },
+      {
+       "v": [
+        "0.170",
+        "1.75",
+        "0.750"
+       ],
+       "m": "Alloy Steel",
+       "a": 7.0126
+      },
+      {
+       "v": [
+        "0.135",
+        "2.75",
+        "1.000"
+       ],
+       "m": "AISI 304",
+       "a": 7.3001
+      },
+      {
+       "v": [
+        "0.115",
+        "2.75",
+        "1.000"
+       ],
+       "m": "Alloy Steel",
+       "a": 5.1462
+      },
+      {
+       "v": [
+        "0.165",
+        "2.50",
+        "1.000"
+       ],
+       "m": "AISI 4340 Steel, normalized",
+       "a": 9.7928
+      }
+     ],
+     "fb": "Check the material and its density first. Then check that the inside bend radius equals A and that a flat faces the inside of the bend."
+    }
+   ]
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "pic": "q-tank",
+   "minutes": 45,
+   "units": "MMGS",
+   "intro": "Model a molded tank, change its values, then cut threads into its ports with a purchased fitting.",
+   "need": "Question 3 uses the McMaster-Carr 5350K32 hose fitting. Download its SOLIDWORKS or STEP file before you start.",
+   "needUrl": "https://www.mcmaster.com/5350K32/",
+   "check": [
+    [
+     "Tank STEP Check, question 1 values",
+     "step-check/a1-tank/"
+    ],
+    [
+     "Tank solution, step by step",
+     "a1/tank/"
+    ]
+   ],
+   "letters": [
+    "A, wall thickness (mm)",
+    "B, top draft (°)",
+    "C, port length from the axis (mm)",
+    "D, top height (mm)",
+    "E, bottom height (mm)"
+   ],
+   "q": [
+    {
+     "t": "Model the tank with the values below. Leave the ports open, with no fittings. Report the mass.",
+     "d": [
+      "tank"
+     ],
+     "pts": 2,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "2",
+        "12",
+        "50",
+        "40",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 45.37
+      }
+     ],
+     "fb": "Check the material and its density, wall thickness A, both drafts and all four fillets (2X R10 and 2X R3). Shell the tank last and remove both port end faces."
+    },
+    {
+     "t": "Start from your question 1 model. Change the values and rebuild. The ports stay open, with no fittings. Report the mass.",
+     "d": [
+      "tank"
+     ],
+     "pts": 4,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "2.1",
+        "14.75",
+        "50",
+        "42.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 47.47
+      },
+      {
+       "v": [
+        "2.2",
+        "13.25",
+        "50",
+        "45",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 50.9
+      },
+      {
+       "v": [
+        "2.4",
+        "8.25",
+        "50",
+        "50",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 59.4
+      },
+      {
+       "v": [
+        "2",
+        "13",
+        "50",
+        "42.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 45.85
+      },
+      {
+       "v": [
+        "2.6",
+        "9.75",
+        "50",
+        "47.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 62.16
+      },
+      {
+       "v": [
+        "2.4",
+        "13.25",
+        "50",
+        "40",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 53.48
+      },
+      {
+       "v": [
+        "1.9",
+        "10.75",
+        "50",
+        "50",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 46.61
+      },
+      {
+       "v": [
+        "1.5",
+        "13.5",
+        "50",
+        "40",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 34.15
+      },
+      {
+       "v": [
+        "1.8",
+        "12.75",
+        "50",
+        "30",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 37.96
+      },
+      {
+       "v": [
+        "2",
+        "13",
+        "50",
+        "40",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 45.09
+      },
+      {
+       "v": [
+        "3",
+        "10.25",
+        "50",
+        "37.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 65.84
+      },
+      {
+       "v": [
+        "2.5",
+        "12.75",
+        "50",
+        "47.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 58.52
+      },
+      {
+       "v": [
+        "1.5",
+        "12.25",
+        "50",
+        "37.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 33.81
+      },
+      {
+       "v": [
+        "2.6",
+        "8.5",
+        "50",
+        "32.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 55.91
+      },
+      {
+       "v": [
+        "1.9",
+        "8.5",
+        "50",
+        "37.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 43.33
+      },
+      {
+       "v": [
+        "2.5",
+        "10",
+        "50",
+        "42.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 57.76
+      },
+      {
+       "v": [
+        "2.1",
+        "14.25",
+        "50",
+        "32.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 44.48
+      },
+      {
+       "v": [
+        "3",
+        "10.25",
+        "50",
+        "32.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 63.29
+      },
+      {
+       "v": [
+        "1.6",
+        "12.75",
+        "50",
+        "47.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 38.31
+      },
+      {
+       "v": [
+        "1.6",
+        "9.25",
+        "50",
+        "50",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 40.04
+      },
+      {
+       "v": [
+        "2.2",
+        "8.25",
+        "50",
+        "50",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 54.72
+      },
+      {
+       "v": [
+        "2",
+        "13.5",
+        "50",
+        "50",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 47.84
+      },
+      {
+       "v": [
+        "1.8",
+        "11.75",
+        "50",
+        "50",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 43.9
+      },
+      {
+       "v": [
+        "2.7",
+        "14",
+        "50",
+        "40",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 59.41
+      },
+      {
+       "v": [
+        "2.5",
+        "9.75",
+        "50",
+        "50",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 60.93
+      },
+      {
+       "v": [
+        "2.9",
+        "12",
+        "50",
+        "47.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 67.59
+      },
+      {
+       "v": [
+        "2.8",
+        "13.25",
+        "50",
+        "37.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 60.69
+      },
+      {
+       "v": [
+        "1.6",
+        "8.75",
+        "50",
+        "35",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 35.99
+      }
+     ],
+     "fb": "Check that every feature rebuilt. After a height change, edit the R3 fillet and select the new edge again."
+    },
+    {
+     "t": "Change the values. Seat one 5350K32 fitting in each port, concentric with the port, with its hex on the port end face. Subtract both fittings from the tank so their threads are cut into the port walls. Report the mass of the tank alone.",
+     "d": [
+      "tank-fittings"
+     ],
+     "pts": 4,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "2.7",
+        "12",
+        "52.5",
+        "37.5",
+        "45"
+       ],
+       "m": "ABS",
+       "a": 60.75
+      },
+      {
+       "v": [
+        "1.8",
+        "12",
+        "62.5",
+        "47.5",
+        "35"
+       ],
+       "m": "ABS",
+       "a": 42.82
+      },
+      {
+       "v": [
+        "2.1",
+        "12",
+        "52.5",
+        "47.5",
+        "45"
+       ],
+       "m": "ABS",
+       "a": 51.53
+      },
+      {
+       "v": [
+        "2.4",
+        "12",
+        "62.5",
+        "50",
+        "47.5"
+       ],
+       "m": "ABS",
+       "a": 62.18
+      },
+      {
+       "v": [
+        "2.4",
+        "12",
+        "50",
+        "45",
+        "42.5"
+       ],
+       "m": "ABS",
+       "a": 55.77
+      },
+      {
+       "v": [
+        "2.6",
+        "12",
+        "55",
+        "40",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 57.85
+      },
+      {
+       "v": [
+        "3",
+        "12",
+        "62.5",
+        "47.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 71.01
+      },
+      {
+       "v": [
+        "1.9",
+        "12",
+        "55",
+        "47.5",
+        "30"
+       ],
+       "m": "ABS",
+       "a": 41.98
+      },
+      {
+       "v": [
+        "1.5",
+        "12",
+        "65",
+        "37.5",
+        "32.5"
+       ],
+       "m": "ABS",
+       "a": 33.38
+      },
+      {
+       "v": [
+        "2.4",
+        "12",
+        "55",
+        "35",
+        "47.5"
+       ],
+       "m": "ABS",
+       "a": 55.16
+      },
+      {
+       "v": [
+        "2.5",
+        "12",
+        "55",
+        "35",
+        "32.5"
+       ],
+       "m": "ABS",
+       "a": 50.29
+      },
+      {
+       "v": [
+        "2.3",
+        "12",
+        "62.5",
+        "35",
+        "30"
+       ],
+       "m": "ABS",
+       "a": 46.92
+      },
+      {
+       "v": [
+        "1.5",
+        "12",
+        "52.5",
+        "30",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 32.03
+      },
+      {
+       "v": [
+        "1.5",
+        "12",
+        "57.5",
+        "30",
+        "32.5"
+       ],
+       "m": "ABS",
+       "a": 30.53
+      },
+      {
+       "v": [
+        "2.9",
+        "12",
+        "60",
+        "42.5",
+        "45"
+       ],
+       "m": "ABS",
+       "a": 68.78
+      },
+      {
+       "v": [
+        "2",
+        "12",
+        "62.5",
+        "47.5",
+        "45"
+       ],
+       "m": "ABS",
+       "a": 50.93
+      },
+      {
+       "v": [
+        "2.6",
+        "12",
+        "52.5",
+        "47.5",
+        "47.5"
+       ],
+       "m": "ABS",
+       "a": 63.88
+      },
+      {
+       "v": [
+        "2.8",
+        "12",
+        "62.5",
+        "37.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 62.42
+      },
+      {
+       "v": [
+        "2.1",
+        "12",
+        "65",
+        "42.5",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 50.15
+      },
+      {
+       "v": [
+        "1.6",
+        "12",
+        "60",
+        "32.5",
+        "50"
+       ],
+       "m": "ABS",
+       "a": 38.69
+      },
+      {
+       "v": [
+        "2.2",
+        "12",
+        "57.5",
+        "32.5",
+        "42.5"
+       ],
+       "m": "ABS",
+       "a": 48.46
+      },
+      {
+       "v": [
+        "2.9",
+        "12",
+        "60",
+        "32.5",
+        "42.5"
+       ],
+       "m": "ABS",
+       "a": 62.86
+      },
+      {
+       "v": [
+        "2.6",
+        "12",
+        "55",
+        "50",
+        "42.5"
+       ],
+       "m": "ABS",
+       "a": 62.98
+      },
+      {
+       "v": [
+        "2.8",
+        "12",
+        "55",
+        "35",
+        "40"
+       ],
+       "m": "ABS",
+       "a": 59.66
+      },
+      {
+       "v": [
+        "2.8",
+        "12",
+        "62.5",
+        "35",
+        "47.5"
+       ],
+       "m": "ABS",
+       "a": 65.13
+      },
+      {
+       "v": [
+        "1.6",
+        "12",
+        "52.5",
+        "32.5",
+        "50"
+       ],
+       "m": "ABS",
+       "a": 37.66
+      },
+      {
+       "v": [
+        "2.5",
+        "12",
+        "60",
+        "50",
+        "50"
+       ],
+       "m": "ABS",
+       "a": 65.17
+      },
+      {
+       "v": [
+        "2.3",
+        "12",
+        "52.5",
+        "35",
+        "50"
+       ],
+       "m": "ABS",
+       "a": 53.62
+      }
+     ],
+     "fb": "Use the McMaster-Carr model and Combine: Subtract, not a cosmetic thread or a tapped hole. If Insert Part asks to replace the current material, click No. Yes replaces ABS with the material of the fitting. Confirm that the tank is still ABS before you read the mass. Check that both fittings are seated on the port end faces."
+    }
+   ]
+  },
+  {
+   "id": "bearing-cage",
+   "name": "Bearing Cage",
+   "pic": "q-bearing-cage",
+   "minutes": 30,
+   "units": "MMGS",
+   "intro": "Model a ball bearing cage from three global variables, then change the variables and the material.",
+   "check": [],
+   "letters": [
+    "A, ball diameter (mm)",
+    "B, inside diameter of the band (mm)",
+    "C, number of pockets"
+   ],
+   "q": [
+    {
+     "t": "Model the bearing cage. Create global variables A, B and C with the values below and link every dimension to them. Report the mass.",
+     "d": [
+      "bearing-cage"
+     ],
+     "pts": 2,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "6",
+        "29",
+        "9"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.5047
+      }
+     ],
+     "fb": "Check the density, that the band is 1 mm thick on the midplane and runs from diameter B to B + 4, and that each pocket has a 1 mm wall around a ball of diameter A."
+    },
+    {
+     "t": "Start from your question 1 model. Change the global variables and rebuild. Report the mass.",
+     "d": [
+      "bearing-cage"
+     ],
+     "pts": 4,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "7",
+        "38",
+        "12"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 5.0061
+      },
+      {
+       "v": [
+        "6.5",
+        "35",
+        "10"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 4.1849
+      },
+      {
+       "v": [
+        "4.5",
+        "36",
+        "10"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.5661
+      },
+      {
+       "v": [
+        "6",
+        "36",
+        "12"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 4.5066
+      },
+      {
+       "v": [
+        "6",
+        "30",
+        "6"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 2.8916
+      },
+      {
+       "v": [
+        "6.5",
+        "34",
+        "7"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.4246
+      },
+      {
+       "v": [
+        "5",
+        "27",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 2.9192
+      },
+      {
+       "v": [
+        "8",
+        "25",
+        "6"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.0543
+      },
+      {
+       "v": [
+        "6",
+        "31",
+        "10"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.8225
+      },
+      {
+       "v": [
+        "8",
+        "36",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 4.162
+      },
+      {
+       "v": [
+        "6.5",
+        "40",
+        "6"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.4805
+      },
+      {
+       "v": [
+        "7.5",
+        "40",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 4.2221
+      },
+      {
+       "v": [
+        "5",
+        "25",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 2.8217
+      },
+      {
+       "v": [
+        "4",
+        "39",
+        "6"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 2.9321
+      },
+      {
+       "v": [
+        "6.5",
+        "39",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.9057
+      },
+      {
+       "v": [
+        "6",
+        "29",
+        "10"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.7254
+      },
+      {
+       "v": [
+        "6",
+        "35",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.5765
+      },
+      {
+       "v": [
+        "7.5",
+        "37",
+        "6"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.535
+      },
+      {
+       "v": [
+        "4.5",
+        "25",
+        "6"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 2.3468
+      },
+      {
+       "v": [
+        "6",
+        "25",
+        "7"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 2.8692
+      },
+      {
+       "v": [
+        "7.5",
+        "26",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.5436
+      },
+      {
+       "v": [
+        "6.5",
+        "40",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.9545
+      },
+      {
+       "v": [
+        "6",
+        "29",
+        "11"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.9461
+      },
+      {
+       "v": [
+        "4",
+        "32",
+        "10"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.2047
+      },
+      {
+       "v": [
+        "7",
+        "35",
+        "12"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 4.8604
+      },
+      {
+       "v": [
+        "6.5",
+        "31",
+        "8"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 3.5159
+      },
+      {
+       "v": [
+        "7",
+        "30",
+        "10"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 4.1102
+      },
+      {
+       "v": [
+        "7",
+        "35",
+        "11"
+       ],
+       "m": "Chrome Stainless Steel",
+       "a": 4.6065
+      }
+     ],
+     "fb": "Check that the number of pockets follows C and that the pocket centers stay on diameter B + 2. If a dimension did not update, it is not linked to its global variable."
+    },
+    {
+     "t": "Change the global variables and the material, then rebuild. Report the mass.",
+     "d": [
+      "bearing-cage"
+     ],
+     "pts": 4,
+     "tol": 0.0025,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "6.5",
+        "34",
+        "6"
+       ],
+       "m": "AISI 304",
+       "a": 3.2691
+      },
+      {
+       "v": [
+        "5.5",
+        "25",
+        "8"
+       ],
+       "m": "AISI 304",
+       "a": 3.0315
+      },
+      {
+       "v": [
+        "6",
+        "34",
+        "7"
+       ],
+       "m": "AISI 304",
+       "a": 3.3919
+      },
+      {
+       "v": [
+        "5.5",
+        "31",
+        "10"
+       ],
+       "m": "AISI 304",
+       "a": 3.749
+      },
+      {
+       "v": [
+        "5",
+        "25",
+        "8"
+       ],
+       "m": "Brass",
+       "a": 3.075
+      },
+      {
+       "v": [
+        "4",
+        "32",
+        "6"
+       ],
+       "m": "AISI 304",
+       "a": 2.6558
+      },
+      {
+       "v": [
+        "7.5",
+        "24",
+        "6"
+       ],
+       "m": "Alloy Steel",
+       "a": 2.8672
+      },
+      {
+       "v": [
+        "4",
+        "25",
+        "10"
+       ],
+       "m": "AISI 304",
+       "a": 2.9362
+      },
+      {
+       "v": [
+        "5.5",
+        "32",
+        "6"
+       ],
+       "m": "AISI 304",
+       "a": 2.9631
+      },
+      {
+       "v": [
+        "6.5",
+        "34",
+        "11"
+       ],
+       "m": "Brass",
+       "a": 4.7658
+      },
+      {
+       "v": [
+        "5.5",
+        "31",
+        "6"
+       ],
+       "m": "Brass",
+       "a": 3.095
+      },
+      {
+       "v": [
+        "6.5",
+        "40",
+        "12"
+       ],
+       "m": "AISI 304",
+       "a": 5.0282
+      },
+      {
+       "v": [
+        "7.5",
+        "34",
+        "6"
+       ],
+       "m": "Alloy Steel",
+       "a": 3.3454
+      },
+      {
+       "v": [
+        "4.5",
+        "33",
+        "10"
+       ],
+       "m": "AISI 304",
+       "a": 3.5071
+      },
+      {
+       "v": [
+        "8",
+        "32",
+        "10"
+       ],
+       "m": "Alloy Steel",
+       "a": 4.4853
+      },
+      {
+       "v": [
+        "4.5",
+        "39",
+        "12"
+       ],
+       "m": "Brass",
+       "a": 4.4171
+      },
+      {
+       "v": [
+        "7",
+        "27",
+        "8"
+       ],
+       "m": "Brass",
+       "a": 3.7668
+      },
+      {
+       "v": [
+        "7",
+        "40",
+        "10"
+       ],
+       "m": "Brass",
+       "a": 5.0088
+      },
+      {
+       "v": [
+        "5.5",
+        "35",
+        "12"
+       ],
+       "m": "Alloy Steel",
+       "a": 4.203
+      },
+      {
+       "v": [
+        "6.5",
+        "32",
+        "8"
+       ],
+       "m": "Alloy Steel",
+       "a": 3.5188
+      },
+      {
+       "v": [
+        "7",
+        "31",
+        "9"
+       ],
+       "m": "Brass",
+       "a": 4.2548
+      },
+      {
+       "v": [
+        "7.5",
+        "35",
+        "6"
+       ],
+       "m": "AISI 304",
+       "a": 3.5258
+      },
+      {
+       "v": [
+        "4.5",
+        "36",
+        "8"
+       ],
+       "m": "Brass",
+       "a": 3.5149
+      },
+      {
+       "v": [
+        "5",
+        "34",
+        "8"
+       ],
+       "m": "Brass",
+       "a": 3.5534
+      },
+      {
+       "v": [
+        "6.5",
+        "30",
+        "6"
+       ],
+       "m": "AISI 304",
+       "a": 3.0693
+      },
+      {
+       "v": [
+        "6",
+        "38",
+        "8"
+       ],
+       "m": "Alloy Steel",
+       "a": 3.6751
+      },
+      {
+       "v": [
+        "7.5",
+        "36",
+        "9"
+       ],
+       "m": "AISI 304",
+       "a": 4.4085
+      },
+      {
+       "v": [
+        "7.5",
+        "37",
+        "10"
+       ],
+       "m": "Alloy Steel",
+       "a": 4.5581
+      }
+     ],
+     "fb": "Check the material and its density first, then the pocket count and the pocket center diameter, B + 2."
+    }
+   ]
+  },
+  {
+   "id": "brake-rotor",
+   "name": "Brake Rotor",
+   "pic": "q-brake-rotor",
+   "minutes": 75,
+   "units": "MMGS",
+   "intro": "Model a vented brake rotor from three sheets, then add two configurations.",
+   "check": [
+    [
+     "Configuration A STEP Check",
+     "step-check/a2-brake-rotor-a/"
+    ],
+    [
+     "Configuration B STEP Check",
+     "step-check/a2-brake-rotor-b/"
+    ],
+    [
+     "Configuration C STEP Check",
+     "step-check/a2-brake-rotor-c/"
+    ]
+   ],
+   "letters": [
+    "D, outside diameter (mm)",
+    "T, friction plate thickness (mm)",
+    "N, long vanes (and short vanes)",
+    "Drilled holes"
+   ],
+   "q": [
+    {
+     "t": "Model Configuration A in one part file. Report the mass.",
+     "d": [
+      "brake-rotor-1",
+      "brake-rotor-2",
+      "brake-rotor-3"
+     ],
+     "pts": 2,
+     "tol": 0.0005,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "282",
+        "7",
+        "18",
+        "No"
+       ],
+       "m": "Gray Cast Iron",
+       "a": 6154.47
+      }
+     ],
+     "fb": "Check the material, then the features that are easy to miss: the grooves on both friction faces, the R1 fillets where the vanes meet the inboard plate, and the 5° draft on both sides of the hat."
+    },
+    {
+     "t": "Add Configuration B to the same part. Set each change to This Configuration. Report the mass.",
+     "d": [
+      "brake-rotor-1",
+      "brake-rotor-2",
+      "brake-rotor-3"
+     ],
+     "pts": 3,
+     "tol": 0.0005,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "293",
+        "8",
+        "20",
+        "No"
+       ],
+       "m": "Gray Cast Iron",
+       "a": 7421.56
+      }
+     ],
+     "fb": "Compare D, T and N with the table on sheet 1. Count the long and the short vanes. The outer vane circle depends on D."
+    },
+    {
+     "t": "Add Configuration C to the same part, with the drilled holes on sheet 3. Report the mass.",
+     "d": [
+      "brake-rotor-1",
+      "brake-rotor-2",
+      "brake-rotor-3"
+     ],
+     "pts": 3,
+     "tol": 0.0005,
+     "unit": "g",
+     "bank": [
+      {
+       "v": [
+        "282",
+        "7",
+        "12",
+        "Yes"
+       ],
+       "m": "Gray Cast Iron",
+       "a": 5935.07
+      }
+     ],
+     "fb": "Check that N is 12 and that the drilled holes are not suppressed. All 24 holes go through both friction plates."
+    },
+    {
+     "t": "Activate Configuration C. How far is the center of mass from the inboard friction face? Enter a positive number.",
+     "d": [
+      "brake-rotor-1",
+      "brake-rotor-2",
+      "brake-rotor-3"
+     ],
+     "pts": 2,
+     "tol": 0.0005,
+     "unit": "mm",
+     "bank": [
+      {
+       "v": [
+        "282",
+        "7",
+        "12",
+        "Yes"
+       ],
+       "m": "Gray Cast Iron",
+       "a": 18.13
+      }
+     ],
+     "fb": "Mass Properties reports the center of mass from the part origin. Create a coordinate system on the inboard friction face, the one farthest from the hat, and report from it.",
+     "abs": 0.05
+    }
+   ]
+  }
+ ]
+}

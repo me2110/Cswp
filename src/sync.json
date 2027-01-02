@@ -1,0 +1,989 @@
+{
+ "materials": {
+  "abs": "ABS",
+  "chrome_stainless": "Chrome Stainless Steel",
+  "aisi_304": "AISI 304",
+  "brass": "Brass",
+  "alloy_steel": "Alloy Steel",
+  "stainless_ferritic": "Stainless Steel (ferritic)",
+  "aisi_4340_normalized": "AISI 4340 Steel, normalized",
+  "al6061": "6061 Alloy",
+  "al7075": "7075-T6 (SN)"
+ },
+ "files": {
+  "quest/files/vq/vblock-multiview.webp": {
+   "src": "Canvas Build/build-figures/VBlock_Multiview.pdf",
+   "sha": "d3a41087cd2c1dda"
+  },
+  "quest/files/vq/vblock-multiview.pdf": {
+   "src": "Canvas Build/build-figures/VBlock_Multiview.pdf",
+   "sha": "d3a41087cd2c1dda"
+  },
+  "quest/files/vq/yoke-multiview.webp": {
+   "src": "Canvas Build/build-figures/Yoke_Multiview.pdf",
+   "sha": "8aa4a189060539f1"
+  },
+  "quest/files/vq/yoke-multiview.pdf": {
+   "src": "Canvas Build/build-figures/Yoke_Multiview.pdf",
+   "sha": "8aa4a189060539f1"
+  },
+  "quest/files/vq/thumbscrew-multiview.webp": {
+   "src": "Canvas Build/build-figures/Thumbscrew_Multiview.pdf",
+   "sha": "f9d2a48e76a69318"
+  },
+  "quest/files/vq/thumbscrew-multiview.pdf": {
+   "src": "Canvas Build/build-figures/Thumbscrew_Multiview.pdf",
+   "sha": "f9d2a48e76a69318"
+  },
+  "quest/files/vq/yoke-reva-multiview.webp": {
+   "src": "Canvas Build/build-figures/Yoke_RevA_Multiview.pdf",
+   "sha": "e84d3cc1b8928bfc"
+  },
+  "quest/files/vq/yoke-reva-multiview.pdf": {
+   "src": "Canvas Build/build-figures/Yoke_RevA_Multiview.pdf",
+   "sha": "e84d3cc1b8928bfc"
+  },
+  "quest/files/vq/vblock-case1.webp": {
+   "src": "Canvas Build/build-figures/VBlock_Case1.png",
+   "sha": "2f00e3b098cef9c1"
+  },
+  "quest/files/vq/vblock-case2.webp": {
+   "src": "Canvas Build/build-figures/VBlock_Case2.png",
+   "sha": "b708764681d36218"
+  },
+  "quest/files/vq/vblock-case3.webp": {
+   "src": "Canvas Build/build-figures/VBlock_Case3.png",
+   "sha": "ec1637fe21cd7e5c"
+  },
+  "quest/files/cd/crankadillio-base.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Base.pdf",
+   "sha": "41f46a26ce171a10"
+  },
+  "quest/files/cd/crankadillio-base.pdf": {
+   "src": "Canvas Build/build-figures/Crankadillio_Base.pdf",
+   "sha": "41f46a26ce171a10"
+  },
+  "quest/files/cd/crankadillio-disk.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Disk.pdf",
+   "sha": "631d20f5571cb599"
+  },
+  "quest/files/cd/crankadillio-disk.pdf": {
+   "src": "Canvas Build/build-figures/Crankadillio_Disk.pdf",
+   "sha": "631d20f5571cb599"
+  },
+  "quest/files/cd/crankadillio-crank.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Crank.pdf",
+   "sha": "a49d8fdde3ae621e"
+  },
+  "quest/files/cd/crankadillio-crank.pdf": {
+   "src": "Canvas Build/build-figures/Crankadillio_Crank.pdf",
+   "sha": "a49d8fdde3ae621e"
+  },
+  "quest/files/cd/crankadillio-link.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Link.pdf",
+   "sha": "22a25e59be88f595"
+  },
+  "quest/files/cd/crankadillio-link.pdf": {
+   "src": "Canvas Build/build-figures/Crankadillio_Link.pdf",
+   "sha": "22a25e59be88f595"
+  },
+  "quest/files/cd/crankadillio-pin.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Pin.pdf",
+   "sha": "1f679e5dc4aa9bb3"
+  },
+  "quest/files/cd/crankadillio-pin.pdf": {
+   "src": "Canvas Build/build-figures/Crankadillio_Pin.pdf",
+   "sha": "1f679e5dc4aa9bb3"
+  },
+  "quest/files/cd/crankadillio-functiontree.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_FunctionTree.png",
+   "sha": "eb7cb90b0734fd7e"
+  },
+  "quest/files/cd/crankadillio-case1.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Case1.png",
+   "sha": "3ee487fc224aa3cf"
+  },
+  "quest/files/cd/crankadillio-case2.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Case2.png",
+   "sha": "8a048e36c55caf6b"
+  },
+  "quest/files/cd/crankadillio-case3.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Case3.png",
+   "sha": "21c2040d267b812a"
+  },
+  "quest/files/cd/crankadillio-case4.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_Case4.png",
+   "sha": "216db82258cc5605"
+  },
+  "quest/files/cd/crankadillio-stackup.webp": {
+   "src": "Canvas Build/build-figures/Crankadillio_StackUp.png",
+   "sha": "d1e30e04d2effde9"
+  },
+  "quest/files/gq/geartrain-functiontree.webp": {
+   "src": "Canvas Build/build-figures/GearTrain_FunctionTree.png",
+   "sha": "a2fd17fff6765774"
+  },
+  "quest/files/gq/geartrain-layout.webp": {
+   "src": "Canvas Build/build-figures/GearTrain_Layout.png",
+   "sha": "6e306edb9bb92ed6"
+  },
+  "quest/files/gq/geartrain-heights.webp": {
+   "src": "Canvas Build/build-figures/GearTrain_Heights.png",
+   "sha": "6b6f9ba474333cf6"
+  },
+  "quest/files/dc/daisy-assembly.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Assembly.pdf",
+   "sha": "5d368bef3e616a5f"
+  },
+  "quest/files/dc/daisy-assembly.pdf": {
+   "src": "Canvas Build/build-figures/Daisy_Assembly.pdf",
+   "sha": "5d368bef3e616a5f"
+  },
+  "quest/files/dc/daisy-capsule.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Capsule.pdf",
+   "sha": "73ec2849366b65e7"
+  },
+  "quest/files/dc/daisy-capsule.pdf": {
+   "src": "Canvas Build/build-figures/Daisy_Capsule.pdf",
+   "sha": "73ec2849366b65e7"
+  },
+  "quest/files/dc/daisy-queen.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Queen.pdf",
+   "sha": "02b5191930f1efb6"
+  },
+  "quest/files/dc/daisy-queen.pdf": {
+   "src": "Canvas Build/build-figures/Daisy_Queen.pdf",
+   "sha": "02b5191930f1efb6"
+  },
+  "quest/files/dc/daisy-court.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Court.pdf",
+   "sha": "be95ad94e89f09ea"
+  },
+  "quest/files/dc/daisy-court.pdf": {
+   "src": "Canvas Build/build-figures/Daisy_Court.pdf",
+   "sha": "be95ad94e89f09ea"
+  },
+  "quest/files/dc/daisy-crank.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Crank.pdf",
+   "sha": "8ff6e7f796f51b51"
+  },
+  "quest/files/dc/daisy-crank.pdf": {
+   "src": "Canvas Build/build-figures/Daisy_Crank.pdf",
+   "sha": "8ff6e7f796f51b51"
+  },
+  "quest/files/dc/daisy-pin.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Pin.pdf",
+   "sha": "1bc542986b9c0081"
+  },
+  "quest/files/dc/daisy-pin.pdf": {
+   "src": "Canvas Build/build-figures/Daisy_Pin.pdf",
+   "sha": "1bc542986b9c0081"
+  },
+  "quest/files/dc/daisy-case1.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Case1.png",
+   "sha": "87340732025228f9"
+  },
+  "quest/files/dc/daisy-case2.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Case2.png",
+   "sha": "2fbbd1226b8673a3"
+  },
+  "quest/files/dc/daisy-case3.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Case3.png",
+   "sha": "c40509f9553992f5"
+  },
+  "quest/files/dc/daisy-case4.webp": {
+   "src": "Canvas Build/build-figures/Daisy_Case4.png",
+   "sha": "e416f8f9877838a2"
+  },
+  "quest/files/lr/linearrail-exam-sheet1.webp": {
+   "src": "Canvas Build/build-figures/LinearRail_Exam_Sheet1.pdf",
+   "sha": "b2154d35b6b37253"
+  },
+  "quest/files/lr/linearrail-exam-sheet1.pdf": {
+   "src": "Canvas Build/build-figures/LinearRail_Exam_Sheet1.pdf",
+   "sha": "b2154d35b6b37253"
+  },
+  "quest/files/lr/linearrail-exam-sheet2.webp": {
+   "src": "Canvas Build/build-figures/LinearRail_Exam_Sheet2.pdf",
+   "sha": "3c2adb3a9d0d22ac"
+  },
+  "quest/files/lr/linearrail-exam-sheet2.pdf": {
+   "src": "Canvas Build/build-figures/LinearRail_Exam_Sheet2.pdf",
+   "sha": "3c2adb3a9d0d22ac"
+  },
+  "exam/drawings/tank.png": {
+   "src": "Canvas Build/build-figures/Tank_Exam_Q1Q2.pdf",
+   "sha": "382af2d1559713c6"
+  },
+  "exam/drawings/tank-fittings.png": {
+   "src": "Canvas Build/build-figures/Tank_Exam_Q3.pdf",
+   "sha": "26ddf827bc31930f"
+  },
+  "exam/drawings/bearing-cage.png": {
+   "src": "Canvas Build/build-figures/BearingCage_Exam.pdf",
+   "sha": "3b783a7da6f6609e"
+  },
+  "exam/drawings/hex-key.png": {
+   "src": "Canvas Build/build-figures/HexKey_Exam.pdf",
+   "sha": "bbcaa4d23dad5e15"
+  },
+  "exam/drawings/brake-rotor-1.png": {
+   "src": "Canvas Build/build-figures/BrakeRotor_Quiz.pdf",
+   "sha": "2d8eac8f11cef5a4"
+  },
+  "exam/drawings/brake-rotor-2.png": {
+   "src": "Canvas Build/build-figures/BrakeRotor_Quiz.pdf",
+   "sha": "2d8eac8f11cef5a4",
+   "page": 2
+  },
+  "exam/drawings/brake-rotor-3.png": {
+   "src": "Canvas Build/build-figures/BrakeRotor_Quiz.pdf",
+   "sha": "2d8eac8f11cef5a4",
+   "page": 3
+  },
+  "src/pictures/3d-printing.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/3d-printing.png",
+   "sha": "ca7566c26238ebff",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/a1-thumbscrew.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/a1-thumbscrew.png",
+   "sha": "f04fd8efe508c4b5",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/a1-v-block.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/a1-v-block.png",
+   "sha": "4346c8c0c85ad596",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/a1-vblock-assembly.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/a1-vblock-assembly.png",
+   "sha": "8f8b181dc6b0ee61",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/a1-yoke-dfm.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/a1-yoke-dfm.png",
+   "sha": "99eaeeb7b1f825a8",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/a1-yoke-tolerances.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/a1-yoke-tolerances.png",
+   "sha": "a00a51cc2b137483",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/a1-yoke.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/a1-yoke.png",
+   "sha": "ea0689193e0f65d0",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/basic-features.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/basic-features.png",
+   "sha": "aa0740d1ddb3ca5a",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/best-practices-assemblies.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/best-practices-assemblies.png",
+   "sha": "6040fc5b3d58d7af",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/best-practices-drawings.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/best-practices-drawings.png",
+   "sha": "e518c403c06a8947",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/best-practices-part-modeling.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/best-practices-part-modeling.png",
+   "sha": "ce3406ae15b3f84f",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/booleans.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/booleans.png",
+   "sha": "dc98e8a1a476092d",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/drawings.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/drawings.png",
+   "sha": "007225fc44308f03",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/fasteners.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/fasteners.png",
+   "sha": "adc24491e55ea9cc",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/flowchart.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/flowchart.png",
+   "sha": "a22944bc9af1a23e",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/gears.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/gears.png",
+   "sha": "fd85f6cf7506c176",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/hand-drawing-booleans.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/hand-drawing-booleans.png",
+   "sha": "e4337e8ec469ddce",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/hand-drawing-complex-forms.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/hand-drawing-complex-forms.png",
+   "sha": "1c19823d5fb88fa2",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/hand-drawing-cubes.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/hand-drawing-cubes.png",
+   "sha": "1c53ba0cea2d473b",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/hand-drawing-cylinders.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/hand-drawing-cylinders.png",
+   "sha": "013370ec538f0085",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/hand-drawing-ortho-iso.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/hand-drawing-ortho-iso.png",
+   "sha": "3757b093fe777fe6",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/mates.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/mates.png",
+   "sha": "f0859fee936272b0",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-bearing-cage.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Bearing_Cage.png",
+   "sha": "746e76b5fa7e1c03",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-brake-rotor.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Brake_Rotor.png",
+   "sha": "3e537aeafc3646db",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-crankadillio.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Crankadillio.png",
+   "sha": "723ce029da0bb3ef",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-daisy-cylinders.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Daisy_Cylinders.png",
+   "sha": "561e6293e4999ff3",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-equations.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Equations_Part.png",
+   "sha": "7f237132e4a0eb38",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-gear-train-build.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Gear_Train.png",
+   "sha": "ef4baa350e7edb1a",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-hex-key.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Hex_Key.png",
+   "sha": "483d63a2b742bf67",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-linear-rail.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Linear_Rail.png",
+   "sha": "afef44e9f7f8a168",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-screw-bit.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Screw_Bit.png",
+   "sha": "1d6311a023b49216",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-tank.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Tank.png",
+   "sha": "18924af381ceda49",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-troubleshooting.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_Sketch.png",
+   "sha": "beec8c7e67c5425f",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/q-v-block.webp": {
+   "repo": "me1670-assets",
+   "src": "Canvas Build/build-figures/Splash_V-Block.png",
+   "sha": "1bbb7cc65942f8ba",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/qs-coilover-assembly.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/qs-coilover-assembly.png",
+   "sha": "9bca52458c9210ec",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/qs-coilover-cylinder.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/qs-coilover-cylinder.png",
+   "sha": "b13d9b97f217a55d",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/qs-coilover-piston-rod.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/qs-coilover-piston-rod.png",
+   "sha": "16f6c0da13fd4f2c",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/qs-coilover-preload-nut.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/qs-coilover-preload-nut.png",
+   "sha": "d32118345df204f9",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/qs-coilover-rod-end.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/qs-coilover-rod-end.png",
+   "sha": "55bf1a6b4b23a6e3",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/qs-coilover-spring-seat.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/qs-coilover-spring-seat.png",
+   "sha": "3cb320e5a3cc13c6",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/qs-coilover-spring.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/qs-coilover-spring.png",
+   "sha": "3b01a1057344f01a",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/selection.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/selection.png",
+   "sha": "5552c9106a65ce48",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/sketch.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/sketch.png",
+   "sha": "b9811a13f2daf904",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/variables.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/variables.png",
+   "sha": "d612db323e73a85c",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "src/pictures/why-parametric.webp": {
+   "repo": "me1670-tutorials",
+   "src": "thumbs/why-parametric.png",
+   "sha": "ec86586efc918848",
+   "max": [
+    960,
+    600
+   ]
+  },
+  "quest/files/gp/green-part-sheet1.webp": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet1.pdf",
+   "sha": "999d088b67b39236"
+  },
+  "quest/files/gp/green-part-sheet1.pdf": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet1.pdf",
+   "sha": "999d088b67b39236"
+  },
+  "quest/files/gp/green-part-sheet2.webp": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet2.pdf",
+   "sha": "63e5ab1b66891e90"
+  },
+  "quest/files/gp/green-part-sheet2.pdf": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet2.pdf",
+   "sha": "63e5ab1b66891e90"
+  },
+  "quest/files/gp/green-part-sheet3.webp": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet3.pdf",
+   "sha": "4d161248fd6af35b"
+  },
+  "quest/files/gp/green-part-sheet3.pdf": {
+   "src": "Canvas Build/build-figures/GreenPart_Exam_Sheet3.pdf",
+   "sha": "4d161248fd6af35b"
+  },
+  "quest/files/gp/green-part-stages.webp": {
+   "src": "Canvas Build/build-figures/GreenPart_Stages.png",
+   "sha": "c267b159a122b01e",
+   "max": [
+    1500,
+    1500
+   ]
+  },
+  "quest/files/gp/That_Green_Part_Start.SLDPRT": {
+   "src": "Canvas Build/build-figures/That_Green_Part_Start.SLDPRT",
+   "sha": "9e93c1ba4446da22"
+  },
+  "quest/files/op/that-one-part-2-square.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Square.pdf",
+   "sha": "ae1e6eb6d83f7637"
+  },
+  "quest/files/op/that-one-part-2-square.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Square.pdf",
+   "sha": "ae1e6eb6d83f7637"
+  },
+  "quest/files/op/that-one-part-2-square-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Square_Draft.pdf",
+   "sha": "f07992b68d6424f5"
+  },
+  "quest/files/op/that-one-part-2-square-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Square_Draft.pdf",
+   "sha": "f07992b68d6424f5"
+  },
+  "quest/files/op/that-one-part-2-hexagon.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Hexagon.pdf",
+   "sha": "f49c263ea2b00d19"
+  },
+  "quest/files/op/that-one-part-2-hexagon.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Hexagon.pdf",
+   "sha": "f49c263ea2b00d19"
+  },
+  "quest/files/op/that-one-part-2-hexagon-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Hexagon_Draft.pdf",
+   "sha": "d25145997c640496"
+  },
+  "quest/files/op/that-one-part-2-hexagon-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Hexagon_Draft.pdf",
+   "sha": "d25145997c640496"
+  },
+  "quest/files/op/that-one-part-2-triangle.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Triangle.pdf",
+   "sha": "a5a138f8f711f6c4"
+  },
+  "quest/files/op/that-one-part-2-triangle.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Triangle.pdf",
+   "sha": "a5a138f8f711f6c4"
+  },
+  "quest/files/op/that-one-part-2-triangle-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Triangle_Draft.pdf",
+   "sha": "4b10ddb43f6dc88c"
+  },
+  "quest/files/op/that-one-part-2-triangle-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_2_Triangle_Draft.pdf",
+   "sha": "4b10ddb43f6dc88c"
+  },
+  "quest/files/op/that-one-part-3-square.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Square.pdf",
+   "sha": "cd3a2226e8cd4b7d"
+  },
+  "quest/files/op/that-one-part-3-square.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Square.pdf",
+   "sha": "cd3a2226e8cd4b7d"
+  },
+  "quest/files/op/that-one-part-3-square-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Square_Draft.pdf",
+   "sha": "708275eecad8a07d"
+  },
+  "quest/files/op/that-one-part-3-square-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Square_Draft.pdf",
+   "sha": "708275eecad8a07d"
+  },
+  "quest/files/op/that-one-part-3-hexagon.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Hexagon.pdf",
+   "sha": "1bd2cc246016628c"
+  },
+  "quest/files/op/that-one-part-3-hexagon.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Hexagon.pdf",
+   "sha": "1bd2cc246016628c"
+  },
+  "quest/files/op/that-one-part-3-hexagon-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Hexagon_Draft.pdf",
+   "sha": "c3fbfb7a262f0d31"
+  },
+  "quest/files/op/that-one-part-3-hexagon-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Hexagon_Draft.pdf",
+   "sha": "c3fbfb7a262f0d31"
+  },
+  "quest/files/op/that-one-part-3-triangle.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Triangle.pdf",
+   "sha": "6a27a9fea8b16a1b"
+  },
+  "quest/files/op/that-one-part-3-triangle.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Triangle.pdf",
+   "sha": "6a27a9fea8b16a1b"
+  },
+  "quest/files/op/that-one-part-3-triangle-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Triangle_Draft.pdf",
+   "sha": "785c3aee6147ab89"
+  },
+  "quest/files/op/that-one-part-3-triangle-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_3_Triangle_Draft.pdf",
+   "sha": "785c3aee6147ab89"
+  },
+  "quest/files/op/that-one-part-4-square.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Square.pdf",
+   "sha": "97a01d833810c76b"
+  },
+  "quest/files/op/that-one-part-4-square.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Square.pdf",
+   "sha": "97a01d833810c76b"
+  },
+  "quest/files/op/that-one-part-4-square-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Square_Draft.pdf",
+   "sha": "0209146c72137ed2"
+  },
+  "quest/files/op/that-one-part-4-square-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Square_Draft.pdf",
+   "sha": "0209146c72137ed2"
+  },
+  "quest/files/op/that-one-part-4-hexagon.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Hexagon.pdf",
+   "sha": "5d33e1d03489a46c"
+  },
+  "quest/files/op/that-one-part-4-hexagon.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Hexagon.pdf",
+   "sha": "5d33e1d03489a46c"
+  },
+  "quest/files/op/that-one-part-4-hexagon-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Hexagon_Draft.pdf",
+   "sha": "a0584bf34a19cf20"
+  },
+  "quest/files/op/that-one-part-4-hexagon-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Hexagon_Draft.pdf",
+   "sha": "a0584bf34a19cf20"
+  },
+  "quest/files/op/that-one-part-4-triangle.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle.pdf",
+   "sha": "5f8e13b42afd5328"
+  },
+  "quest/files/op/that-one-part-4-triangle.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle.pdf",
+   "sha": "5f8e13b42afd5328"
+  },
+  "quest/files/op/that-one-part-4-triangle-draft.webp": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle_Draft.pdf",
+   "sha": "43d968f3a0218157"
+  },
+  "quest/files/op/that-one-part-4-triangle-draft.pdf": {
+   "src": "Canvas Build/build-figures/ThatOnePart_4_Triangle_Draft.pdf",
+   "sha": "43d968f3a0218157"
+  },
+  "quest/files/ph/handpiece.pdf": {
+   "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
+   "sha": "07db964fc90da03e"
+  },
+  "quest/files/ph/handpiece.webp": {
+   "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
+   "sha": "07db964fc90da03e"
+  },
+  "quest/files/ph/handpiece-loft.webp": {
+   "src": "Canvas Build/build-figures/Phone_Handpiece.pdf",
+   "page": 2,
+   "sha": "07db964fc90da03e"
+  },
+  "quest/files/ph/handpiece-steps.webp": {
+   "src": "Canvas Build/build-figures/Phone_Steps_Handpiece.png",
+   "max": [
+    1500,
+    1500
+   ],
+   "sha": "cf2e233728f15acb"
+  },
+  "quest/files/ph/base.pdf": {
+   "src": "Canvas Build/build-figures/Phone_Base.pdf",
+   "sha": "45d32f59605c0e06"
+  },
+  "quest/files/ph/base.webp": {
+   "src": "Canvas Build/build-figures/Phone_Base.pdf",
+   "sha": "45d32f59605c0e06"
+  },
+  "quest/files/ph/base-loft.webp": {
+   "src": "Canvas Build/build-figures/Phone_Base.pdf",
+   "page": 2,
+   "sha": "45d32f59605c0e06"
+  },
+  "quest/files/ph/base-steps.webp": {
+   "src": "Canvas Build/build-figures/Phone_Steps_Base.png",
+   "max": [
+    1500,
+    1500
+   ],
+   "sha": "c53879105d9a7f75"
+  },
+  "quest/files/ph/cord.webp": {
+   "src": "Canvas Build/build-figures/Phone_Cord.png",
+   "max": [
+    1500,
+    1500
+   ],
+   "sha": "08f3217e0a2b85af"
+  }
+ },
+ "watch": {
+  "src/steps/s17_a1_vblock_series.py": {
+   "for": "quest V-Block Challenge",
+   "sha": "3fd7d36301b61221"
+  },
+  "src/steps/s57_a1_assembly_order.py": {
+   "for": "quest V-Block Challenge",
+   "sha": "72d58785bae7dbac"
+  },
+  "src/steps/s96_a1_vblock_quiz_drawings.py": {
+   "for": "quest V-Block Challenge",
+   "sha": "7622e517d5dcac34"
+  },
+  "src/steps/s97_a1_yoke_dfm_quiz.py": {
+   "for": "quest V-Block Challenge",
+   "sha": "81629919e98985ed"
+  },
+  "src/steps/s99_a1_crankadillio.py": {
+   "for": "quest Crankadillio",
+   "sha": "776c9197a5d9495b"
+  },
+  "src/steps/s70_a1_gear_train.py": {
+   "for": "quest Gear Train Build",
+   "sha": "e8832068d955f0b2"
+  },
+  "src/steps/s108_pro_daisy_cylinders.py": {
+   "for": "quest Daisy Cylinders",
+   "sha": "df6f219aae41580f"
+  },
+  "src/steps/s47_a1_equations_configs.py": {
+   "for": "quest Equations",
+   "sha": "1f8476687090decb"
+  },
+  "src/steps/s67_a2_brake_rotor.py": {
+   "for": "exam Brake Rotor",
+   "sha": "2cb69209e31f2154"
+  },
+  "src/steps/s54_proctored_quizzes.py": {
+   "for": "exams Hex Key and Screw Bit",
+   "sha": "7dd326d3d7c0d47b"
+  },
+  "src/itembank/families/linear_rail/family.yaml": {
+   "for": "quest Linear Rail",
+   "sha": "f07775773d67d95d"
+  },
+  "src/itembank/families/linear_rail/sweep.csv": {
+   "for": "quest Linear Rail",
+   "sha": "64e8a08d487c6965"
+  },
+  "src/itembank/families/tank/family.yaml": {
+   "for": "exam Tank",
+   "sha": "4be590ca515333bb"
+  },
+  "src/itembank/families/bearing_cage/family.yaml": {
+   "for": "exam Bearing Cage",
+   "sha": "0e46fc7c24c3f5eb"
+  },
+  "src/itembank/families/hexkey/family.yaml": {
+   "for": "exam Hex Key",
+   "sha": "674249b1fa447321"
+  },
+  "src/steps/s118_quiz_reference_figures.py": {
+   "for": "the quest pictures",
+   "sha": "e4a6903b072a9282"
+  },
+  "src/steps/s104_module_plan.py": {
+   "for": "the lesson order on the map",
+   "sha": "ef8684d915cb3351"
+  },
+  "src/itembank/families/that_green_part/family.yaml": {
+   "sha": "e566ddb763a70581",
+   "for": "That Green Part in src/quests.json"
+  },
+  "src/steps/s121_pro_that_green_part.py": {
+   "sha": "36418268b158dbad",
+   "for": "That Green Part in src/quests.json"
+  },
+  "src/itembank/families/that_one_part/family.yaml": {
+   "sha": "ede3d3dd4ec6338b",
+   "for": "That One Part in src/quests.json"
+  },
+  "src/steps/s120_pro_that_one_part.py": {
+   "sha": "e91aff9b4f0d1b01",
+   "for": "That One Part in src/quests.json"
+  },
+  "src/steps/s129_a2_phone.py": {
+   "for": "quest Phone",
+   "sha": "40d3285349a2b756"
+  }
+ },
+ "pages_left_out": {
+  "checkin/": "enrolled students only",
+  "dashboard/": "enrolled students only",
+  "cswa/": "linked from the roadmap",
+  "cswp/": "opened from the CSWA matrix",
+  "study-guide/": "old address",
+  "a2/daisy-cylinders/": "earlier copy of pro/daisy-cylinders",
+  "best-practices/mates/": "text version of the Mates explainer",
+  "hand-drawing/section-layers/": "shown inside a lesson that is on the map",
+  "hand-drawing/think-simple/": "shown inside a lesson that is on the map",
+  "hand-drawing/upside-down/": "shown inside a lesson that is on the map",
+  "turntable/": "opening pictures of the course quizzes",
+  "step-check/a2-governor-": "proctored course quiz, stays out until Marty asks for it",
+  "part-viewer/": "opened from the quest it belongs to",
+  "hand-drawing/cubes-solution/": "opened from the lesson it solves",
+  "hand-drawing/cylinders-solution/": "opened from the lesson it solves",
+  "step-check/a2-remote-cover/": "opened from the Cavity lesson"
+ },
+ "buddy": "7914f10eead9f853"
+}

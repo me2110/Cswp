@@ -1,0 +1,27 @@
+name: Check the site
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 13 * * 1'   # Mondays, links only
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      # a warning on a pull request, because a lesson can be linked before it is live. The Monday run fails on a broken link
+      - run: python3 check-links.py
+        continue-on-error: ${{ github.event_name == 'pull_request' }}
+  pages:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - name: The built pages match src/
+        run: python3 build.py && git diff --exit-code
+      - run: npm install --no-save playwright@1.56.1 && npx playwright install --with-deps chromium
+      - run: node check.cjs
+      - run: node check-exam.cjs
+      - run: node check-quest.cjs
